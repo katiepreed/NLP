@@ -1,12 +1,8 @@
 # Important Documents
 
-`hotpot_dev_fullwiki_v1.json`: questions used for evaluation
-
-`HotpotQA Wikipedia corpus`: used by RAG system to retrieve documents (used as context for question)
-
 `hotpot_evaluate_v1.py`: reads the system's predictions and the dev set’s correct answers. It compares them and prints the scores.
 
-`project.ipynb`: our custom system that generates predictions for questions from `hotpot_evaluate_v1.py`
+`basic_rag.ipynb`: our custom system that generates predictions for questions from `hotpot_evaluate_v1.py`
 
 # About the system
 
