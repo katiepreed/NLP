@@ -1,0 +1,54 @@
+{
+  "answer": {
+    "5ae16efe55429920d52343d3": "digital age",
+    "5a8d54c75542994ba4e3dc75": "Illinois",
+    "5a85b86d5542994c784ddb63": "Steven Gould",
+    "5ab588e75542992aa134a351": "Curcuma",
+    "5a8975a4554299515336130d": "Yes",
+    "5a7215c255429971e9dc9252": "David Gordon Green",
+    "5ab5c2ec554299494045f058": "Two Medicine",
+    "5ac03c24554299294b218f5c": "1994",
+    "5abbe3d255429931dba145cb": "film",
+    "5adf3a195542995534e8c76e": "No"
+  },
+  "sp": {
+    "5ae16efe55429920d52343d3": [
+      ["Libra (novel)", 0],
+      ["Don DeLillo", 0],
+      ["Don DeLillo", 1]
+    ],
+    "5a8d54c75542994ba4e3dc75": [
+      ["181st Infantry Brigade (United States)", 2],
+      ["Rock Island Arsenal", 1]
+    ],
+    "5a85b86d5542994c784ddb63": [
+      ["Jumper (2008 film)", 0],
+      ["Jumper (2008 film)", 1]
+    ],
+    "5ab588e75542992aa134a351": [
+      ["Curcuma", 0],
+      ["Alopecurus", 0]
+    ],
+    "5a8975a4554299515336130d": [
+      ["Walter Lippmann", 0],
+      ["H. P. Lovecraft", 0]
+    ],
+    "5a7215c255429971e9dc9252": [
+      ["Detlev Buck", 0],
+      ["David Gordon Green", 0]
+    ],
+    "5ab5c2ec554299494045f058": [["Two Medicine", 6]],
+    "5ac03c24554299294b218f5c": [
+      ["Loaded (magazine)", 1],
+      ["Lisa Pin-Up", 2]
+    ],
+    "5abbe3d255429931dba145cb": [
+      ["Frank McDonald (director)", 0],
+      ["The Wachowskis", 0]
+    ],
+    "5adf3a195542995534e8c76e": [
+      ["Lucia di Lammermoor", 0],
+      ["The Bartered Bride", 0]
+    ]
+  }
+}
