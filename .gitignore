@@ -1,0 +1,17 @@
+# OS / Python clutter
+.DS_Store
+__pycache__/
+
+# Corpus: rebuilt by generate_corpus()
+hotpotqa_distractor_corpus.json
+
+# Embeddings: downloaded from the Hugging Face Hub
+embeddings/*.npz
+
+# Indexes: rebuilt by load_or_build_bm25(), load_or_build_flat() and build_hnsw.py
+index/*.index
+index/*.hnsw
+index/bm25_index/
+
+# Gold files: rewritten by write_formatted_file()
+gold_*.json
