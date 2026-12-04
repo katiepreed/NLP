@@ -30,15 +30,22 @@ def embed_corpus():
     import torch
     from sentence_transformers import SentenceTransformer
 
+    print("Loading corpus...", flush=True)
+
     with open("/root/corpus.json", encoding="utf-8") as f:
         corpus = json.load(f)
 
-    # IDs are stored as strings so they compare directly with corpus_ids in the notebook
+    print(f"Corpus size: {len(corpus):,} paragraphs", flush=True)
+
     ids = np.array([str(datapoint["id"]) for datapoint in corpus])
 
-    text = [datapoint["title"] + "\n" + " ".join(s.strip() for s in datapoint["sentences"])for datapoint in corpus]
+    text = [datapoint["title"] + "\n" + " ".join(s.strip() for s in datapoint["sentences"]) for datapoint in corpus]
 
     model = SentenceTransformer(MODEL, device="cuda", model_kwargs={"dtype": torch.bfloat16})
+
+    print("Model loaded successfully.", flush=True)
+    print(f"Embedding {len(text):,} paragraphs...", flush=True)
+
     embeddings = model.encode(
         text,
         batch_size=64,
@@ -47,15 +54,20 @@ def embed_corpus():
         show_progress_bar=True,
     ).astype(np.float32, copy=False)
 
-    # one embedding per paragraph, in corpus order
-    assert embeddings.shape[0] == len(ids), "number of embeddings does not match number of paragraphs"
+    print(f"Embedding shape: {embeddings.shape}", flush=True)
+
+    assert embeddings.shape[0] == len(ids)
+    assert np.isfinite(embeddings).all()
+
+    print("Saving and compressing embeddings...", flush=True)
 
     with open(f"/output/{OUTPUT_FILENAME}", "wb") as file:
         np.savez_compressed(file, ids=ids, embeddings=embeddings)
 
+    print("Committing volume...", flush=True)
     volume.commit()
 
-    print(f"Embeddings have been created: {embeddings.shape}")
+    print("Embedding generation complete.", flush=True)
 
 
 @app.local_entrypoint()
