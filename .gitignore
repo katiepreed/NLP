@@ -1,17 +1,14 @@
-# OS / Python clutter
+# OS / Python / Jupyter clutter
 .DS_Store
 __pycache__/
+.ipynb_checkpoints/
 
 # Corpus: rebuilt by generate_corpus()
-hotpotqa_distractor_corpus.json
+data/corpus.json
 
-# Embeddings: downloaded from the Hugging Face Hub
-embeddings/*.npz
-
-# Indexes: rebuilt by load_or_build_bm25(), load_or_build_flat() and build_hnsw.py
-index/*.index
-index/*.hnsw
-index/bm25_index/
+# Embeddings: produced by embed_corpus.py; the notebook downloads them from the Hugging Face Hub
+data/*.npz
 
 # Gold files: rewritten by write_formatted_file()
-gold_*.json
+gold_*.jsondata/corpus.json
+data/corpus.json
