@@ -1,0 +1,191 @@
+Method,ID,Question,Correct answer,Predicted answer,Raw response,prompt_tokens,completion_tokens,truncated
+baseline,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,digital age,1000,3,False
+baseline,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,Arsenal Island,Arsenal Island,2038,4,False
+baseline,5a85b86d5542994c784ddb63,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,Steven Gould,1298,3,False
+baseline,5ab588e75542992aa134a351,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,Curcuma,1019,4,False
+baseline,5a8975a4554299515336130d,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,No,No,1655,2,False
+baseline,5a7215c255429971e9dc9252,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,David Gordon Green,955,4,False
+baseline,5ab5c2ec554299494045f058,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,Two Medicine,1747,3,False
+baseline,5ac03c24554299294b218f5c,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1994,1427,5,False
+baseline,5abbe3d255429931dba145cb,Both The Wachowskis and Frank McDonald work in which industry?,film,Film,Film,1218,2,False
+baseline,5adf3a195542995534e8c76e,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No,No,1521,2,False
+best_practices,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,nuclear war,nuclear war,1084,4,False
+best_practices,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"Arsenal Island, Illinois","Arsenal Island, Illinois",2122,6,False
+best_practices,5a85b86d5542994c784ddb63,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,Steven Gould,1383,3,False
+best_practices,5ab588e75542992aa134a351,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,Curcuma,1103,4,False
+best_practices,5a8975a4554299515336130d,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,No,No,1740,2,False
+best_practices,5a7215c255429971e9dc9252,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,David Gordon Green,1039,4,False
+best_practices,5ab5c2ec554299494045f058,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,Two Medicine,1831,3,False
+best_practices,5ac03c24554299294b218f5c,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1994,1511,5,False
+best_practices,5abbe3d255429931dba145cb,Both The Wachowskis and Frank McDonald work in which industry?,film,Film and television,Film and television,1302,4,False
+best_practices,5adf3a195542995534e8c76e,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No.,No.,1605,3,False
+cot_zero_shot,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,"Step 1: The question asks about the author of *Libra* (1988), which is mentioned in passage [1] as being written by Don DeLillo.
+Step 2: Passage [5] confirms Don DeLillo is an American novelist, playwright, and essayist.
+Step 3: Passage [5] also lists the subjects his works have covered, including ""the advent of the digital age,"" ""politics,"" ""economics,"" and ""global terrorism.""
+Step 4: The question specifically asks about the ""advent of"" something, and the only ""advent"" explicitly mentioned is the ""advent of the digital age.""
+
+Answer: digital age",1010,143,False
+cot_zero_shot,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"**Answer: No** (The 181st Infantry Brigade's headquarters is not located at Rock Island Arsenal; it is based at Fort McCoy, Wisconsin.)","Step 1: The question asks for the location of the **181st Infantry Brigade's headquarters** within the **Rock Island Arsenal**.
+
+Step 2: From passage [1], the **181st Infantry Brigade** is based at **Fort McCoy, Wisconsin**, but it is subordinate to the **First United States Army**, which is headquartered at **Rock Island Arsenal, Illinois** (passage [2]).
+
+Step 3: Passage [2] states that the **Rock Island Arsenal** is located on **Arsenal Island** in the Mississippi River between **Davenport, Iowa, and Rock Island, Illinois**.
+
+Step 4: The **First United States Army** headquarters is at **Rock Island Arsenal**, but the **181st Infantry Brigade** itself is not explicitly stated to have its headquarters there. Instead, it is subordinate to the First Army, which is headquartered at Rock Island Arsenal.
+
+Step 5: Since the question asks specifically about the **181st Infantry Brigade's headquarters location within Rock Island Arsenal**, and the brigade is subordinate to First Army (which is headquartered at Rock Island Arsenal), the brigade’s headquarters is **not explicitly stated to be at Rock Island Arsenal itself**, but the brigade is organizationally linked to it.
+
+Step 6: The brigade’s primary location is **Fort McCoy, Wisconsin** (passage [1]), but the **First Army headquarters** (to which the brigade is subordinate) is at **Rock Island Arsenal**.
+
+Step 7: Since the question is about the **location of the 181st Infantry Brigade's headquarters within Rock Island Arsenal**, and the brigade is not explicitly stated to have its headquarters there, the answer is that the brigade’s headquarters is **not located at Rock Island Arsenal**. However, the brigade is subordinate to the First Army, which is headquartered there.
+
+**Answer: No** (The 181st Infantry Brigade's headquarters is not located at Rock Island Arsenal; it is based at Fort McCoy, Wisconsin.)",2048,414,False
+cot_zero_shot,5a85b86d5542994c784ddb63,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,"Step 1: Identify the 2008 American science fiction action films from the provided passages.
+- Jumper (2008 film)
+- Babylon A.D. (2008 film)
+- Wanted (2008 film)
+- Defiance (2008 film) – *Note: This is a war film, not science fiction.*
+
+Step 2: Check which of these films star Jamie Bell.
+- Jumper (2008 film) – Jamie Bell is listed as a star.
+- Babylon A.D. – Jamie Bell is not mentioned.
+- Wanted (2008 film) – Jamie Bell is not mentioned.
+- Defiance (2008 film) – Jamie Bell is mentioned but not as a star in the science fiction context.
+
+Step 3: Confirm that ""Jumper"" is a science fiction action film and is loosely based on a 1992 novel.
+- Jumper is described as a science fiction action film.
+- It is loosely based on the 1992 novel ""Jumper"" by Steven Gould.
+
+Step 4: Verify the author of the 1992 novel.
+- The passage states the novel was written by Steven Gould.
+
+Answer: Steven Gould",1308,262,False
+cot_zero_shot,5ab588e75542992aa134a351,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,"Step 1: The question asks which genus belongs to the Zingiberaceae family: Curcuma or Alopecurus.
+Step 2: From passage [2], Curcuma is explicitly stated to be a genus in the family Zingiberaceae.
+Step 3: From passage [5], Alopecurus is described as a genus in the grass family (Poaceae), not Zingiberaceae.
+Step 4: Therefore, Curcuma is the genus in the Zingiberaceae family.
+
+Answer: Curcuma",1029,110,False
+cot_zero_shot,5a8975a4554299515336130d,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,**Yes**,"Step 1: Check if Walter Lippmann is identified as an author in the provided passages.
+- Passage [7] states: ""Walter Lippmann ... was an American writer, reporter, and political commentator."" This implies he was an author.
+
+Step 2: Check if H. P. Lovecraft is identified as an author in the provided passages.
+- Passage [6] states: ""Howard Phillips Lovecraft ... was an American author who achieved posthumous fame through his influential works of horror fiction.""
+- Passage [1] also lists ""H. P. Lovecraft bibliography,"" indicating he wrote works.
+
+Step 3: Confirm both are authors based on the passages.
+- Walter Lippmann is described as a writer, which includes authorship.
+- H. P. Lovecraft is explicitly called an author.
+
+Answer: **Yes**",1665,177,False
+cot_zero_shot,5a7215c255429971e9dc9252,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,"Step 1: Identify the nationality of Detlev Buck from the provided passages.
+- Passage [1] states: ""Detlev Buck (born December 1, 1962 in Bad Segeberg) is a German film director...""
+- This confirms Detlev Buck is German.
+
+Step 2: Identify the nationality of David Gordon Green from the provided passages.
+- Passage [2] states: ""David Gordon Green (born April 9, 1975) is an American filmmaker.""
+- This confirms David Gordon Green is American.
+
+Step 3: Compare the nationalities.
+- Detlev Buck is German.
+- David Gordon Green is American.
+
+Answer: David Gordon Green",965,143,False
+cot_zero_shot,5ab5c2ec554299494045f058,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,"Step 1: Identify relevant passages that mention the Blackfeet and Glacier National Park.
+- Passage [3] mentions the Blackfeet and Glacier National Park.
+- Passage [1] mentions the Blackfeet Nation and Glacier National Park.
+- Passage [9] mentions the Blackfeet Indian Reservation and Glacier National Park.
+
+Step 2: Locate the specific information about sacredness within Glacier National Park.
+- Passage [3] states: ""The Two Medicine area is the most sacred section of the park to the Blackfeet.""
+
+Step 3: Confirm that Two Medicine is within Glacier National Park.
+- Passage [3] states: ""Two Medicine is the collective name of a region located in the southeastern section of Glacier National Park.""
+
+Step 4: Verify that Two Medicine is considered sacred by the Blackfeet.
+- Passage [3] states: ""The region was considered sacred ground by several Native American tribes including the Blackfeet and they performed Vision quests here.""
+
+Answer: Two Medicine",1757,212,False
+cot_zero_shot,5ac03c24554299294b218f5c,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,"Step 1: Identify the magazine that ranked Lisa Pin-Up number 54.
+- From passage [1], Lisa Pin-Up was ranked number 54 in ""Loaded""'s Hot 100 babes in 2002.
+
+Step 2: Find the launch date of ""Loaded"" as a mass-market print publication.
+- From passage [3], ""Loaded"" launched as a mass-market print publication in 1994.
+
+Answer: 1994",1437,102,False
+cot_zero_shot,5abbe3d255429931dba145cb,Both The Wachowskis and Frank McDonald work in which industry?,film,Film and television.,"Step 1: The Wachowskis are described in passage [2] as American film directors, screenwriters, and producers.
+Step 2: Frank McDonald in passage [1] is described as an American film and television director.
+Step 3: Both are associated with film and television industries.
+
+Answer: Film and television.",1228,69,False
+cot_zero_shot,5adf3a195542995534e8c76e,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,**No**,"Step 1: Identify the genre of *Lucia di Lammermoor* from the passages.
+- Passage [1] states: *""Lucia di Lammermoor is a 'dramma tragico' (tragic opera)...""*
+  → This indicates it is a **tragic opera**, not a comic opera.
+
+Step 2: Identify the genre of *The Bartered Bride* from the passages.
+- Passage [2] states: *""The Bartered Bride (German: 'Die verkaufte Braut') is a 1932 German film based on the comic opera...""*
+- Passage [3] states: *""The Bartered Bride (..., 'The Sold Bride') is a comic opera...""*
+  → This confirms it is a **comic opera**.
+
+Step 3: Combine the findings.
+- *Lucia di Lammermoor* is tragic, not comic.
+- *The Bartered Bride* is comic.
+
+Answer: **No**",1531,205,False
+cot_few_shot,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,"Paragraph [1] states that *Libra* (1988) is a novel by Don DeLillo.
+Paragraph [5] says Don DeLillo’s works cover subjects including ""the advent of the digital age,"" among others.
+
+Since the question asks about the advent of something, the most relevant topic from the provided passages is the advent of the digital age.
+
+Answer: digital age",1415,81,False
+cot_few_shot,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"Fort McCoy, Wisconsin","Paragraph [1] states that the **181st Infantry Brigade** is based at **Fort McCoy, Wisconsin**. Paragraph [2] describes **Rock Island Arsenal** as a location in Illinois, but it does not mention the 181st Infantry Brigade being there. Instead, it states that **First Army headquarters** (which oversees the 181st Infantry Brigade) is located at Rock Island Arsenal.
+
+Since the question asks specifically about the headquarters of the **181st Infantry Brigade**, the relevant passage is [1], which states it is based at **Fort McCoy, Wisconsin**.
+
+Answer: Fort McCoy, Wisconsin",2453,134,False
+cot_few_shot,5a85b86d5542994c784ddb63,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,"The question asks about a 2008 American science fiction action film starring Jamie Bell that is loosely based on a 1992 novel.
+
+- Paragraph [1] mentions the 2008 film *Jumper*, which stars Jamie Bell and is loosely based on a 1992 novel.
+- The novel is attributed to Steven Gould in paragraph [1].
+
+No other 2008 film in the provided passages stars Jamie Bell and is a science fiction action film based on a 1992 novel.
+
+Answer: Steven Gould",1713,117,False
+cot_few_shot,5ab588e75542992aa134a351,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,"Paragraph [2] states that **Curcuma** is a genus belonging to the family Zingiberaceae. Paragraph [5] states that **Alopecurus** is a genus in the grass family (Poaceae), not Zingiberaceae.
+
+Answer: Curcuma",1434,59,False
+cot_few_shot,5a8975a4554299515336130d,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,Yes,"Paragraph [6] states that H. P. Lovecraft was an American author who achieved posthumous fame through his influential works of horror fiction.
+
+Paragraph [7] states that Walter Lippmann was an American writer, reporter, and political commentator.
+
+Both paragraphs describe them as authors (Lovecraft explicitly as an author, Lippmann as a writer).
+
+Answer: Yes",2070,78,False
+cot_few_shot,5a7215c255429971e9dc9252,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,"Paragraph [1] states that Detlev Buck is a German film director.
+Paragraph [2] states that David Gordon Green is an American filmmaker.
+
+Since Detlev Buck is German and David Gordon Green is American, the filmmaker who is not German is David Gordon Green.
+
+Answer: David Gordon Green",1370,59,False
+cot_few_shot,5ab5c2ec554299494045f058,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,"Step 1: The question asks about the most sacred part of Glacier National Park according to the Blackfeet.
+Step 2: Paragraph [3] mentions the Two Medicine region in Glacier National Park and states that it was considered sacred ground by several Native American tribes, including the Blackfeet.
+Step 3: It also mentions that the Two Medicine area was considered sacred ground for Vision quests by the Blackfeet.
+Step 4: No other passage mentions a more sacred part of Glacier National Park than Two Medicine according to the Blackfeet.
+
+Answer: Two Medicine",2162,121,False
+cot_few_shot,5ac03c24554299294b218f5c,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,"Paragraph [1] states that Lisa Pin-Up was ranked number 54 in ""Loaded""'s Hot 100 babes in 2002.
+Paragraph [3] states that Loaded launched as a mass-market print publication in 1994.
+
+Answer: 1994",1842,64,False
+cot_few_shot,5abbe3d255429931dba145cb,Both The Wachowskis and Frank McDonald work in which industry?,film,film,"Paragraph [2] states that The Wachowskis are American film directors, screenwriters, and producers. Paragraph [1] states that Frank McDonald was an American film and television director.
+
+Both worked in the **film** industry.
+
+Answer: film",1633,53,False
+cot_few_shot,5adf3a195542995534e8c76e,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No,"Paragraph [1] describes *Lucia di Lammermoor* as a **""dramma tragico"" (tragic opera)**, which means it is a serious, tragic opera—not a comic opera.
+
+Paragraph [2] and [3] describe *The Bartered Bride* as a **""comic opera""** (German: *Die verkaufte Braut*).
+
+Since *Lucia di Lammermoor* is not a comic opera, the answer is no.
+
+Answer: No",1936,99,False

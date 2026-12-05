@@ -3,12 +3,12 @@
 __pycache__/
 .ipynb_checkpoints/
 
-# Corpus: rebuilt by generate_corpus()
-data/corpus.json
-
-# Embeddings: produced by embed_corpus.py; the notebook downloads them from the Hugging Face Hub
 data/*.npz
+data/index/
+data/corpus.json
 
 # Gold files: rewritten by write_formatted_file()
 gold_*.jsondata/corpus.json
 data/corpus.json
+
+

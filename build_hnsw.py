@@ -1,4 +1,8 @@
-# build_hnsw.py: builds the HNSW index in a process without torch
+"""
+How to run file:
+- python -m pip install faiss-cpu huggingface_hub numpy
+- python build_hnsw.py
+"""
 import numpy as np
 import faiss
 from huggingface_hub import hf_hub_download
@@ -7,7 +11,7 @@ path = hf_hub_download(
     repo_id="Katiepreed/distractor_embeddings",
     filename="paragraph_embeddings.npz",
     repo_type="dataset",
-)  # uses the cached copy, no re-download
+)  
 
 vectors = np.ascontiguousarray(np.load(path)["embeddings"], dtype="float32")
 index = faiss.IndexHNSWFlat(vectors.shape[1], 32, faiss.METRIC_INNER_PRODUCT)

@@ -1,0 +1,5 @@
+Method,EM,F1,Precision,Recall,Mean prompt tokens,Mean completion tokens,Truncation rate
+baseline,0.7,0.7,0.7,0.7,1387.8,3.2,0.0
+best_practices,0.5,0.6,0.5666666666666667,0.7,1472.0,3.8,0.0
+cot_zero_shot,0.7,0.75,0.7333333333333333,0.8,1397.8,183.7,0.0
+cot_few_shot,0.8,0.8,0.8,0.8,1802.8,86.5,0.0
