@@ -1,5 +1,5 @@
 Method,ID,Question,Correct answer,Predicted answer,Raw response,prompt_tokens,completion_tokens,truncated
-baseline,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,digital age,1000,3,False
+baseline,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,digital age,1035,3,False
 baseline,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,Arsenal Island,Arsenal Island,2038,4,False
 baseline,5a85b86d5542994c784ddb63,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,Steven Gould,1298,3,False
 baseline,5ab588e75542992aa134a351,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,Curcuma,1019,4,False
@@ -9,7 +9,48 @@ baseline,5ab5c2ec554299494045f058,"According to the Blackfeet, where is the most
 baseline,5ac03c24554299294b218f5c,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1994,1427,5,False
 baseline,5abbe3d255429931dba145cb,Both The Wachowskis and Frank McDonald work in which industry?,film,Film,Film,1218,2,False
 baseline,5adf3a195542995534e8c76e,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No,No,1521,2,False
-best_practices,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,nuclear war,nuclear war,1084,4,False
+baseline,5ab8308a5542992aa3b8c8ad,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,Max Martin,Max Martin,1496,3,False
+baseline,5a85f2125542991dd0999ed0,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway","Tønsberg, Norway",968,7,False
+baseline,5ae7295b5542995703ce8bdc,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,Italy,1213,2,False
+baseline,5ab3e737554299753aec59e1,Were Fred Schneider and Thomas Anders bassists?,no,No,No,998,2,False
+baseline,5a7c27175542990527d55464,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Andrea Hlaváčková,Andrea Hlaváčková,1348,7,False
+baseline,5ae750df5542997b22f6a6bf,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,Indiana,1556,3,False
+baseline,5adc43cf55429944faac24a4,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",Hjørring Idrætsforening and Frederikshavn fI,Hjørring Idrætsforening and Frederikshavn fI,1112,16,False
+baseline,5a812fce55429926c1cdad02,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France","Italy, United States","Italy, United States",1586,5,False
+baseline,5a7412775542993a88ae2efa,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,Métis,1513,4,False
+baseline,5a83736a554299123d8c2130,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,Fabian Nicieza,1251,5,False
+baseline,5a7f55d05542992097ad2f21,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,The Nightmare Before Christmas,1532,6,False
+baseline,5a87a4045542994846c1cdbc,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,Now You See Me,1382,5,False
+baseline,5ae07f6155429906c02daad6,What is the nationality of the person who Space Art opened for in 1981?,French,French,French,1414,2,False
+baseline,5ae129e1554299422ee99616,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Die Walküre,Die Walküre,1323,4,False
+baseline,5ae225aa554299234fd043f4,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam,Gangnam,1385,4,False
+baseline,5abf66265542997ec76fd3f1,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,2005,916,5,False
+baseline,5ae792f15542997b22f6a7b0,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson,Sunny Anderson,987,4,False
+baseline,5ab8f15f5542991b5579f070,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,Paul Meany,1171,4,False
+baseline,5a8b0eb555429949d91db490,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,No,No,1152,2,False
+baseline,5ab83ec055429919ba4e2283,Do Allagoptera and Agathis both produce conifers?,no,No,No,1220,2,False
+baseline,5ae0c77f55429906c02dab45,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",Time 4 Me,Time 4 Me,1538,5,False
+baseline,5ac513d05542994611c8b36d,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,Alpine skiing,Alpine skiing,1100,4,False
+baseline,5adc50cd5542996e685252ff,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,Turkey,1005,3,False
+baseline,5abdb21255429965af743dd5,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,Philadelphia crime family,1354,4,False
+baseline,5ab506b655429942dd415fd3,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,Nassau,797,3,False
+baseline,5a7bc4f855429927d897c03c,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,Naval Air Station South Weymouth,Naval Air Station South Weymouth,1456,9,False
+baseline,5ade0f7f5542997545bbbe38,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,Boonchu Gym,1295,5,False
+baseline,5ae601075542992663a4f239,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,Olaf I Hunger,1330,5,False
+baseline,5adf8aea5542993344016ce9,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,1970,1970,1562,5,False
+baseline,5a8f6cc25542997ba9cb3254,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,Rachamim Talbi,Rachamim Talbi,1114,7,False
+baseline,5ae33d765542992e3233c32c,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,saxophone,1333,4,False
+baseline,5a805306554299485f5985c2,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,Stratton,1002,4,False
+baseline,5a721f3d55429971e9dc929a,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,1908,1908,1335,5,False
+baseline,5ac266d555429963665199a4,"What game can have more players, Ouija or Onyx?",Ouija,Onyx,Onyx,1183,4,False
+baseline,5ab76c145542993667793fdb,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,V-2 rocket,"V-2 rocket
+Yes",1229,7,False
+baseline,5ae393385542994393b9e70d,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),All Progressives Congress,All Progressives Congress,1371,5,False
+baseline,5ab74945554299110f219af7,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,No,1293,2,False
+baseline,5adcc8ca5542990d50227d1a,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",Ruhm,Ruhm,1108,4,False
+baseline,5ab41c945542996a3a969f46,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,1423,10,False
+baseline,5ab60f9c554299637185c65b,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,Brooklyn Navy Yard,Brooklyn Navy Yard,1816,6,False
+best_practices,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,global terrorism,global terrorism,1119,3,False
 best_practices,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"Arsenal Island, Illinois","Arsenal Island, Illinois",2122,6,False
 best_practices,5a85b86d5542994c784ddb63,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,Steven Gould,1383,3,False
 best_practices,5ab588e75542992aa134a351,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,Curcuma,1103,4,False
@@ -19,12 +60,52 @@ best_practices,5ab5c2ec554299494045f058,"According to the Blackfeet, where is th
 best_practices,5ac03c24554299294b218f5c,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1994,1511,5,False
 best_practices,5abbe3d255429931dba145cb,Both The Wachowskis and Frank McDonald work in which industry?,film,Film and television,Film and television,1302,4,False
 best_practices,5adf3a195542995534e8c76e,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No.,No.,1605,3,False
-cot_zero_shot,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,"Step 1: The question asks about the author of *Libra* (1988), which is mentioned in passage [1] as being written by Don DeLillo.
+best_practices,5ab8308a5542992aa3b8c8ad,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,Max Martin,Max Martin,1580,3,False
+best_practices,5a85f2125542991dd0999ed0,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway","Tønsberg, Norway",1052,7,False
+best_practices,5ae7295b5542995703ce8bdc,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,Italy,1297,2,False
+best_practices,5ab3e737554299753aec59e1,Were Fred Schneider and Thomas Anders bassists?,no,No.,No.,1083,3,False
+best_practices,5a7c27175542990527d55464,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Andrea Hlaváčková,Andrea Hlaváčková,1432,7,False
+best_practices,5ae750df5542997b22f6a6bf,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,Indiana,1640,3,False
+best_practices,5adc43cf55429944faac24a4,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",Hjørring Idrætsforening and Frederikshavn fI,Hjørring Idrætsforening and Frederikshavn fI,1196,16,False
+best_practices,5a812fce55429926c1cdad02,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France","Italy, United States","Italy, United States",1670,5,False
+best_practices,5a7412775542993a88ae2efa,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,Métis,1597,4,False
+best_practices,5a83736a554299123d8c2130,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,Fabian Nicieza,1335,5,False
+best_practices,5a7f55d05542992097ad2f21,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,The Nightmare Before Christmas,1616,6,False
+best_practices,5a87a4045542994846c1cdbc,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,Now You See Me,1466,5,False
+best_practices,5ae07f6155429906c02daad6,What is the nationality of the person who Space Art opened for in 1981?,French,French,French,1498,2,False
+best_practices,5ae129e1554299422ee99616,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Die Walküre,Die Walküre,1407,4,False
+best_practices,5ae225aa554299234fd043f4,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam,Gangnam,1469,4,False
+best_practices,5abf66265542997ec76fd3f1,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,2005,1000,5,False
+best_practices,5ae792f15542997b22f6a7b0,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson,Sunny Anderson,1071,4,False
+best_practices,5ab8f15f5542991b5579f070,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,Paul Meany,1255,4,False
+best_practices,5a8b0eb555429949d91db490,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,No.,No.,1236,3,False
+best_practices,5ab83ec055429919ba4e2283,Do Allagoptera and Agathis both produce conifers?,no,No.,No.,1304,3,False
+best_practices,5ae0c77f55429906c02dab45,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",Time 4 Me,Time 4 Me,1622,5,False
+best_practices,5ac513d05542994611c8b36d,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,alpine skiing,alpine skiing,1184,4,False
+best_practices,5adc50cd5542996e685252ff,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,Turkey,1089,3,False
+best_practices,5abdb21255429965af743dd5,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,Philadelphia crime family,1438,4,False
+best_practices,5ab506b655429942dd415fd3,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,Nassau,881,3,False
+best_practices,5a7bc4f855429927d897c03c,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,"The original purpose of Naval Air Station South Weymouth, where VMA-322 was based, is not explicitly stated in the provided passages. However, since VMA-322 was a Marine attack squadron, the base likely supported Marine aviation operations, including training and deployment of attack aircraft. No specific","The original purpose of Naval Air Station South Weymouth, where VMA-322 was based, is not explicitly stated in the provided passages. However, since VMA-322 was a Marine attack squadron, the base likely supported Marine aviation operations, including training and deployment of attack aircraft. No specific",1540,64,True
+best_practices,5ade0f7f5542997545bbbe38,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,Boonchu Gym,1379,5,False
+best_practices,5ae601075542992663a4f239,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,Olaf I Hunger,1414,5,False
+best_practices,5adf8aea5542993344016ce9,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,1970,1970,1646,5,False
+best_practices,5a8f6cc25542997ba9cb3254,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,Rachamim Talbi,Rachamim Talbi,1198,7,False
+best_practices,5ae33d765542992e3233c32c,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,saxophone,1417,4,False
+best_practices,5a805306554299485f5985c2,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,Stratton,1086,4,False
+best_practices,5a721f3d55429971e9dc929a,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,The Wind in the Willows,The Wind in the Willows,1419,7,False
+best_practices,5ac266d555429963665199a4,"What game can have more players, Ouija or Onyx?",Ouija,Onyx,Onyx,1267,4,False
+best_practices,5ab76c145542993667793fdb,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,V-2 rocket; yes,V-2 rocket; yes,1313,7,False
+best_practices,5ae393385542994393b9e70d,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),All Progressives Congress (APC),All Progressives Congress (APC),1455,9,False
+best_practices,5ab74945554299110f219af7,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,No,1377,2,False
+best_practices,5adcc8ca5542990d50227d1a,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",Ruhm,Ruhm,1192,4,False
+best_practices,5ab41c945542996a3a969f46,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,1507,10,False
+best_practices,5ab60f9c554299637185c65b,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,Brooklyn Navy Yard,Brooklyn Navy Yard,1900,6,False
+cot_zero_shot,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,"Step 1: The question asks about the author of *Libra* (1988), which is mentioned in passage [1] as Don DeLillo.
 Step 2: Passage [5] confirms Don DeLillo is an American novelist, playwright, and essayist.
-Step 3: Passage [5] also lists the subjects his works have covered, including ""the advent of the digital age,"" ""politics,"" ""economics,"" and ""global terrorism.""
-Step 4: The question specifically asks about the ""advent of"" something, and the only ""advent"" explicitly mentioned is the ""advent of the digital age.""
+Step 3: Passage [5] also lists the subjects his works have covered, including ""the advent of the digital age,"" ""politics,"" ""economics,"" and ""global terrorism,"" among others.
+Step 4: The question specifically asks about the ""advent of"" something covered in his works. The most relevant phrase from passage [5] is ""the advent of the digital age.""
 
-Answer: digital age",1010,143,False
+Answer: digital age",1045,146,False
 cot_zero_shot,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"**Answer: No** (The 181st Infantry Brigade's headquarters is not located at Rock Island Arsenal; it is based at Fort McCoy, Wisconsin.)","Step 1: The question asks for the location of the **181st Infantry Brigade's headquarters** within the **Rock Island Arsenal**.
 
 Step 2: From passage [1], the **181st Infantry Brigade** is based at **Fort McCoy, Wisconsin**, but it is subordinate to the **First United States Army**, which is headquartered at **Rock Island Arsenal, Illinois** (passage [2]).
@@ -132,12 +213,407 @@ Step 3: Combine the findings.
 - *The Bartered Bride* is comic.
 
 Answer: **No**",1531,205,False
-cot_few_shot,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,"Paragraph [1] states that *Libra* (1988) is a novel by Don DeLillo.
-Paragraph [5] says Don DeLillo’s works cover subjects including ""the advent of the digital age,"" among others.
+cot_zero_shot,5ab8308a5542992aa3b8c8ad,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,Taylor Swift,"Step 1: Identify the writers for ""State of Grace"" from passage [2].
+- ""State of Grace"" was written by Taylor Swift and produced by Nathan Chapman and Swift.
 
-Since the question asks about the advent of something, the most relevant topic from the provided passages is the advent of the digital age.
+Step 2: Identify the writers for ""I Knew You Were Trouble"" from passage [1].
+- ""I Knew You Were Trouble"" was written by Taylor Swift, Max Martin, and Shellback.
 
-Answer: digital age",1415,81,False
+Step 3: Compare the writers of both songs.
+- Both songs were written by Taylor Swift.
+- Neither song was written by Liz Rose, Nathan Chapman, or any other writer mentioned in the passages except for Max Martin and Shellback for ""I Knew You Were Trouble.""
+
+Step 4: Confirm if there is any other common writer besides Taylor Swift.
+- No other common writer is mentioned in the passages for both songs.
+
+Answer: Taylor Swift",1506,173,False
+cot_zero_shot,5a85f2125542991dd0999ed0,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway","Step 1: The question asks about the ""thingstead"" for ""Haugating.""
+Step 2: From passage [2], ""Haugating"" is defined as a Thing (a medieval assembly) in medieval Norway.
+Step 3: The passage also states that Haugating was located at Tønsberg in Vestfold, Norway.
+Step 4: The term ""thingstead"" refers to the location or site of a Thing (assembly), so the ""thingstead"" for Haugating is Tønsberg, Norway.
+
+Answer: Tønsberg, Norway",978,121,False
+cot_zero_shot,5ae7295b5542995703ce8bdc,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,"Step 1: The question asks about the inspiration for the MG EX-E, which is mentioned in passage [1].
+Step 2: Passage [1] states that the MG EX-E was inspired by the Ferrari 308.
+Step 3: Ferrari is an Italian automobile manufacturer, and the Ferrari 308 was primarily sold in Italy and other European countries, but it was also exported globally.
+Step 4: Since Ferrari is an Italian brand, the Ferrari 308 was sold mostly in Italy.
+
+Answer: Italy",1223,110,False
+cot_zero_shot,5ab3e737554299753aec59e1,Were Fred Schneider and Thomas Anders bassists?,no,No.,"Step 1: Identify relevant passages for Fred Schneider.
+- Passage [4] states Fred Schneider is a singer, songwriter, arranger, and musician, but does not mention bass playing.
+- Passage [1] refers to his solo album and the Shake Society, but no mention of bass playing.
+
+Step 2: Identify relevant passages for Thomas Anders.
+- Passage [3] states Thomas Anders is a singer, composer, and record producer, but does not mention bass playing.
+
+Step 3: Confirm if either is a bassist.
+- Neither passage mentions bass playing for Fred Schneider or Thomas Anders.
+
+Answer: No.",1008,127,False
+cot_zero_shot,5a7c27175542990527d55464,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Richard Gasquet,"Step 1: Identify the birth dates of the two players from the provided passages.
+- Richard Gasquet was born on 18 June 1986 (paragraph [2]).
+- Andrea Hlaváčková was born on 10 August 1986 (paragraph [1]).
+
+Step 2: Compare the birth months.
+- June (Richard Gasquet) is earlier than August (Andrea Hlaváčková).
+
+Step 3: Since June comes before August in the same year, Richard Gasquet was born first.
+
+Answer: Richard Gasquet",1358,119,False
+cot_zero_shot,5ae750df5542997b22f6a6bf,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,"Step 1: Identify the composer and lyrics writer for ""Around the World"" from the provided passages.
+- Passage [1] states that ""Around the World"" is a musical based on Jules Verne's novel, with a book by Orson Welles and music and lyrics by Cole Porter.
+
+Step 2: Confirm that Cole Porter wrote both the music and lyrics for the song.
+- Passages [6] and [7] confirm that Cole Porter was an American composer and songwriter who wrote both the lyrics and music for his songs.
+
+Step 3: Find Cole Porter's birthplace.
+- Passage [6] and [7] state that Cole Porter was born in Indiana.
+
+Answer: Indiana",1566,141,False
+cot_zero_shot,5adc43cf55429944faac24a4,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",No information available.,"Step 1: Identify the team that loaned Mikael Anderson to Vendsyssel FF.
+- From passage [1], Mikael Anderson plays for Vendsyssel FF on loan from FC Midtjylland.
+
+Step 2: Determine if FC Midtjylland was formed by a merger of teams.
+- The provided passages do not mention FC Midtjylland’s formation through a merger.
+
+Step 3: Check if any other relevant teams in the passages are related to FC Midtjylland or Vendsyssel FF.
+- Passage [2] mentions Vendsyssel FF is a cooperation between Hjørring Idrætsforening and Frederikshavn fI, but this is unrelated to FC Midtjylland.
+
+Step 4: Since no merger information is provided for FC Midtjylland, we cannot determine the answer from the given passages.
+
+Answer: No information available.",1122,187,False
+cot_zero_shot,5a812fce55429926c1cdad02,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France",Cannot be determined from the provided passages.,"Step 1: Identify the key phrase in the question: ""the first person to interpret Relational quantum mechanics.""
+Step 2: Locate the passage that mentions Relational quantum mechanics (RQM) and its origin. Passage [1] states: ""Relational quantum mechanics (RQM) is an interpretation of quantum mechanics which treats the state of a quantum system as being observer-dependent... This interpretation was first delineated by Carlo Rovelli in a 1994 preprint.""
+
+Step 3: Find any information about Carlo Rovelli’s nationality or countries of work. None of the provided passages mention Rovelli’s nationality or countries of work explicitly.
+
+Step 4: Since the question asks for countries where the first person to interpret RQM worked, and no direct information is given about Rovelli’s countries of work in the passages, we cannot determine this from the provided text.
+
+Answer: Cannot be determined from the provided passages.",1596,198,False
+cot_zero_shot,5a7412775542993a88ae2efa,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,"Step 1: The question asks about the groups Father Con Scollen evangelized that have mixed descent from Indigenous peoples of the Americas and French, English, or Scottish ancestry.
+
+Step 2: From passage [1], Father Con Scollen worked among the Blackfoot, Cree, and Métis peoples.
+
+Step 3: From passage [3], Métis are members of ethnic groups indigenous to Canada and parts of the United States who trace their descent to Indigenous peoples of the Americas and French, English, and Scottish peoples.
+
+Step 4: Therefore, Father Con Scollen evangelized the Métis, who have the mixed descent described in the question.
+
+Answer: Métis",1523,137,False
+cot_zero_shot,5a83736a554299123d8c2130,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,"Step 1: The question asks for a Marvel Comics character created by Rob Liefeld who has Flag-Smasher as an adversary.
+Step 2: From passage [1], Flag-Smasher is a Marvel Comics villain who has fought Captain America, The Punisher, Deadpool, etc.
+Step 3: From passage [5], Deadpool is created by Rob Liefeld and Fabian Nicieza and has Flag-Smasher as an adversary (as listed in passage [1]).
+Step 4: The other creator of Deadpool is Fabian Nicieza.
+
+Answer: Fabian Nicieza",1261,124,False
+cot_zero_shot,5a7f55d05542992097ad2f21,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,"Step 1: Identify the films Glenn Shadix is mentioned in.
+- From passage [1], Glenn Shadix is known for his role in ""Beetlejuice"" (1988) and as the voice of the Mayor of Halloween Town in ""The Nightmare Before Christmas"" (1993).
+- From passage [7], Glenn Shadix is also mentioned as part of the voice cast for ""The Nightmare Before Christmas"" (1993).
+- From passage [10], Glenn Shadix is also in ""Dunston Checks In"" (1996).
+
+Step 2: Confirm the films directed by Tim Burton.
+- ""Beetlejuice"" (1988) is directed by Tim Burton (passage [5]).
+- ""The Nightmare Before Christmas"" (1993) is directed by Henry Selick but conceived and produced by Tim Burton (passage [7]).
+
+Step 3: Determine which film, besides ""Beetlejuice,"" Glenn Shadix is known for, excluding Tim Burton-directed films other than ""Beetlejuice.""
+- ""The Nightmare Before Christmas"" is a film Glenn Shadix is known for, but it is not directed by Tim Burton (though Burton is involved in production/conception).
+- ""Dunston Checks In"" is another film Glenn Shadix is known for, but it is unrelated to Tim Burton.
+
+Step 4: Since the question asks for another film besides ""Beetlejuice"" that Glenn Shadix is known for, and specifically in relation to Tim Burton, the most relevant answer is ""The Nightmare Before Christmas,"" as it is a notable film he is associated with and involves Tim Burton's creative influence.
+
+Answer: The Nightmare Before Christmas",1542,376,False
+cot_zero_shot,5a87a4045542994846c1cdbc,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,"Step 1: Identify the two-time Academy Award nominee from the television sitcom ""Cheers.""
+- From passage [5], Woody Harrelson is a two-time Academy Award nominee and was part of the sitcom ""Cheers.""
+
+Step 2: Find the 2013 American heist thriller film directed by Louis Leterrier.
+- From passage [1], ""Now You See Me"" is a 2013 American heist thriller film directed by Louis Leterrier.
+
+Step 3: Check if Woody Harrelson appears in ""Now You See Me.""
+- From passage [1], the cast of ""Now You See Me"" includes Woody Harrelson.
+
+Answer: Now You See Me",1392,147,False
+cot_zero_shot,5ae07f6155429906c02daad6,What is the nationality of the person who Space Art opened for in 1981?,French,French,"Step 1: The question asks about the nationality of the person Space Art opened for in 1981.
+Step 2: From passage [1], Space Art opened for Jean-Michel Jarre in 1981.
+Step 3: Jean-Michel Jarre is a French musician.
+Step 4: Therefore, the nationality of the person Space Art opened for in 1981 is French.
+
+Answer: French",1424,89,False
+cot_zero_shot,5ae129e1554299422ee99616,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Cendrillon.,"Step 1: From passage [1], *Die Walküre* is a music drama in **three acts**.
+Step 2: From passage [2], *Cendrillon* (Massenet) is an opera in **four acts**.
+Step 3: Other versions of *Cendrillon* (Isouard, Viardot, ballet, film) have either **three acts** or are not operas.
+Step 4: Comparing the act counts, *Cendrillon* (Massenet) has more acts than *Die Walküre*.
+
+Answer: Cendrillon.",1333,124,False
+cot_zero_shot,5ae225aa554299234fd043f4,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam district,"Step 1: Identify the relevant passage(s) for Lee Min-ho’s first leading film role in 2015.
+- Passage [1] states: ""Lee starred in his first leading role in film with *Gangnam Blues* (2015).""
+
+Step 2: Determine the setting of *Gangnam Blues*.
+- Passage [8] states: ""*Gangnam Blues* is set in the 1970s against the backdrop of the real estate development of Seoul's **Gangnam district**.""
+
+Step 3: Confirm that *Gangnam Blues* is indeed Lee Min-ho’s first leading film role.
+- Passage [1] confirms this is his first leading film role.
+
+Answer: Gangnam district",1395,156,False
+cot_zero_shot,5abf66265542997ec76fd3f1,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,"Step 1: The question asks for the birth year of the baby whose death is central to the Casey Anthony case.
+Step 2: Passage [3] states that Caylee Marie Anthony was born on August 9, 2005.
+Step 3: Caylee is the baby whose death is central to the Casey Anthony case.
+
+Answer: 2005",926,78,False
+cot_zero_shot,5ae792f15542997b22f6a7b0,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson,"Step 1: Identify the relevant passage for ""Top 5 Restaurants.""
+- Passage [1] states: ""Top 5 Restaurants is an American food-themed television series... presented by chefs Sunny Anderson and Geoffrey Zakarian.""
+
+Step 2: Confirm that Sunny Anderson and Geoffrey Zakarian are Food Network personalities.
+- Passage [1] mentions they are chefs presenting the show.
+- Passage [8] and [9] mention Sunny Anderson and Geoffrey Zakarian as Food Network chefs, confirming their association with Food Network.
+
+Step 3: No conflicting information is found in other passages.
+
+Answer: Sunny Anderson",997,125,False
+cot_zero_shot,5ab8f15f5542991b5579f070,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,"Step 1: Identify the nationality of Paul Meany.
+- From passage [2], Paul Meany is described as a lead singer and keyboardist for the indie band Mutemath. There is no mention of his nationality in this passage, but he is associated with Franklin, TN (Tennessee, USA).
+
+Step 2: Identify the nationality of Floor Jansen.
+- From passage [1], Floor Jansen is described as a Dutch singer, songwriter, and vocal coach.
+
+Step 3: Confirm nationality based on the information.
+- Paul Meany is associated with Franklin, TN, which is in the United States.
+- Floor Jansen is explicitly stated to be Dutch.
+
+Answer: Paul Meany",1181,142,False
+cot_zero_shot,5a8b0eb555429949d91db490,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,**Yes**.,"Step 1: From passage [1] and [2], *Il mondo della luna* is an opera by Galuppi (Italian) and later adapted by Haydn (Austrian, associated with German-speaking regions). The libretto was by Carlo Goldoni (Italian), but Haydn’s version was performed in Hungary (then part of the Habsburg Empire, German-speaking areas) and titled in German (*Die Welt auf dem Monde*). This suggests a connection to German opera through Haydn’s adaptation.
+
+Step 2: From passage [4], *Dalibor* is a Czech opera by Bedřich Smetana with a German-language libretto (later translated into Czech). This explicitly ties *Dalibor* to German opera.
+
+Step 3: Both works have ties to German opera: *Il mondo della luna* through Haydn’s German-language adaptation, and *Dalibor* through its original German libretto.
+
+Answer: **Yes**.",1162,192,False
+cot_zero_shot,5ab83ec055429919ba4e2283,Do Allagoptera and Agathis both produce conifers?,no,No.,"Step 1: Identify whether **Allagoptera** produces conifers.
+- From passage [2], Allagoptera is a genus of flowering plants in the palm family (Cocoeae). Flowering plants are angiosperms, not conifers (which are gymnosperms). Therefore, Allagoptera does not produce conifers.
+
+Step 2: Identify whether **Agathis** produces conifers.
+- From passage [1], Agathis is a genus of evergreen trees in the Araucariaceae family, which is part of the ancient group of conifers (Pinophyta). Conifers are gymnosperms, so Agathis produces conifers.
+
+Step 3: Combine the findings.
+- Allagoptera does not produce conifers, but Agathis does.
+
+Answer: No.",1230,172,False
+cot_zero_shot,5ae0c77f55429906c02dab45,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",Time 4 Me,"Step 1: Identify the relevant passages.
+- Passage [1] mentions Becca (Ghanaian singer) and her albums, including ""Time 4 Me"" (2013), which features guest appearances.
+- Passage [2] mentions King Ayisoba (Albert Apoozore), a Ghanaian traditional musician known for his unique style of music alongside the kologo.
+
+Step 2: Check if King Ayisoba appears on Becca’s albums.
+- Passage [1] lists guest appearances on Becca’s ""Time 4 Me"" album, including King Ayisoba.
+
+Step 3: Confirm no other Becca albums mention King Ayisoba.
+- Becca’s debut album, ""Sugar"" (2007), does not mention King Ayisoba.
+
+Answer: Time 4 Me",1548,170,False
+cot_zero_shot,5ac513d05542994611c8b36d,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,alpine skiing,"Step 1: From passage [1], Phil Mahre is described as a former World Cup alpine ski racer.
+Step 2: From passage [2], Mikaela Shiffrin is described as an American World Cup alpine ski racer.
+Step 3: Both Phil Mahre and Mikaela Shiffrin are involved in alpine skiing.
+
+Answer: alpine skiing",1110,75,False
+cot_zero_shot,5adc50cd5542996e685252ff,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,"Step 1: The first passage (1) states that Veliefendi Race Course is located in the Veliefendi neighborhood of Zeytinburnu district in Istanbul, Turkey.
+Step 2: The second passage (2) states that Çırağan Palace is located on the European shore of the Bosporus, between Beşiktaş and Ortaköy in Istanbul, Turkey.
+Step 3: Both locations are explicitly mentioned to be in Istanbul, Turkey.
+
+Answer: Turkey",1015,98,False
+cot_zero_shot,5abdb21255429965af743dd5,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,"Step 1: Identify the relevant passage(s) for ""Frank Monte.""
+- Passage [2] is the only one that mentions Frank Monte directly.
+
+Step 2: Extract information about Frank Monte’s criminal organization from passage [2].
+- The passage states: ""Frank Monte ... was a member of the Philadelphia crime family.""
+
+Step 3: Confirm no other passages contradict or provide additional relevant information.
+- No other passages mention Frank Monte or his criminal organization.
+
+Answer: Philadelphia crime family",1364,99,False
+cot_zero_shot,5ab506b655429942dd415fd3,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,"Step 1: The question asks for the census-designated place (CDP) in the town of North Hempstead where Singwango Secondary School had a sister school.
+Step 2: From passage [1], Singwango Secondary School had a sister school in Carle Place, New York.
+Step 3: Check if Carle Place is a CDP in the town of North Hempstead. The provided passages do not explicitly mention Carle Place, but we know from [9] that the Great Neck School District is in North Hempstead and serves parts of Manhasset and New Hyde Park. However, Carle Place is not mentioned in these passages.
+Step 4: Check if Carle Place is in Nassau County. Since the Great Neck School District is in Nassau County and Carle Place is in Nassau County (based on general knowledge, though not explicitly stated in the passages), we can infer Carle Place is in Nassau County.
+Step 5: The question specifically asks for the county of New York where the sister school is located in the town of North Hempstead. Since Carle Place is not explicitly mentioned in the passages as being in North Hempstead, but it is in Nassau County, and North Hempstead is part of Nassau County, we can conclude the county is Nassau.
+
+Answer: Nassau",807,273,False
+cot_zero_shot,5a7bc4f855429927d897c03c,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,Unknown,"Step 1: Identify the base of VMA-322 from the provided passages.
+- Passage [1] states that VMA-322 was based at Naval Air Station South Weymouth, Massachusetts.
+
+Step 2: Check if any passage mentions Naval Air Station South Weymouth or its original purpose.
+- None of the passages explicitly mention Naval Air Station South Weymouth or its original purpose.
+
+Step 3: Check if any other Naval Air Stations in Massachusetts are mentioned and their original purpose.
+- Passage [5] mentions Naval Air Station Chatham, Massachusetts, which was established as a blimp base during World War I.
+
+Step 4: Since Naval Air Station South Weymouth is not mentioned in the passages, and no direct information about its original purpose is provided, we can only infer based on the context of nearby bases or general naval air station purposes.
+- Naval Air Stations were often used for training, support, or operational purposes, but without explicit details, we cannot determine the exact original purpose of Naval Air Station South Weymouth.
+
+Step 5: Since no direct information is available, we cannot provide a definitive answer based on the given passages.
+
+Answer: Unknown",1466,245,False
+cot_zero_shot,5ade0f7f5542997545bbbe38,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,"Step 1: Identify Angela Rivera-Parr’s husband from the provided passages.
+- Passage [1] states that Angela Rivera-Parr is married to John Wayne Parr.
+
+Step 2: Find information about John Wayne Parr’s gym or training base.
+- Passage [9] mentions John Wayne Parr as a kickboxer and boxer who fights out of Boonchu Gym in Gold Coast, Queensland.
+
+Step 3: Confirm that this gym is related to John Wayne Parr’s fighting career.
+- Passage [9] explicitly states that Parr fights out of Boonchu Gym.
+
+Answer: Boonchu Gym",1305,129,False
+cot_zero_shot,5ae601075542992663a4f239,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,"Step 1: Identify the king who married Boedil Thurgotsdatter.
+- From passage [1], Boedil Thurgotsdatter married Eric I of Denmark.
+
+Step 2: Identify the previous king to Eric I of Denmark.
+- From passage [2], Eric I succeeded Olaf I Hunger as King of Denmark in 1095.
+
+Step 3: Confirm Olaf I Hunger was the previous king.
+- Passage [2] states Olaf I Hunger reigned before Eric I.
+
+Answer: Olaf I Hunger",1340,111,False
+cot_zero_shot,5adf8aea5542993344016ce9,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,Not enough information,"Step 1: Identify the relevant passage for Rachel Noerdlinger.
+- Passage [1] states: ""Rachel Noerdlinger (born November 14, 1970) is an American publicist. She is the former chief of staff to New York City Mayor Bill de Blasio's wife Chirlane McCray.""
+
+Step 2: Determine the woman who was the chief of staff to Rachel Noerdlinger.
+- From Passage [1], Rachel Noerdlinger was the chief of staff to Chirlane McCray.
+
+Step 3: Find the birth year of Chirlane McCray.
+- The provided passages do not mention Chirlane McCray’s birth year directly.
+
+Since the birth year of Chirlane McCray is not provided in the passages, I cannot determine the exact year.
+
+Answer: Not enough information",1572,178,False
+cot_zero_shot,5a8f6cc25542997ba9cb3254,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,Rachamim Talbi,"Step 1: Identify the ninth FIFA World Cup.
+- The FIFA World Cup began in 1930. Counting the editions:
+  1. 1930 (Uruguay)
+  2. 1934 (Italy)
+  3. 1938 (France)
+  4. 1950 (Brazil)
+  5. 1954 (Switzerland)
+  6. 1958 (Sweden)
+  7. 1962 (Chile)
+  8. 1966 (England)
+  9. 1970 (Mexico)
+
+Step 2: Find the Israeli football forward(s) who participated in the 1970 FIFA World Cup.
+- From the passages, George Borba (passage [5]) and Rachamim Talbi (passage [6]) are Israeli football forwards.
+- Both are mentioned as part of the Israel squad for the 1970 World Cup.
+
+Step 3: Confirm if either participated in the 9th FIFA World Cup (1970).
+- Both George Borba and Rachamim Talbi are linked to the 1970 World Cup.
+
+Step 4: Since the question asks for an Israeli football forward, either could be an answer. Rachamim Talbi is explicitly mentioned as a forward, while George Borba is also a forward but less explicitly highlighted as such in the passage.
+
+Answer: Rachamim Talbi",1124,319,False
+cot_zero_shot,5ae33d765542992e3233c32c,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,"Step 1: The question asks about the artist whose music was finally released by Rendezvous Music post-2008.
+From passage [1], Rendezvous Music is part of the Mack Avenue Records label group since August 2008. It mentions artists like Kirk Whalum, Jonathan Butler, Kyle Eastwood, and Wayman Tisdale as current or previously released artists post-2008.
+
+Step 2: The question focuses on the instrument played by the artist whose music was released post-2008. The passage mentions ""previously unreleased music by Wayman Tisdale"" as part of the label's releases post-2008.
+
+Step 3: Wayman Tisdale is known for playing the saxophone. This is a well-known fact in jazz music circles, though not explicitly stated in the provided passages.
+
+Step 4: Since the other artists (Kirk Whalum, Jonathan Butler, Kyle Eastwood) are not explicitly associated with a specific instrument in the passages, and Wayman Tisdale is mentioned as having previously unreleased music, he is the most relevant artist here.
+
+Answer: saxophone",1343,240,False
+cot_zero_shot,5a805306554299485f5985c2,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,"Step 1: The question asks for the village within Eustis, Maine, where the Ora Blanchard House is located.
+Step 2: From passage [3], Eustis includes the village of Stratton.
+Step 3: From passage [1], the Ora Blanchard House is located in Stratton, Maine.
+Step 4: Therefore, the Ora Blanchard House is located in the village of Stratton, which is part of Eustis, Maine.
+
+Answer: Stratton",1012,99,False
+cot_zero_shot,5a721f3d55429971e9dc929a,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,The novel *The Wind in the Willows* (1908).,"Step 1: Identify the publication/production dates from the relevant passages.
+- The novel *The Wind in the Willows* was published in **1908** (passage [2]).
+- The film *Zokkomon* was released in **2011** (passage [10]).
+
+Step 2: Compare the dates.
+- 1908 (novel) is earlier than 2011 (film).
+
+Answer: The novel *The Wind in the Willows* (1908).",1345,116,False
+cot_zero_shot,5ac266d555429963665199a4,"What game can have more players, Ouija or Onyx?",Ouija,Ouija,"Step 1: Identify the number of players for each game from the provided passages.
+- Passage [1] states that Onyx is a **two-player** abstract strategy board game.
+- Passages [3], [4], [5], [7], and [8] describe Ouija as a **group activity involving multiple people** (typically more than two), as it is played by participants placing their fingers on the planchette to spell out words.
+
+Step 2: Compare the number of players.
+- Onyx is explicitly designed for **two players**.
+- Ouija is designed for **multiple players** (usually more than two).
+
+Answer: Ouija",1193,136,False
+cot_zero_shot,5ab76c145542993667793fdb,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,"V-2 rocket, V-2 rocket program","Step 1: From passage [2], Wernher von Braun is credited with inventing the **V-2 rocket** for Nazi Germany.
+Step 2: From passage [1], Helmut Gröttrup was a manager for Wernher von Braun in the **V-2 rocket program** and was specifically the program manager for remote guidance and control at Peenemünde Army Research Center during 1940.
+
+Answer: V-2 rocket, V-2 rocket program",1239,101,False
+cot_zero_shot,5ae393385542994393b9e70d,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),People's Democratic Party (PDP),"Step 1: Identify the relevant passage(s) for Nigeria’s political context.
+- Passage [1] discusses the All Progressives Congress (APC) and its victory in the 2015 Nigerian presidential election, defeating the incumbent President Goodluck Jonathan (of the People’s Democratic Party, PDP).
+- Passage [10] mentions the Action Congress of Nigeria (ACN), a major political party in Nigeria, but does not explicitly state it as the main opposition party during the time of the APC’s rise.
+
+Step 2: Determine the main opposition party to the President of Nigeria.
+- Passage [1] states that the APC won the 2015 election and became the governing party, while the People’s Democratic Party (PDP) was the opposition party that lost the election.
+- The PDP is not mentioned in the provided passages, but it is the incumbent party defeated by APC in 2015, making it the main opposition party to the APC-led government.
+
+Step 3: Confirm if any other party is mentioned as opposition in Nigeria.
+- Passage [10] mentions ACN as a major party but does not state it as the main opposition party to the APC-led government.
+- No other passage explicitly names the opposition party to the Nigerian President after 2015.
+
+Step 4: Conclude the main opposition party to the President of Nigeria based on the provided passages.
+- The PDP is the main opposition party to the APC-led government after the 2015 election.
+
+Answer: People's Democratic Party (PDP)",1381,325,False
+cot_zero_shot,5ab74945554299110f219af7,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,"Step 1: Check if Jerome Robbins is an American filmmaker.
+- From passage [2], Jerome Robbins is described as an American choreographer, director, dancer, and theater producer. He worked in classical ballet, Broadway, and films/TV. While he directed films, his primary identity is not as a filmmaker but as a choreographer and theater director. So, he is American but not primarily a filmmaker.
+
+Step 2: Check if K-Michel Parandi is an American filmmaker.
+- From passage [1], K-Michel Parandi is described as a New-York based screenwriter and film director. This explicitly states he is a filmmaker.
+
+Step 3: Combine the findings.
+- Jerome Robbins is American but primarily known for choreography/theater, not primarily as a filmmaker.
+- K-Michel Parandi is explicitly a filmmaker.
+
+Answer: No",1303,172,False
+cot_zero_shot,5adcc8ca5542990d50227d1a,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",Fame,"Step 1: Identify the relevant passage for the 2009 novel ""Fame.""
+- Passage [2] states: ""Fame (German: Ruhm) is a 2009 novel by the Austrian-German writer Daniel Kehlmann.""
+
+Step 2: Determine the best-known work of this author.
+- Passage [2] also mentions the subtitle of the novel: ""A novel in nine episodes,"" but does not specify a ""best work"" title.
+- However, the passage does not provide a specific title for Kehlmann’s best work, so we rely on the context of the question, which asks for the best work titled something.
+
+Step 3: Since the question is about the best work of the author of ""Fame,"" and no other passage explicitly states a best-known work by Kehlmann, we must conclude that the best-known work is the novel itself, ""Fame,"" unless another passage contradicts this.
+
+Step 4: No other passage mentions a different best-known work by Kehlmann, so we conclude that the best-known work is the novel ""Fame"" itself.
+
+Answer: Fame",1118,236,False
+cot_zero_shot,5ab41c945542996a3a969f46,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,"Step 1: Identify the movies in question from the provided passages.
+- The Super Snail Adventure is mentioned in passage [8].
+- Cloudy with a Chance of Meatballs is mentioned in passages [1], [2], [3], [4], and [7].
+
+Step 2: Check if The Super Snail Adventure is based on a children's book.
+- Passage [8] does not mention a children's book as the basis for The Super Snail Adventure. It only states it is based on the animated television series ""Pleasant Goat and Big Big Wolf.""
+
+Step 3: Check if Cloudy with a Chance of Meatballs is based on a children's book.
+- Passage [2] states that Cloudy with a Chance of Meatballs is an American children's book written by Judi Barrett and illustrated by Ron Barrett.
+- Passage [4] confirms the film is loosely based on the 1978 children's book of the same name.
+
+Answer: Cloudy with a Chance of Meatballs",1433,215,False
+cot_zero_shot,5ab60f9c554299637185c65b,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,"Brooklyn Navy Yard, New York","Step 1: Identify the location of Lady Gaga's ArtRave event.
+- From passage [2], ArtRave was held in a large warehouse in the Brooklyn Navy Yard in New York.
+
+Step 2: Confirm if the Brooklyn Navy Yard is a shipyard.
+- The Brooklyn Navy Yard is historically known as a shipyard and naval base, which aligns with the description in passage [2].
+
+Step 3: Verify if the Brooklyn Navy Yard is still used for shipyard purposes today.
+- While the Brooklyn Navy Yard is primarily used for other industrial and cultural purposes now, it was originally established as a shipyard in 1801 and operated as such for many years.
+
+Step 4: Conclude the area of the shipyard where ArtRave was held.
+- Since ArtRave was held in the Brooklyn Navy Yard, the area of the shipyard is the Brooklyn Navy Yard, New York.
+
+Answer: Brooklyn Navy Yard, New York",1826,197,False
+cot_few_shot,5ae16efe55429920d52343d3,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,the advent of the digital age,"Let's analyze the provided Wikipedia paragraphs step by step to answer the question:
+
+The question asks about the American essayist who wrote the novel *Libra* and whose works cover the advent of a specific topic.
+
+- Paragraph [1] states that *Libra* (1988) is a novel written by Don DeLillo.
+- Paragraph [5] provides information about Don DeLillo, stating that his works have covered subjects such as ""the advent of the digital age,"" among others.
+
+Since the question specifically asks about the advent of something, and the only relevant mention in the provided passages is ""the advent of the digital age,"" this is the most likely answer.
+
+Answer: the advent of the digital age",1450,149,False
 cot_few_shot,5a8d54c75542994ba4e3dc75,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"Fort McCoy, Wisconsin","Paragraph [1] states that the **181st Infantry Brigade** is based at **Fort McCoy, Wisconsin**. Paragraph [2] describes **Rock Island Arsenal** as a location in Illinois, but it does not mention the 181st Infantry Brigade being there. Instead, it states that **First Army headquarters** (which oversees the 181st Infantry Brigade) is located at Rock Island Arsenal.
 
 Since the question asks specifically about the headquarters of the **181st Infantry Brigade**, the relevant passage is [1], which states it is based at **Fort McCoy, Wisconsin**.
@@ -189,3 +665,307 @@ Paragraph [2] and [3] describe *The Bartered Bride* as a **""comic opera""** (Ge
 Since *Lucia di Lammermoor* is not a comic opera, the answer is no.
 
 Answer: No",1936,99,False
+cot_few_shot,5ab8308a5542992aa3b8c8ad,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,None,"Step 1: Identify the writers of ""State of Grace"" from paragraph [2].
+- ""State of Grace"" was written by Taylor Swift and produced by Nathan Chapman and Swift.
+
+Step 2: Identify the writers of ""I Knew You Were Trouble"" from paragraph [1].
+- ""I Knew You Were Trouble"" was written by Taylor Swift, Max Martin, and Shellback.
+
+Step 3: Compare the writers excluding Taylor Swift.
+- ""State of Grace"" does not mention Max Martin or Shellback.
+- ""I Knew You Were Trouble"" does not mention Nathan Chapman.
+
+Step 4: Check if there is any overlap in co-writers or producers mentioned in both paragraphs.
+- Neither song lists the same co-writer or producer other than Taylor Swift.
+
+Step 5: Since neither song shares a co-writer or producer other than Taylor Swift, check if there is any other connection in the provided paragraphs.
+- None of the other paragraphs mention a shared writer or producer for these songs.
+
+Answer: None",1911,211,False
+cot_few_shot,5a85f2125542991dd0999ed0,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway","The term ""thingstead"" refers to the location where a *Thing* (a medieval assembly or parliament) was held. The passage about **Haugating** (paragraph [2]) states that it was located at **Tønsberg** in **Vestfold, Norway**.
+
+Answer: Tønsberg, Norway",1383,67,False
+cot_few_shot,5ae7295b5542995703ce8bdc,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,"The question asks about the inspiration for the MG EX-E concept car and the country where the inspired car was sold mostly.
+
+- Paragraph [1] states that the MG EX-E was inspired by the **Ferrari 308**.
+- Ferrari is an Italian automobile manufacturer, and its cars are primarily sold in Italy and globally, but Italy is the country where Ferrari is based and where it was originally established and sold most prominently before expanding internationally.
+
+Since Ferrari is an Italian brand and the MG EX-E was directly inspired by it, the answer is Italy.
+
+Answer: Italy",1628,116,False
+cot_few_shot,5ab3e737554299753aec59e1,Were Fred Schneider and Thomas Anders bassists?,no,No,"1. Paragraph [4] states that **Fred Schneider** is best known as the frontman of the rock band The B-52's, but it does not mention him as a bassist. The B-52's are known for their eclectic mix of punk, new wave, and funk, but Fred Schneider is primarily recognized as a vocalist and songwriter, not a bassist.
+
+2. Paragraph [3] states that **Thomas Anders** is a singer, composer, and record producer. There is no mention of him being a bassist or playing bass in any capacity.
+
+3. Neither passage explicitly states that either Fred Schneider or Thomas Anders played bass.
+
+Answer: No",1413,139,False
+cot_few_shot,5a7c27175542990527d55464,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Richard Gasquet,"Paragraph [1] states Andrea Hlaváčková was born on **10 August 1986**.
+Paragraph [2] states Richard Gasquet was born on **18 June 1986**.
+
+Since June is earlier than August, Richard Gasquet is older than Andrea Hlaváčková.
+
+Answer: Richard Gasquet",1763,71,False
+cot_few_shot,5ae750df5542997b22f6a6bf,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,"The question asks about the composer who wrote the music and lyrics to ""Around the World."" From the provided Wikipedia passages, the only musical work explicitly titled ""Around the World"" is the 1946 Broadway musical based on Jules Verne's novel.
+
+- Paragraph [1] states that the musical ""Around the World"" was based on the Jules Verne novel ""Around the World in Eighty Days"" and had a book by Orson Welles, music and lyrics by Cole Porter.
+- Paragraphs [6] and [7] provide biographical information about Cole Porter, including his birthplace.
+
+Cole Porter was born in Indiana, as mentioned in paragraphs [6] and [7].
+
+Answer: Indiana",1971,144,False
+cot_few_shot,5adc43cf55429944faac24a4,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",Not enough information,"Let's analyze the relevant paragraphs step by step:
+
+- Paragraph [1] mentions Mikael Anderson plays for **Vendsyssel FF on loan from FC Midtjylland**.
+- Paragraph [2] states that **Vendsyssel FF** is a cooperation between **Hjørring Idrætsforening (Hjørring IF)** and **Frederikshavn fI**, but this does not relate to the loan team.
+- The question asks about the teams that merged to form the team that loaned Mikael Anderson (FC Midtjylland).
+
+Since the provided passages do not mention any mergers involving FC Midtjylland, we cannot determine the answer from the given information.
+
+Answer: Not enough information",1527,152,False
+cot_few_shot,5a812fce55429926c1cdad02,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France","Italy, France","Step 1: Identify the key phrase in the question: ""the first person to interpret Relational quantum mechanics.""
+Step 2: Locate the relevant passage. Paragraph [1] states that ""Relational quantum mechanics (RQM) ... was first delineated by Carlo Rovelli in a 1994 preprint.""
+Step 3: Find information about Carlo Rovelli’s countries of work or origin. The provided passages do not mention Carlo Rovelli’s countries of work or origin directly.
+Step 4: Since the passages do not provide this information, I will use general knowledge to answer. Carlo Rovelli is an Italian theoretical physicist, and he has worked primarily in France (at the Centre de Physique Théorique in Marseille).
+
+Answer: Italy, France",2001,164,False
+cot_few_shot,5a7412775542993a88ae2efa,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,"The question asks about the groups Father Con Scollen evangelized that have traces of descent from Indigenous peoples of the Americas and French, English, and Scottish.
+
+From paragraph [1]:
+- Father Con Scollen worked among the **Blackfoot, Cree, and Métis** peoples.
+
+From paragraph [3]:
+- Métis are members of ethnic groups indigenous to Canada and parts of the United States who trace their descent to Indigenous peoples of the Americas and French, English, and Scottish.
+
+Since the question specifically asks about groups with traces of descent from Indigenous peoples of the Americas and French, English, and Scottish, the relevant group here is the **Métis**.
+
+The Blackfoot and Cree are Indigenous peoples of the Americas, but the question specifies a group with mixed descent including French, English, and Scottish, which aligns with the Métis.
+
+Answer: Métis",1928,176,False
+cot_few_shot,5a83736a554299123d8c2130,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,"The question asks for a Marvel Comics character created by Rob Liefeld, with Flag-Smasher as one of his adversaries, and the other creator of this character.
+
+- Paragraph [1] mentions Flag-Smasher as a Marvel Comics villain who has fought Captain America, The Punisher, Moon Knight, Ghost Rider, The Runaways, The Liberteens, and Deadpool.
+- Paragraph [5] states that Deadpool (Wade Wilson) was created by artist/writer Rob Liefeld and writer Fabian Nicieza.
+- Since Deadpool is listed as an adversary of Flag-Smasher in paragraph [1], and Deadpool was created by Rob Liefeld and Fabian Nicieza, this fits the criteria.
+
+Therefore, the other creator of the character is Fabian Nicieza.
+
+Answer: Fabian Nicieza",1666,171,False
+cot_few_shot,5a7f55d05542992097ad2f21,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,"Paragraph [1] states that Glenn Shadix is known for his role as Otho in *Beetlejuice* (1988) and as the voice of the Mayor of Halloween Town in *The Nightmare Before Christmas* (1993).
+
+Paragraph [7] confirms that Glenn Shadix voiced the Mayor of Halloween Town in *The Nightmare Before Christmas*.
+
+No other films are mentioned in the provided passages, so the only other film Glenn Shadix is known for here is *The Nightmare Before Christmas*.
+
+Answer: The Nightmare Before Christmas",1947,120,False
+cot_few_shot,5a87a4045542994846c1cdbc,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,"Let's analyze the question step by step:
+
+- The question asks for a **2013 American heist thriller film** directed by **Louis Leterrier**.
+- From paragraph [2], Louis Leterrier directed *Now You See Me* (2013).
+- From paragraph [5], Woody Harrelson (a two-time Academy Award nominee for the TV sitcom *Cheers*) played Merritt McKinney in *Now You See Me*.
+- The film *Now You See Me* is a heist thriller, fitting the description in the question.
+
+Answer: Now You See Me",1797,124,False
+cot_few_shot,5ae07f6155429906c02daad6,What is the nationality of the person who Space Art opened for in 1981?,French,French,"The question asks for the nationality of the person Space Art opened for in 1981.
+
+- Paragraph [1] states that Space Art opened for Jean-Michel Jarre in 1981.
+- Jean-Michel Jarre is a French musician (common knowledge from the context of electronic music and the name itself).
+
+No other nationality is mentioned in the provided passages.
+
+Answer: French",1829,80,False
+cot_few_shot,5ae129e1554299422ee99616,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Neither (they have the same number of acts),"Paragraph [1] states that *Die Walküre* is a music drama in **three acts**.
+Paragraph [3] states that *Cendrillon* (Isouard) is an opera in **three acts**, while Paragraph [4] states that *Cendrillon* (Viardot) is a chamber operetta in **three acts**. Paragraph [2] does not mention the number of acts for *Cendrillon* (Massenet), but since the question does not specify which *Cendrillon* version to compare, we assume the most commonly referenced versions (Isouard or Viardot) both have three acts.
+
+Since both have three acts, they are equal in number of acts.
+
+Answer: Neither (they have the same number of acts)",1738,162,False
+cot_few_shot,5ae225aa554299234fd043f4,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam,"Paragraph [1] states that Lee Min-ho (born 1987) starred in his first leading film role in ""Gangnam Blues"" in 2015.
+Paragraph [8] says ""Gangnam Blues"" is set in the Gangnam district of Seoul.
+
+Answer: Gangnam",1800,64,False
+cot_few_shot,5abf66265542997ec76fd3f1,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,"Paragraph [3] states that Caylee Marie Anthony was born on August 9, 2005. The timeline of the Casey Anthony case chronicles the events surrounding her death.
+
+Answer: 2005",1331,46,False
+cot_few_shot,5ae792f15542997b22f6a7b0,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson and Geoffrey Zakarian,"Paragraph [1] states that *Top 5 Restaurants* is presented by chefs Sunny Anderson and Geoffrey Zakarian.
+
+Answer: Sunny Anderson and Geoffrey Zakarian",1402,33,False
+cot_few_shot,5ab8f15f5542991b5579f070,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,"Paragraph [1] states that Floor Jansen is a Dutch singer (born in Goirle, Netherlands).
+Paragraph [2] states that Paul Meany is an American (based in Franklin, TN, USA).
+
+Since the question asks which singer is from the US, the answer is Paul Meany.
+
+Answer: Paul Meany",1586,66,False
+cot_few_shot,5a8b0eb555429949d91db490,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,No,"Step 1: Check if *Il mondo della luna* has a connection to German opera.
+- Paragraph [2] states that *Il mondo della luna* was adapted into an opera by Joseph Haydn, which was performed in Hungary (Eszterháza) in 1777. While Haydn was Austrian (not German), his work was part of the broader Central European operatic tradition, and his opera was performed in a German-speaking region (Hungary at the time had German-speaking aristocracy and cultural influence). However, this is not a direct German opera connection.
+
+Step 2: Check if *Dalibor* has a connection to German opera.
+- Paragraph [4] states that *Dalibor* was written in German and received criticism for being ""overly influenced by German opera, including that of Richard Wagner."" This indicates a clear connection to German opera.
+
+Step 3: Conclusion.
+- *Dalibor* has a direct connection to German opera (influenced by Wagner).
+- *Il mondo della luna* is not directly connected to German opera, though it was performed in a German-speaking region.
+
+Answer: No",1567,235,False
+cot_few_shot,5ab83ec055429919ba4e2283,Do Allagoptera and Agathis both produce conifers?,no,No,"1. **Agathis**: Paragraph [1] states that Agathis is a genus of evergreen trees belonging to the Araucariaceae family of conifers. This confirms that Agathis produces conifers.
+
+2. **Allagoptera**: Paragraph [2] describes Allagoptera as a genus of flowering plants in the palm family (Arecaceae). Palms are monocots and not conifers. Conifers belong to the division Pinophyta (paragraph [3]), which is distinct from flowering plants like palms.
+
+Since Allagoptera is a palm and not a conifer, it does not produce conifers.
+
+Answer: No",1635,134,False
+cot_few_shot,5ae0c77f55429906c02dab45,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",No,"Let's analyze the question step by step using the provided Wikipedia passages:
+
+1. The question asks about **Becca (Ghanaian singer)** and her album featuring a guest appearance by a **Ghanaian traditional musician known for his unique style of music alongside the kologo**.
+
+2. From **paragraph [1]**, we know Becca released two studio albums: ""Sugar"" (2007) and ""Time 4 Me"" (2013). The second album, ""Time 4 Me,"" features guest appearances from several artists.
+
+3. From **paragraph [3]**, Philip Gbeho is a Ghanaian musician and composer, but he is not mentioned as a guest on Becca's albums.
+
+4. From **paragraph [2]**, **King Ayisoba** (Albert Apoozore) is a Ghanaian traditional musician known for his unique style of music alongside the **kologo**. This matches the description in the question.
+
+5. However, **King Ayisoba** is not mentioned in Becca's album guest list in paragraph [1].
+
+6. Since the question specifically asks about a Ghanaian traditional musician known for the kologo, and King Ayisoba fits that description, but he is not listed in Becca's albums, we must conclude that none of Becca's albums feature King Ayisoba.
+
+7. Since the question is about a guest appearance by a Ghanaian traditional musician known for the kologo, and none of the provided passages explicitly mention King Ayisoba as a guest on Becca's albums, we cannot confirm a direct answer from the given passages.
+
+Given the information, there is no explicit mention of King Ayisoba or any other Ghanaian traditional musician on Becca's albums in the provided passages.
+
+Answer: No",1953,366,False
+cot_few_shot,5ac513d05542994611c8b36d,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,alpine skiing,"Paragraph [1] states that Phil Mahre is a former World Cup alpine ski racer.
+Paragraph [2] states that Mikaela Shiffrin is an American World Cup alpine ski racer.
+
+Both Phil Mahre and Mikaela Shiffrin participate in alpine skiing.
+
+Answer: alpine skiing",1515,60,False
+cot_few_shot,5adc50cd5542996e685252ff,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,"Paragraph [1] states that Veliefendi Race Course is located in Istanbul, Turkey.
+Paragraph [2] states that Çırağan Palace is located on the European shore of the Bosporus in Istanbul, Turkey.
+
+Both are in Turkey.
+Answer: Turkey",1420,54,False
+cot_few_shot,5abdb21255429965af743dd5,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,"The question asks about Frank Monte's criminal organization. Paragraph [2] states:
+
+""Frank Monte (June 21, 1931 in South Philadelphia – May 13, 1982 in South Philadelphia) was a member of the Philadelphia crime family.""
+
+No other passages mention Frank Monte or his criminal organization.
+
+Answer: Philadelphia crime family",1769,75,False
+cot_few_shot,5ab506b655429942dd415fd3,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,"Step 1: Paragraph [1] states that Singwango Secondary School had a sister school in Carle Place, New York.
+Step 2: Carle Place is not explicitly mentioned in the provided passages as being in North Hempstead, but we can infer from the context of the question that the sister school must be in North Hempstead.
+Step 3: The only relevant passage mentioning Carle Place is [1], but it does not specify the town. However, the question implies that the sister school is in a census-designated place within North Hempstead.
+Step 4: The only other relevant passage mentioning a sister school in New York is [8], which mentions Guwe Secondary School having a sister school in Carle Place, New York. Since the question is about Singwango Secondary School, we rely on [1].
+Step 5: The passages [4] and [9] mention West Hempstead and North Hempstead, but none explicitly state Carle Place is in North Hempstead. However, Carle Place is known to be in Nassau County, and North Hempstead is part of Nassau County.
+Step 6: Since Carle Place is in Nassau County and the question specifies the town of North Hempstead, we conclude that the sister school is in Nassau County.
+
+Answer: Nassau",1212,275,False
+cot_few_shot,5a7bc4f855429927d897c03c,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,**Answer:** Not enough information,"The question asks about the original purpose of the Naval Air Station where **VMA-322** was based. From the passages:
+
+- Paragraph [1] states that **VMA-322** was based at **Naval Air Station South Weymouth, Massachusetts**.
+- Paragraph [5] mentions **Naval Air Station Chatham**, which was an operational U.S. Navy airfield from **1917 to 1922** and was first established as a **blimp base during World War I**.
+- There is no direct mention of **Naval Air Station South Weymouth** in the provided passages, but **Naval Air Station Chatham** is the only other Massachusetts-based naval air station mentioned, and it was a blimp base.
+
+Since **VMA-322** was based at **Naval Air Station South Weymouth**, and no other Massachusetts-based naval air station is mentioned, we cannot definitively link **VMA-322** to **Naval Air Station Chatham**. However, **Naval Air Station South Weymouth** is not described in the passages, so we cannot determine its original purpose.
+
+Given the lack of information about **Naval Air Station South Weymouth**, we cannot provide a definitive answer based on the provided passages.
+
+**Answer:** Not enough information",1871,278,False
+cot_few_shot,5ade0f7f5542997545bbbe38,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,"The question asks about the gym from which Angela Rivera-Parr's husband, John Wayne Parr, fought.
+
+- Paragraph [1] introduces Angela Rivera-Parr and mentions she is married to John Wayne Parr.
+- Paragraph [9] provides information about John Wayne Parr, stating he fights out of **Boonchu Gym** in Gold Coast, Queensland.
+
+No other paragraphs provide conflicting or additional relevant information.
+
+Answer: Boonchu Gym",1710,92,False
+cot_few_shot,5ae601075542992663a4f239,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,"1. Paragraph [2] states that Eric I of Denmark succeeded Olaf I Hunger as king in 1095.
+2. Paragraph [9] states that Boedil Thurgotsdatter was the wife of Eric I of Denmark.
+3. Therefore, the king who preceded Eric I of Denmark was Olaf I Hunger.
+
+Answer: Olaf I Hunger",1745,75,False
+cot_few_shot,5adf8aea5542993344016ce9,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,Not enough information,"Paragraph [1] states that Rachel Noerdlinger is the former chief of staff to New York City Mayor Bill de Blasio's wife Chirlane McCray. The question asks for the birth year of the woman who was the chief of staff to Rachel Noerdlinger, which is Chirlane McCray.
+
+However, the provided Wikipedia passages do not contain any information about Chirlane McCray's birth year.
+
+Since the passages do not provide the answer, I cannot determine the birth year of Chirlane McCray.
+
+Answer: Not enough information",1977,116,False
+cot_few_shot,5a8f6cc25542997ba9cb3254,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,No information available,"The ninth FIFA World Cup was held in **1966** (the first was in 1930). None of the provided Wikipedia passages mention participation in the 1966 FIFA World Cup.
+
+The closest relevant passage is [5] George Borba, who participated in the **1970 FIFA World Cup** (the 10th edition). Since none of the passages mention participation in the 9th FIFA World Cup (1966), I cannot provide an answer based on the given information.
+
+Answer: No information available",1529,115,False
+cot_few_shot,5ae33d765542992e3233c32c,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,"The question asks about the instrument played by the artist whose music was released by Rendezvous Music post-2008.
+
+From paragraph [1]:
+- Rendezvous Music is part of the Mack Avenue Records label group.
+- Post-2008, Rendezvous Music released music by artists including **Kirk Whalum, Jonathan Butler, Kyle Eastwood, and Wayman Tisdale**.
+- The paragraph mentions Wayman Tisdale as a previously unreleased artist on the label.
+
+From the provided paragraphs, there is no explicit mention of the instrument played by these artists. However, we can infer the following:
+- **Kirk Whalum** is known for playing the saxophone.
+- **Jonathan Butler** is known for playing the piano and vocals.
+- **Kyle Eastwood** is known for playing the guitar and vocals.
+- **Wayman Tisdale** is known for playing the drums and vocals.
+
+Since the question asks about the artist whose music was released post-2008 and does not specify which artist, the most prominent artist mentioned with a specific instrument is **Kirk Whalum**, who plays the saxophone.
+
+Answer: saxophone",1748,241,False
+cot_few_shot,5a805306554299485f5985c2,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,"Paragraph [1] states that the Ora Blanchard House is located in Stratton, Maine.
+Paragraph [3] mentions that Eustis, Maine includes the village of Stratton.
+
+Therefore, Ora Blanchard House is located in the village of Stratton, which is part of Eustis, Maine.
+
+Answer: Stratton",1417,65,False
+cot_few_shot,5a721f3d55429971e9dc929a,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,The Wind in the Willows,"The question asks about the earliest publication or production between the film *Zokkomon* and the novel *The Wind in the Willows*.
+
+- Paragraph [2] states that *The Wind in the Willows* novel was first published in **1908**.
+- Paragraph [10] states that *Zokkomon* was released in **2011**.
+
+Since 1908 is earlier than 2011, the novel *The Wind in the Willows* was published earlier.
+
+Answer: The Wind in the Willows",1750,118,False
+cot_few_shot,5ac266d555429963665199a4,"What game can have more players, Ouija or Onyx?",Ouija,Ouija,"The provided Wikipedia passages do not contain any information about the number of players for either **Onyx** (the game) or **Ouija**.
+
+- Paragraph [1] describes **Onyx** as a two-player abstract strategy board game.
+- Paragraph [5] describes **Ouija** as a game typically played by multiple participants (though it does not specify an exact number).
+
+Since **Onyx** is explicitly stated to be a two-player game, and **Ouija** is not limited to two players (it is often played by groups), **Ouija** can have more players.
+
+Answer: Ouija",1598,129,False
+cot_few_shot,5ab76c145542993667793fdb,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,"V-2 rocket, V-2 rocket program","Step 1: From paragraph [2], Wernher von Braun is credited with inventing the **V-2 rocket** for Nazi Germany.
+Step 2: From paragraph [1], Helmut Gröttrup was a manager for Wernher von Braun in the **V-2 rocket program** and was program manager for remote guidance and control at Peenemünde Army Research Center during 1940.
+
+Answer: V-2 rocket, V-2 rocket program",1644,99,False
+cot_few_shot,5ae393385542994393b9e70d,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),People's Democratic Party,"The question asks for the main opposition party to the President of Nigeria. The relevant passage is [1], which discusses the All Progressives Congress (APC) winning the 2015 presidential election and forming the government. The passage also mentions the People's Democratic Party (PDP) as the party that lost the election and was the incumbent government before 2015.
+
+Since the APC is now the ruling party (as of 2015), the main opposition party would be the one that lost the election and was previously in power, which is the People's Democratic Party (PDP).
+
+Answer: People's Democratic Party",1786,131,False
+cot_few_shot,5ab74945554299110f219af7,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,"- Paragraph [1] states that **K-Michel Parandi** is a ""New-York based Screenwriter and Film Director,"" which implies he is an American filmmaker.
+- Paragraph [2] describes **Jerome Robbins** as an American choreographer, director, dancer, and theater producer, but does not explicitly state he is a filmmaker. However, he directed films (e.g., *West Side Story*) and worked in cinema, so he can be considered a filmmaker in a broader sense.
+
+Since the question asks if *both* are American filmmakers, and K-Michel Parandi is explicitly a filmmaker, while Jerome Robbins worked in film but is primarily known for theater and ballet, the answer is **no**.
+
+Answer: No",1708,150,False
+cot_few_shot,5adcc8ca5542990d50227d1a,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",**No definitive answer** (not enough information in the passages),"The question asks about the author of the 2009 novel **""Fame""**, which is referenced in paragraph [2]. Paragraph [2] states that the 2009 novel **""Fame""** (German: *Ruhm*) was written by **Daniel Kehlmann**.
+
+Next, we need to determine which of Kehlmann’s works is noted as his best work. The provided passages do not explicitly mention Kehlmann’s best-known work, but we can infer from the context that Kehlmann is an Austrian-German writer, and his novel **""Fame""** is described as a collection of nine loosely connected stories.
+
+Since the passages do not provide explicit details about Kehlmann’s best work, we rely on general knowledge of Kehlmann’s body of work. His most acclaimed novel is often considered to be **""Measuring the World""** (*Die Vermessung der Welt*), which won the International IMPAC Dublin Literary Award in 2016. However, since this is not mentioned in the provided passages, we cannot confirm this directly.
+
+Given the lack of explicit information in the passages, we cannot definitively answer the question with the provided data.
+
+Answer: **No definitive answer** (not enough information in the passages)",1523,258,False
+cot_few_shot,5ab41c945542996a3a969f46,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,"- Paragraph [4] states that *Cloudy with a Chance of Meatballs* (2009 film) is ""loosely based on the 1978 children's book of the same name by Judi and Ron Barrett.""
+- Paragraph [8] states that *The Super Snail Adventure* is based on the ""Pleasant Goat and Big Big Wolf"" animated television series, not a children's book.
+
+Answer: Cloudy with a Chance of Meatballs",1838,105,False
+cot_few_shot,5ab60f9c554299637185c65b,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,Brooklyn Navy Yard,"The question asks about the area where Lady Gaga's **ArtRave** event was held. From the provided passages:
+
+- Paragraph [2] states that **ArtRave** was held in a large warehouse in the **Brooklyn Navy Yard** in New York.
+- The Brooklyn Navy Yard is a specific area in Brooklyn, New York City.
+
+No other passages provide conflicting or additional information about the location of ArtRave.
+
+Answer: Brooklyn Navy Yard",2231,94,False

@@ -1,0 +1,151 @@
+ID,Question type,Coverage,Prediction,Gold answer,EM,F1
+5a8f19fb55429918e830d18a,bridge,All,Scotland,Scotland,1.0,1.0
+5a7f10ea55429934daa2fcbc,comparison,All,D. H. Lawrence,David Herbert Lawrence,0.0,0.3333333333333333
+5ac39ed5554299391541382a,comparison,All,No,yes,0.0,0.0
+5adf37745542995534e8c769,bridge,All,1565,1565,1.0,1.0
+5ade1b7755429975fa854e55,comparison,All,Goon Moon,Goon Moon,1.0,1.0
+5a8337915542993344745ff2,bridge,All,iron and steel,iron and steel,1.0,1.0
+5aba4d8a55429939ce03dc87,comparison,All,Pleione,Pleione,1.0,1.0
+5ae55f255542990ba0bbb290,bridge,All,ten months,ten months,1.0,1.0
+5a7171c25542994082a3e835,comparison,All,"Washington, D.C. (near McMillan Reservoir and Howard University)","located in Washington, D.C.",0.0,0.3333333333333333
+5ae6452f55429908198fa56b,bridge,All,Home Nations,Home Nations,1.0,1.0
+5a816dc255429938b614233d,bridge,All,Syracuse University,Syracuse University,1.0,1.0
+5a774c3955429972597f14ee,comparison,All,Murderball,Murderball,1.0,1.0
+5ade19bc5542997c77aded42,bridge,All,Judy Loe,Judy Loe,1.0,1.0
+5ab53b09554299637185c520,bridge,All,1900 mi,"1,900 mi long.",0.0,0.8
+5a718fd75542994082a3e87b,bridge,All,Air Berlin,Air Berlin,1.0,1.0
+5a75dfbc554299109176e5b1,bridge,All,Liev Schreiber,Liev Schreiber,1.0,1.0
+5adffc7655429925eb1afbc5,bridge,All,1952,1952,1.0,1.0
+5a7c6fe455429935c91b51a9,comparison,All,Walt Aldridge,"James Walton ""Walt"" Aldridge, Jr.",0.0,0.5714285714285715
+5a7be41255429907fabeef3a,comparison,All,Lothar Mendes,Lothar Mendes (19 May 1894 – 25 February 1974),0.0,0.3636363636363636
+5ab87cd85542992aa3b8c8ee,bridge,All,**rational mechanics**,mathematical science,0.0,0.0
+5ae007ed55429925eb1afbec,comparison,All,No,no,1.0,1.0
+5a72cd8755429901807daf42,bridge,All,Info B,Republica,0.0,0.0
+5adcfdbe5542992c1e3a24e9,comparison,All,No,no,1.0,1.0
+5addd7e75542997dc790704e,bridge,All,"Richard L. ""Ric"" Silver","Richard L. ""Ric"" Silver",1.0,1.0
+5a77a6aa5542992a6e59df5b,bridge,All,Serge Haroche,Serge Haroche,1.0,1.0
+5ab5f703554299637185c64a,comparison,All,**women's magazines**,magazine,0.0,0.0
+5a90b7b45542990a984936c6,bridge,All,2005,2005,1.0,1.0
+5ab8f51a5542991b5579f093,comparison,All,**Yes**.,yes,1.0,1.0
+5ae404725542995dadf242d8,bridge,All,1920,1920,1.0,1.0
+5ab3008355429976abd1bc11,comparison,All,No,no,1.0,1.0
+5abc496655429959677d6a71,bridge,All,The Final Days,The Final Days,1.0,1.0
+5ae7cf305542997ec27276f1,bridge,All,icosahedral phase,icosahedral phase,1.0,1.0
+5adff46255429925eb1afb8d,bridge,All,Robb Wells,Robb Wells,1.0,1.0
+5ac408b45542995c82c4aca0,bridge,All,65 million,65 million,1.0,1.0
+5a78d67755429970f5fffd9f,bridge,All,Matt Damon,Matt Damon,1.0,1.0
+5ae3734c5542992e3233c407,bridge,All,St Mary's Hospital,St Mary's Hospital,1.0,1.0
+5a8581cb5542997b5ce3ffff,bridge,All,Bounty Hunters,Bounty Hunters,1.0,1.0
+5a7a7bda5542995eb53be844,bridge,All,259 ft,259 ft,1.0,1.0
+5ab379a955429969a97a8156,bridge,All,Dayton Engineering Laboratories Company (Delco),Dayton Engineering Laboratories Company (Delco),1.0,1.0
+5ab969b955429970cfb8eac8,bridge,All,*In & Out*,In & Out,1.0,1.0
+5a8852aa55429938390d3f29,bridge,All,Theodore Roosevelt,"President Theodore ""Teddy"" Roosevelt",0.0,0.6666666666666666
+5a74aa5455429916b01641b3,comparison,All,Arturo Ripstein,Arturo Ripstein,1.0,1.0
+5adcfeeb55429947343537f9,bridge,All,145–155 lbs,different weight classes,0.0,0.0
+5ab8f85c5542991b5579f0ac,bridge,All,Bongo Comics Group,Bongo Comics Group,1.0,1.0
+5a715e1e5542994082a3e7fd,comparison,All,Stabyhouns,Stabyhouns,1.0,1.0
+5abeefe55542997ec76fd390,bridge,All,New Girl,New Girl,1.0,1.0
+5ac0b8895542992a796ded6e,bridge,All,Riga,Riga,1.0,1.0
+5a84feb75542997175ce1f49,comparison,All,No.,yes,0.0,0.0
+5a7efc7255429930675135ec,bridge,All,Shellharbour (suburb),Shellharbour,0.0,0.6666666666666666
+5a7b50285542995eb53be90d,bridge,All,United States Army,Army,0.0,0.5
+5abef5615542997ec76fd39a,bridge,None,Weird Tales,American Sunday magazine,0.0,0.0
+5ae728bd5542991e8301cb6b,bridge,None,**Bill Goldberg**,Brock Lesnar,0.0,0.0
+5a85f7735542996432c5714a,bridge,None,"Step 7: Since the question is about the 115th Congress, and",Senate Majority Whip,0.0,0.0
+5a84fb535542997175ce1f40,bridge,None,Carnival of Souls (1962),Maleficent,0.0,0.0
+5a849bc75542997175ce1ef8,bridge,None,None,Chelsea Handler,0.0,0.0
+5a7f38ae5542992e7d278c99,bridge,None,Elizabeth Ann Blair,Elizabeth,0.0,0.5
+5adbd0665542994650320bf1,bridge,None,King George VI,King George VI,1.0,1.0
+5a89c56a5542992e4fca83c6,bridge,None,Japanese,Australian,0.0,0.0
+5ab27f93554299449642c8c7,bridge,None,14 January 1886,around 1350,0.0,0.0
+5a88ff385542997e5c09a6ea,bridge,None,No star of *Poison Ivy* films with two Primetime Emmy nominations mentioned.,Sara Gilbert,0.0,0.0
+5ab9dc84554299232ef4a229,bridge,None,"Newton, New Hampshire",Nassau,0.0,0.0
+5a775a055542993569682d61,bridge,None,Step 7: Re,Spycraft 2.0,0.0,0.0
+5a7a07695542996a35c17091,bridge,None,**No English town with a port on a river named for oak trees is mentioned.**,Maryport,0.0,0.0
+5a7b233855429931da12c9ed,bridge,None,Scottish,South African,0.0,0.0
+5a84d3205542992a431d1aa9,bridge,None,No relevant information.,"Timothy Lee ""Tim"" Masters",0.0,0.0
+5abd1b995542992ac4f381db,bridge,None,Williamson Cinematograph Company,Warner Bros. Pictures,0.0,0.0
+5a8bd6005542997f31a41dda,bridge,None,No,Rihanna,0.0,0.0
+5a811d9f554299260e20a245,bridge,None,No connection found.,Gene Simmons,0.0,0.0
+5a81e4ca55429926c1cdadb3,comparison,None,Blue Devil,documentary film,0.0,0.0
+5a84504855429933447460d1,bridge,None,**No album** (no 1968 album by a 3-brother group is mentioned).,Jumbo,0.0,0.0
+5adf91c4554299025d62a2c3,bridge,None,**Estéreo Picnic**,Lollapalooza,0.0,0.0
+5a78d976554299148911f986,bridge,None,"Given the lack of clarity, I will assume the question might be referring to Bonnie Rotten, who won Female Performer of the","October 20, 2012",0.0,0.0
+5adcce085542992c1e3a2409,bridge,None,Boston,Boston,1.0,1.0
+5add28e05542994ed6169ca1,bridge,None,No clear answer in provided passages.,Tania Gunadi,0.0,0.0
+5a84b1ee5542992a431d1a8f,bridge,None,Not mentioned.,880 AM,0.0,0.0
+5a7902ca5542990784727781,bridge,None,Neon Trees,Taylor Swift,0.0,0.0
+5abd5ac155429924427fcfbe,bridge,None,Not specified in the provided passages.,"55,643",0.0,0.0
+5abd02a6554299114383a1d2,bridge,None,"780,000","Approximately 38,000",0.0,0.0
+5a7bf3145542996dd594b865,bridge,None,Country music,American country music,0.0,0.8
+5ae5f3695542996de7b71a7d,bridge,None,**No information available**.,Jesse Wesley Williams,0.0,0.0
+5add563e5542992ae4cec513,bridge,None,no,Oberon,0.0,0.0
+5a7cbfa955429909bec767f2,bridge,None,Step 6: Since the question specifically asks for the historically,Maryland Eastern Shore,0.0,0.0
+5ae31e295542992decbdcdd8,bridge,None,Not enough information.,"190,039",0.0,0.0
+5ac245c755429951e9e68516,bridge,None,"Step 4: Since the question is about the composer of the second single from *Loud*, and the only named composer linked to a song on *Loud* is Ester Dean (for ""Complicated",a back up singer for R&B superstars Keith Sweat and Aaliyah,0.0,0.1111111111111111
+5ae62b6d5542992ae0d1625c,bridge,None,Since no direct evidence,James Garner,0.0,0.0
+5adf44985542993a75d2646d,bridge,None,Nepita,Crambidae,0.0,0.0
+5a755ef65542992d0ec05f70,bridge,None,The African Queen (1951 film),White Hunter Black Heart,0.0,0.0
+5ac42df25542997ea680ca1d,bridge,None,Bob Stoops,Bob Stoops,1.0,1.0
+5ab3425f554299753aec5964,bridge,None,William G. Webster,George S. Patton,0.0,0.0
+5a7cc916554299683c1c637b,bridge,None,"Jacksonville, Florida",along the banks of the St. Johns River,0.0,0.0
+5a8bbb3e5542996e8ac88a04,bridge,None,**Never (no explicit mention in provided passages)**.,1938,0.0,0.0
+5ae60e3a5542992663a4f24d,bridge,None,Not mentioned in the provided passages.,"his role on the NBC television series, ""L.A. Law""",0.0,0.0
+5a8a0e3f5542992d82986e82,bridge,None,9–12,grades 9 through 12,0.0,0.0
+5ae7fb1e5542993210983ff5,bridge,None,No niece of Martin Luther King Jr. is mentioned in the provided passages.,28th,0.0,0.0
+5ab5f82b554299488d4d9a69,bridge,None,No,Chef Aid: The South Park Album,0.0,0.0
+5ae7b1df554299540e5a564c,bridge,None,Grant Gee,Alan G. Parker,0.0,0.0
+5a8216dd554299676cceb20f,bridge,None,3,seven,0.0,0.0
+5a80a04e5542996402f6a5bc,bridge,None,**17**,36.4,0.0,0.0
+5ab9be40554299131ca423ea,bridge,None,Warwickshire,County Antrim,0.0,0.0
+5a8d8fb0554299441c6b9fff,bridge,None,"No rapper named ""Just Wright"" born in Newark signed to a label in 1989.",Tommy Boy Records,0.0,0.0
+5ac24b0855429951e9e68531,bridge,Some,"The Assignment, 1988",The New Yorker,0.0,0.0
+5a75a7505542992d0ec05fd2,bridge,Some,Premier League,Reserve level,0.0,0.0
+5ac1985e55429964131be248,bridge,Some,WODS,WODS (103.3 FM),0.0,0.5
+5a794e3b5542994bb9456ff6,bridge,Some,UK (unspecified city),Manchester,0.0,0.0
+5ac4648a554299204fd21f3b,bridge,Some,No former name provided.,East Mississippi Junior College (EMJC),0.0,0.0
+5a7f2eab554299306751367f,bridge,Some,Mississippi Delta,Mississippi Delta,1.0,1.0
+5abdf5fb5542993f32c2a069,bridge,Some,Since no actor from,Herbert L. Strock,0.0,0.0
+5a86efa055429960ec39b6e1,bridge,Some,10 Years,10 Years,1.0,1.0
+5a8e3e175542995a26add48a,bridge,Some,Not enough information,Amsterdam,0.0,0.0
+5a713c495542994082a3e6c4,bridge,Some,34,3.1 acre,0.0,0.0
+5ade05775542997545bbbe25,bridge,Some,Not enough information.,"18,176",0.0,0.0
+5ab72e2855429928e1fe3835,bridge,Some,airships,airship,0.0,0.0
+5abba1a2554299642a094adf,bridge,Some,**8**,eight double murder cases,0.0,0.0
+5ab93db0554299131ca422db,bridge,Some,**No direct answer**,1993,0.0,0.0
+5abde91e55429933744ab82d,bridge,Some,German,German,1.0,1.0
+5ae1a7e75542997f29b3c0e8,bridge,Some,San Diego State University,San Diego State University,1.0,1.0
+5a8885e4554299206df2b2e5,comparison,Some,No (not enough information),yes,0.0,0.0
+5ab66ea15542995eadeeffcc,bridge,Some,Cannot determine,25,0.0,0.0
+5a88c6d355429938390d3fbb,bridge,Some,1990 FIFA World Cup,1962,0.0,0.0
+5ae447255542995ad6573d25,bridge,Some,Unknown,"John, King of England",0.0,0.0
+5adccdb65542992c1e3a2407,bridge,Some,William Lee Scott,"Jake Gyllenhaal, Chris Cooper, Chris Owen, and Laura Dern",0.0,0.0
+5a79f7c95542996a35c17058,bridge,Some,1,266 stores,0.0,0.0
+5ac3cd8c554299204fd21e6e,bridge,Some,Hungary and Bohemia,Sardinia,0.0,0.0
+5a81928a554299260e20a29c,bridge,Some,Nicolas Winding Refn,Nicolas Winding Refn,1.0,1.0
+5a8bc60f5542995e66a47508,bridge,Some,Captain (of FC Barcelona),centre-back,0.0,0.0
+5adc79b2554299438c868dc0,bridge,Some,No information available.,football,0.0,0.0
+5abb7d6e5542996cc5e4a005,bridge,Some,St. Louis crime family,Giordano crime family,0.0,0.5714285714285715
+5a7262765542990c210a4116,bridge,Some,No CDP mentioned.,Carle Place,0.0,0.0
+5ae361965542991a06ce99ac,bridge,Some,1884–1885,1884,0.0,0.0
+5ae668855542992ae0d16334,bridge,Some,**Unknown**,1964,0.0,0.0
+5a7e46305542994959419968,bridge,Some,Unknown,Doug TenNapel,0.0,0.0
+5a7a87cb5542995eb53be85c,bridge,Some,Japan.,Japan,1.0,1.0
+5ac2ea8e554299677310264f,bridge,Some,No date provided.,"March 9, 2004",0.0,0.0
+5a7f3ef255429934daa2fd41,comparison,Some,Aretha Franklin,Aretha Louise Franklin,0.0,0.8
+5ac29a1455429967731025af,bridge,Some,No band mentioned.,Drug Restaurant,0.0,0.0
+5a8ca532554299240d9c21b1,bridge,Some,Unknown,John Surtees,0.0,0.0
+5a7b632c55429931da12ca79,bridge,Some,"Farewell, My Queen","Farewell, My Queen",1.0,1.0
+5ae1bd1d554299234fd042e1,bridge,Some,2009–present,2009 to 2013,0.0,0.0
+5a7cc85f554299683c1c6379,bridge,Some,3,performs three songs on this album,0.0,0.0
+5ae53a205542992663a4f186,bridge,Some,Mikhail Suslov,Nikolai Alexandrovich Bulganin,0.0,0.0
+5a9042f05542990a984935da,bridge,Some,Denmark,Danish,0.0,0.0
+5addfe6c5542997dc790710e,bridge,Some,Not enough information.,"March 28, 1941",0.0,0.0
+5ac328695542995ef918c147,bridge,Some,Borussia Dortmund,Borussia Dortmund,1.0,1.0
+5ae00c6f55429906c02daab1,comparison,Some,Chinook,The Chinook,1.0,1.0
+5a8b039455429971feec45ff,bridge,Some,- Passage [7,MTV,0.0,0.0
+5a89bfbf5542992e4fca83b6,bridge,Some,Ivan Reitman,Ivan Reitman,1.0,1.0
+5a7c42625542996dd594b8f5,bridge,Some,1997,1997,1.0,1.0
+5ab6dfb05542995eadef00d5,bridge,Some,No,DBS Banks,0.0,0.0
+5a7e05465542997cc2c474f9,bridge,Some,Unknown,Pioneer School,0.0,0.0
+5a89a034554299669944a54f,bridge,Some,No address provided.,284 Cumberland Avenue,0.0,0.0
