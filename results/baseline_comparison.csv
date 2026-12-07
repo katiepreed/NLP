@@ -1,0 +1,4 @@
+,EM,F1,prompt_tokens,completion_tokens,truncated
+LLM without retrieval,0.27,0.34529365079365076,91.52,216.4,0.09
+Single-step Hybrid RAG,0.44,0.5973434343434344,1310.49,176.56,0.02
+Oracle context,0.56,0.7590685425685426,328.29,120.65,0.01

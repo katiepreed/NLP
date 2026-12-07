@@ -1,0 +1,993 @@
+ID,Question,Question type,Prediction,Gold answer,Raw response,EM,F1,prompt_tokens,completion_tokens,truncated
+5ae143ed55429920d5234360,In what year was the university where Sergei Aleksandrovich Tokarev was a professor founded?,bridge,Not enough information,1755,"Step 1: Identify the relevant passage for Sergei Aleksandrovich Tokarev.
+- Passage [1] states that Sergei Aleksandrovich Tokarev was a professor at **Moscow State University**.
+
+Step 2: Find the founding year of Moscow State University in the provided passages.
+- None of the passages explicitly mention the founding year of Moscow State University.
+
+Step 3: Since the founding year of Moscow State University is not provided, we cannot determine the exact year from the given passages.
+
+Answer: Not enough information",0.0,0.0,1419,108,False
+5abc19705542993a06baf86e,Black Book starred the actress and writer of what heritage?,bridge,Dutch,Dutch,"Step 1: The question asks about the actress and writer who starred in *Black Book* (the film).
+Step 2: From passage [10], *Black Book* (2006 film) stars Carice van Houten.
+Step 3: From passage [10], the film is Dutch, so the actress is Dutch.
+Step 4: The question also mentions ""actress and writer,"" but only Carice van Houten is mentioned as an actress in the film. No writer is credited as starring in the film.
+Step 5: The heritage of Carice van Houten is Dutch.
+
+Answer: Dutch",1.0,1.0,1075,134,False
+5ac3e0f7554299194317388b,Which actor does American Beauty and American Beauty have in common?,bridge,No actor.,Kevin Spacey,"Step 1: Identify the two films in question.
+- The first ""American Beauty"" refers to the 1927 silent film (passage [1]).
+- The second ""American Beauty"" refers to the 1999 film (passage [4]).
+
+Step 2: Check if the 1927 film lists any actors.
+- The 1927 film stars Billie Dove, Walter McGrail, and Margaret Livingston (passage [1]).
+
+Step 3: Check if the 1999 film lists any actors.
+- The 1999 film stars Kevin Spacey, Annette Bening, Mena Suvari, Thora Birch, Wes Bentley, Chris Cooper, and Allison Janney (passage [4]).
+
+Step 4: Check if any actor from the 1927 film appears in the 1999 film.
+- There is no overlap in actors between the two films based on the provided passages.
+
+Step 5: Since the question asks about actors in common between the two films, and no actor is listed in both, we must consider if the question might be interpreted differently (e.g., actors associated with the titles in other contexts).
+
+Step 6: Check if any actor mentioned in other passages related to ""American Beauty"" (e.g., soundtrack, score, or other films) connects the two.
+- The 1999 film's soundtrack and score are by Thomas Newman and Alan Ball (passages [2] and [3]), neither of whom are actors.
+- No other passages mention actors in common between the two films.
+
+Step 7: Since no actor is explicitly mentioned in both films, the answer is no actor is in common based on the provided passages.
+
+Answer: No actor.",0.0,0.0,1155,368,False
+5ae518655542993aec5ec139,Ken Pruitt  was a Republican member of an upper house of the legislature with how many members ?,bridge,Cannot determine (no exact number provided),40 members,"Step 1: The question asks about Ken Pruitt's membership in an upper house of a legislature.
+Step 2: From passage [1], Ken Pruitt was a Republican member of the Florida Senate from 2000 to 2009.
+Step 3: The Florida Senate is the upper house of the Florida Legislature.
+Step 4: The provided passages do not specify the number of members in the Florida Senate directly.
+Step 5: However, passage [4] mentions the Kansas Senate has 40 members, and passage [8] mentions the Nevada Senate has 21 members. Passage [10] mentions the Alaska Senate has 20 members. Passage [3] mentions Nebraska’s unicameral legislature has 49 members, but Nebraska does not have an upper house.
+Step 6: Passage [7] mentions the Wisconsin State Senate, but no number of members is given.
+Step 7: Passage [2] does not mention the size of the Senate in Oklahoma.
+Step 8: Since the Florida Senate size is not provided, we cannot determine the exact number from the given passages.
+Step 9: The closest related passage is not sufficient to answer the exact number of members in the Florida Senate.
+
+Answer: Cannot determine (no exact number provided)",0.0,0.0,1420,265,False
+5ab985eb554299131ca42360,"Between Greyia and Calibanus, which genus contains more species?",comparison,Greyia,Greyia,"Step 1: From passage [1], the genus **Greyia** contains **three species**.
+Step 2: From passages [2], [3], and [4], the genus **Calibanus** contains **two species** (Calibanus glassianus and Calibanus hookeri).
+Step 3: Comparing the two, **Greyia** has more species than **Calibanus**.
+
+Answer: Greyia",1.0,1.0,979,87,False
+5a8753d95542994846c1cd63,Did John Updike and Tom Clancy both publish more than 15 bestselling novels?,comparison,No,yes,"Step 1: Check if John Updike published more than 15 bestselling novels.
+- Passage [1] states that Updike published more than twenty novels, but it does not specify how many were bestsellers. There is no explicit mention of bestsellers in the provided passages.
+
+Step 2: Check if Tom Clancy published more than 15 bestselling novels.
+- Passage [2] states that seventeen of Tom Clancy's novels were bestsellers.
+
+Step 3: Since the passages do not specify the number of bestselling novels for Updike, we cannot confirm if he published more than 15 bestsellers. However, we know Clancy published 17 bestsellers.
+
+Answer: No",0.0,0.0,1116,157,False
+5ab97d0a5542996be202051e,Who was hung for assisting the attempted surrender of a defector from the American Continental Army to the British Army?,bridge,John André,John André,"Step 1: Identify the defector from the American Continental Army who attempted to surrender to the British Army.
+- From passage [3], Benedict Arnold is the defector who planned to surrender West Point to the British.
+
+Step 2: Identify who assisted Benedict Arnold in this plot.
+- From passage [1], John André was a British Army officer who assisted Benedict Arnold in the attempted surrender of West Point.
+
+Step 3: Determine who was hung for this assistance.
+- From passage [1], John André was hanged as a spy by the Continental Army for assisting Benedict Arnold.
+
+Answer: John André",1.0,1.0,1501,124,False
+5adef1b35542993a75d263af,which Mexican and American film actress is Ethel Houbiers  French voice of ,bridge,Salma Hayek,Salma Hayek Pinault,"Step 1: The question asks for a Mexican and American film actress whose French voice is Ethel Houbiers.
+Step 2: From passage [1], Ethel Houbiers is the French voice of Penélope Cruz and Salma Hayek.
+Step 3: Penélope Cruz is Spanish (not Mexican or American), but Salma Hayek is Mexican-American.
+Step 4: Since the question specifies a Mexican and American actress, Salma Hayek fits both criteria (Mexican heritage and American citizenship).
+
+Answer: Salma Hayek",0.0,0.8,1040,114,False
+5a73b55855429978a71e9086,Which major international airport in south-east England ranks as the 8th busiest airport in Europe and replaced Croydon Airport?,bridge,Gatwick Airport,Gatwick Airport,"Step 1: Identify the airport in south-east England mentioned in the passages.
+- Gatwick Airport is located in south-east England (passage [2]).
+
+Step 2: Check if Gatwick Airport is ranked as the 8th busiest airport in Europe.
+- Passage [2] states: ""Gatwick is the eighth-busiest airport in Europe.""
+
+Step 3: Confirm if Gatwick Airport replaced Croydon Airport.
+- Passage [1] states: ""Croydon Airport ... was the main airport for London before it was replaced by ... Gatwick Airport.""
+- Passage [7] also mentions Gatwick Airport as the second busiest airport in the UK, implying it replaced Croydon Airport.
+
+Answer: Gatwick Airport",1.0,1.0,1661,154,False
+5ae80919554299540e5a56f6,Isabella Kelly was born at a ruined castle characterized as one of the most isolated fortifications in Britain by who?,bridge,*The Changing Scottish Landscape (1991)*,The Changing Scottish Landscape,"Step 1: The question asks about Isabella Kelly’s birthplace and a description of it as one of the most isolated fortifications in Britain.
+Step 2: From passage [1], Isabella Kelly was born at **Cairnburgh Castle**.
+Step 3: From passage [5], Cairnburgh Castle is described as ""one of the most isolated fortifications in Britain"" by the book *""The Changing Scottish Landscape""* (published in 1991).
+
+Answer: *The Changing Scottish Landscape (1991)*",0.0,0.8571428571428571,1037,108,False
+5ae361605542994393b9e69b,The facility where Robert Croft worked as a navy instructor was also known as?,bridge,US Naval Submarine Base New London,"""Home of the Submarine Force""","Step 1: Identify the relevant passage for Robert Croft.
+- Passage [1] mentions Robert Croft as a US Navy diving instructor in 1962 at the US Naval Submarine Base New London submarine school in Groton, Connecticut.
+
+Step 2: Determine the name of the facility where he worked.
+- The passage states the facility is the ""US Naval Submarine Base New London submarine school,"" but it also mentions the ""submarine escape training tank"" as part of the training there.
+
+Step 3: Check if the facility has another common name or nickname.
+- The passage does not provide an alternative name for the submarine base or the escape training tank itself.
+
+Step 4: Since no alternative name is given in the passage, the closest known name is the ""US Naval Submarine Base New London"" or the ""submarine escape training tank"" at that base.
+
+Answer: US Naval Submarine Base New London",0.0,0.2,1048,191,False
+5ac3a76e554299741d48a2be,"Who released the song ""With or Without You"" first, Jai McDowall or U2?",bridge,**U2**.,U2,"Step 1: Identify the relevant passages for ""With or Without You.""
+- Passage [1] mentions Jai McDowall’s album *Believe* (2011) featuring a song titled ""With or Without You.""
+- Passage [2] mentions U2’s song ""With or Without You"" from their 1987 album *The Joshua Tree*.
+
+Step 2: Compare the release dates.
+- Jai McDowall’s version was released in **2011**.
+- U2’s version was released in **1987**.
+
+Step 3: Determine which came first.
+- Since 1987 is earlier than 2011, U2 released ""With or Without You"" first.
+
+Answer: **U2**.",1.0,1.0,1393,161,False
+5a7557d75542992d0ec05f68,"Which ""Roseanne"" star is in Scream 2?",bridge,Laurie Metcalf,Laurie Metcalf,"Step 1: The question asks for a ""Roseanne"" star who appears in *Scream 2*.
+Step 2: From passage [2], *Scream 2* stars include David Arquette, Neve Campbell, Courteney Cox, Sarah Michelle Gellar, Jamie Kennedy, Laurie Metcalf, Jerry O'Connell, Jada Pinkett, and Liev Schreiber.
+Step 3: From passage [1], Roseanne Conner is the main character of *Roseanne*, played by Roseanne Barr. No other ""Roseanne"" cast members are mentioned here.
+Step 4: From passage [3], Laurie Metcalf is known for her role as Jackie Harris on *Roseanne* (1988–1997) and also appears in *Scream 2* as Debbie Salt / Mrs. Loomis.
+Step 5: No other ""Roseanne"" stars are listed in the provided passages as appearing in *Scream 2*.
+
+Answer: Laurie Metcalf",1.0,1.0,1757,210,False
+5a8d12ca5542994ba4e3dbe2,In what city is the company that Fastjet Tanzania was originally founded as a part of prior to rebranding based?,bridge,United Kingdom,"Nairobi, Kenya","Step 1: The question asks about the original company that Fastjet Tanzania was part of before it was rebranded.
+Step 2: From passage [1], Fastjet Tanzania was originally founded as ""Fly540 Tanzania"" in 2011.
+Step 3: The rebranding to Fastjet Tanzania happened in 2012 after the acquisition of Fly540.
+Step 4: Passage [2] states that Fastjet Plc is a British-based holding company that initially acquired Fly540, which operated in East Africa.
+Step 5: Since Fly540 Tanzania was the original entity before rebranding, and Fastjet Plc is the British holding company, the original company (Fly540) was part of Fastjet Plc, which is based in the UK.
+
+Answer: United Kingdom",0.0,0.0,1292,176,False
+5ab7f6d35542993667794070,"What is the name of the Australian specialist electronic music magazine that features avant-rock, experimental sound art, and experimental hip hop?",bridge,**Cyclic Defrost**,Cyclic Defrost,"Step 1: The question asks for an **Australian** specialist electronic music magazine.
+- From passage [1], **Cyclic Defrost** is an Australian specialist electronic music magazine.
+
+Step 2: The magazine should feature **avant-rock, experimental sound art, and experimental hip hop**.
+- Passage [1] states that **Cyclic Defrost** covers independent electronic music, avant-rock, experimental sound art, and left-field hip hop (which aligns with experimental hip hop).
+
+Step 3: No other Australian magazine in the passages mentions these specific genres together.
+
+Answer: **Cyclic Defrost**",1.0,1.0,1135,123,False
+5ac3d9135542995c82c4ac4c,What is the population of the city that Munsonville is in the northwest corner of?,bridge,729,729 at the 2010 census,"Step 1: Identify the location of Munsonville.
+- From passage [1], Munsonville is an unincorporated community in the town of Nelson, New Hampshire.
+
+Step 2: Confirm the population of the town that Munsonville is in.
+- From passage [2], Nelson, New Hampshire, which includes Munsonville, had a population of 729 at the 2010 census.
+
+Answer: 729",0.0,0.4,970,95,False
+5ae129115542990adbacf722,A Pair of Brown Eyes and Wild Mountain Thyme is based from what artists song?,bridge,The Braes o' Bowhether (traditional song).,Francis McPeake,"Step 1: The question asks about the origin of the songs ""A Pair of Brown Eyes"" and ""Wild Mountain Thyme"" in terms of their basis or inspiration from another artist's song.
+
+Step 2: From passage [1], ""A Pair of Brown Eyes"" by The Pogues is based on the melody of ""Wild Mountain Thyme"" (also known as ""Will Ye Go Lassie Go"").
+
+Step 3: From passage [2], ""Wild Mountain Thyme"" is a variant of the song ""The Braes of Balquhither"" by Scottish poet Robert Tannahill (1774–1810).
+
+Step 4: The passage also states that Tannahill's song ""The Braes of Balquhither"" may have been based on the traditional song ""The Braes o' Bowhether.""
+
+Step 5: Therefore, ""Wild Mountain Thyme"" and indirectly ""A Pair of Brown Eyes"" are based on the traditional song ""The Braes o' Bowhether,"" which is linked to the work of Robert Tannahill.
+
+Answer: The Braes o' Bowhether (traditional song).",0.0,0.0,1253,237,False
+5a86769c5542994775f60776,Armageddon in Retrospect was written by the author who was best known for what 1969 satire novel?,bridge,*Slaughterhouse-Five*,Slaughterhouse-Five,"Step 1: The question asks about the author of *Armageddon in Retrospect*.
+- From passage [1], *Armageddon in Retrospect* is a collection of short stories and essays by **Kurt Vonnegut**.
+
+Step 2: The question also asks for the author’s best-known satire novel from 1969.
+- From passage [10], Kurt Vonnegut is most famous for his darkly satirical novel *Slaughterhouse-Five*, published in **1969**.
+
+Answer: *Slaughterhouse-Five*",1.0,1.0,1227,120,False
+5ab31864554299233954ff06,What class of instrument does Apatim Majumdar play?,bridge,lute,strings,"Step 1: The question asks about the class of instrument played by Apatim Majumdar.
+Step 2: From passage [1], Apatim Majumdar plays the **sarod**.
+Step 3: The sarod is a plucked string instrument, specifically a type of **lute** or **zither** used in Hindustani classical music.
+Step 4: No other passages contradict or add relevant details about the instrument class.
+
+Answer: lute",0.0,0.0,1175,98,False
+5a7b1023554299042af8f6c2," Which movie did Disney produce first,  The Many Adventures of Winnie the Pooh or Ride a Wild Pony?",comparison,Ride a Wild Pony,Ride a Wild Pony,"Step 1: Locate the release dates for each film in the provided passages.
+- The Many Adventures of Winnie the Pooh was released on March 11, 1977 (passage [1]).
+- Ride a Wild Pony was released in 1975 (passage [2]).
+
+Step 2: Compare the release dates.
+- 1975 (Ride a Wild Pony) is earlier than 1977 (The Many Adventures of Winnie the Pooh).
+
+Answer: Ride a Wild Pony",1.0,1.0,1477,117,False
+5ac19f405542991316484b5b,Pandikona and Berger Blanc Suisse are both what kinds of animals?,comparison,dogs,dogs,"Step 1: The question asks about the kinds of animals that Pandikona and Berger Blanc Suisse are.
+Step 2: From passage [1], Berger Blanc Suisse is described as a ""breed of dog.""
+Step 3: From passage [2], Pandikona is described as a ""primitive-type hunting dog.""
+Step 4: Both Pandikona and Berger Blanc Suisse are types of dogs.
+
+Answer: dogs",1.0,1.0,895,88,False
+5ae382ee5542992e3233c430,The Prussian General Carl von Clausewitz is associated with what type of realism?,bridge,Classical Realism,Modern thinkers associated with classical realism are Carl von Clausewitz,"Step 1: The question asks about the type of realism associated with Carl von Clausewitz.
+Step 2: From passage [2], we see that Classical Realism is a theory of International Relations that explains international politics as a result of human nature. It is associated with thinkers like Niccolò Machiavelli, Thomas Hobbes, and modern thinkers such as Carl von Clausewitz, Hans Morgenthau, and Reinhold Niebuhr.
+Step 3: Passage [2] also mentions that Clausewitz is linked to Classical Realism, which contrasts with Neorealism (associated with Kenneth Waltz).
+Step 4: Therefore, the type of realism associated with Carl von Clausewitz is Classical Realism.
+
+Answer: Classical Realism",0.0,0.33333333333333337,1604,155,False
+5adcdf455542994ed6169c11,What where both Hawker Hurricane and No. 1455 Flight apart of?,bridge,Royal Air Force (RAF) during World War II,Royal Air Force,"Step 1: Identify the context of the Hawker Hurricane.
+- From passage [5], the Hawker Hurricane is a British single-seat fighter aircraft of the 1930s–1940s, designed for the Royal Air Force (RAF).
+- From passage [5] and [6], it was used during the Second World War and served in all major theatres of that war.
+- From passage [5], it was renowned during the Battle of Britain.
+
+Step 2: Identify the context of No. 1455 Flight RAF.
+- From passage [1], No. 1455 Flight was formed on 7 July 1941 at RAF Tangmere, West Sussex.
+- It was equipped with Turbinlite Douglas Boston and Douglas Havoc aircraft but also cooperated with Hawker Hurricanes of 1 Squadron and 3 Squadron.
+- This indicates that No. 1455 Flight was part of the RAF during World War II and was involved in operations alongside Hawker Hurricanes.
+
+Step 3: Determine what both were part of.
+- The Hawker Hurricane was part of the Royal Air Force (RAF) and was used during World War II.
+- No. 1455 Flight was also part of the RAF during World War II and operated alongside Hawker Hurricanes.
+
+Step 4: Combine the information.
+- Both the Hawker Hurricane and No. 1455 Flight were part of the Royal Air Force (RAF) during World War II.
+
+Answer: Royal Air Force (RAF) during World War II",0.0,0.5454545454545454,1000,330,False
+5ac35a7e554299741d48a257,what language did the ethnic group which Torstein Ellingsen was its drumer  speaks ,bridge,Norwegian,Norwegian language,"Step 1: Identify Torstein Ellingsen’s association with a band.
+- From passage [7], Torstein Ellingsen was a drummer in the Norwegian band ""The Real Thing"" (1992–1995).
+
+Step 2: Confirm Ellingsen’s nationality.
+- From passage [1], Torstein Ellingsen is Norwegian (born 7 August 1966).
+
+Step 3: Determine the language of the ethnic group associated with Ellingsen.
+- Since Ellingsen is Norwegian, the ethnic group he belongs to is Norwegian.
+- The language spoken by the Norwegian ethnic group is Norwegian.
+
+Answer: Norwegian",0.0,0.6666666666666666,1291,136,False
+5ab2659e554299340b5254b2,"From March 631 to April 631, Farrukhzad Khosrau V was the king of an empire that succeeded which empire?",bridge,Parthian Empire,the Parthian Empire,"Step 1: The question asks about the empire that Farrukhzad Khosrau V ruled from March 631 to April 631.
+Step 2: According to passage [1], Farrukhzad Khosrau V was briefly king of the **Sasanian Empire** during that period.
+Step 3: Passage [7] states that the Sasanian Empire succeeded the **Parthian Empire** and was the last period of the Persian Empire before the rise of Islam.
+Step 4: The question specifically asks for the empire that the Sasanian Empire succeeded, not the empire that succeeded the Sasanian Empire.
+Step 5: Therefore, the Sasanian Empire succeeded the Parthian Empire.
+
+Answer: Parthian Empire",1.0,1.0,1522,159,False
+5adcbb815542994ed6169bde,"Beer Wars covers the differences between large corporate breweries, and small breweries, such as what brewery that is headquartered in Escondido, california?",bridge,Stone Brewing Co.,Stone Brewing,"Step 1: The question asks about a small brewery mentioned in *Beer Wars* that is headquartered in Escondido, California.
+Step 2: From passage [1], *Beer Wars* highlights small breweries like Dogfish Head Brewery, Moonshot 69, Yuengling, Stone Brewing Co., and others.
+Step 3: Passage [5] states that Stone Brewing Co. is headquartered in Escondido, California.
+
+Answer: Stone Brewing Co.",0.0,0.8,1366,107,False
+5a74f8bd5542993748c8976a,"Which head coach has led their team for a longer period of time, Tim Cluess or Steve Prohm?",bridge,Tim Cluess,Tim Cluess,"Step 1: Identify the relevant passages for Tim Cluess and Steve Prohm.
+- Tim Cluess: Passage [1] states he took over as head coach at Iona College on April 8, 2010. No end date is provided, so we assume he is still coaching as of the latest Wikipedia data.
+- Steve Prohm: Passages [3], [4], [5], [6], and [9] mention Steve Prohm as head coach at Murray State (2011–2015) and Iowa State (starting 2015–16). Passage [6] states he was in his third season at Iowa State during the 2017–18 season, which implies he started at Iowa State in 2015–16.
+
+Step 2: Calculate the length of time each coach has been head coach.
+- Steve Prohm: Murray State (2011–2015) = 4 seasons + Iowa State (2015–present, at least through 2017–18) = at least 3 seasons → Total = 7 seasons (as of 2017–18).
+- Tim Cluess: Started in 2010 (as of 2023, assuming current) → At least 13 seasons (2010–2023).
+
+Step 3: Compare the lengths.
+- Tim Cluess has been head coach for a longer period than Steve Prohm based on the available data.
+
+Answer: Tim Cluess",1.0,1.0,1424,337,False
+5ade25ed5542997c77aded70,During what war were the Russia-United Kingdom relations in a state of rivalry after the abdication of Emperor Nicholas II? ,bridge,Russian Civil War,the Cold War (1947–91),"Step 1: The question asks about the period after Emperor Nicholas II abdicated in 1917 (from passage [2]).
+Step 2: The abdication of Nicholas II led to the Russian Revolution (passage [3]), which dismantled the Tsarist autocracy and led to the rise of the Soviet Union.
+Step 3: Passage [1] states that Russia and the UK were allies during World War I but relations were strained by the Russian Revolution of 1917.
+Step 4: After the Russian Revolution, Russia became the Soviet Union and the UK was part of the Allied Powers in World War I, but the Soviet Union later withdrew from the war in March 1918 due to the Treaty of Brest-Litovsk.
+Step 5: The rivalry between Russia (Soviet Union) and the UK after Nicholas II’s abdication was not during World War I but rather during the subsequent period of civil war and international tensions, including the Russian Civil War (1917–1923) and the broader context of the Cold War (1947–1991) mentioned in passage [1].
+Step 6: The rivalry specifically after Nicholas II’s abdication and during the early Soviet period was part of the broader international tensions, but the most direct rivalry mentioned in the passages is during the Cold War, which began after World War II. However, the question is about the immediate period after Nicholas II’s abdication.
+Step 7: The immediate rivalry after Nicholas II’s abdication was during the Russian Civil War (1917–1923), where the Soviet Union (formerly Russia) and the UK (as part of the Allied intervention in the Russian Civil War) were on opposing sides.
+
+Answer: Russian Civil War",0.0,0.3333333333333333,1853,369,False
+5a78ae8b5542990784727730,How far from Sacramento is the flight school in Atwater?,bridge,115 miles,about 115 miles (185 km),"Step 1: Identify the flight school in Atwater.
+- From passage [1], the Sierra Academy of Aeronautics is headquartered in Atwater, California.
+
+Step 2: Identify the location of Sacramento.
+- Sacramento is mentioned in multiple passages, including [2] and [6], as the city in California where Sacramento International Airport is located.
+
+Step 3: Find the distance between Atwater and Sacramento.
+- From passage [2], Castle Air Force Base (where Sierra Academy operates) is about 115 miles (185 km) south of Sacramento.
+
+Step 4: Confirm that Atwater is near Castle Air Force Base.
+- Passage [1] states that Sierra Academy is in Atwater, California, and operates at the former Castle Air Force Base.
+
+Since Atwater is near Castle Air Force Base and the distance from Castle Air Force Base to Sacramento is given as 115 miles, we can conclude the distance between Sacramento and Atwater is approximately 115 miles.
+
+Answer: 115 miles",0.0,0.5714285714285715,1224,215,False
+5ae12a4b55429920d52342df,Baraki Barak District is situated in the western part of a province whose capital is what?,bridge,Baraki Barak,Puli Alam,"Step 1: The question asks about the province where Baraki Barak District is located.
+Step 2: From passage [1], Baraki Barak District is situated in Logar Province, Afghanistan.
+Step 3: The question also asks for the capital of that province.
+Step 4: From passage [2], Baraki Barak was the former capital of Logar Province.
+
+Answer: Baraki Barak",0.0,0.0,1396,86,False
+5ae22eae554299495565da30,What was the 2010 population of the town where Black Crescent Mountain was located? ,bridge,Not specified in the provided passages.,310,"Step 1: Identify the location of Black Crescent Mountain.
+- From passage [1], Black Crescent Mountain is located in Randolph, New Hampshire.
+
+Step 2: Confirm if Randolph is a town or city.
+- From passage [2], Mount Crescent (a nearby mountain) is located in Randolph, New Hampshire, and the text does not specify any other town or city name for Randolph. Randolph is referred to as a town in the context of the White Mountains.
+
+Step 3: Check if there is any population data for Randolph in the provided passages.
+- None of the passages provide the 2010 population of Randolph, New Hampshire.
+
+Step 4: Since the question specifically asks for the 2010 population of the town where Black Crescent Mountain is located, and no direct population data is provided for Randolph, we cannot determine the exact population from the given passages.
+
+Answer: Not specified in the provided passages.",0.0,0.0,1078,193,False
+5ab6aa4c55429953192ad359,"In the NASA mission where Moon trees were taken into space, what was the nickname of the Command Module?",bridge,Kitty Hawk,"""Kitty Hawk""","Step 1: Identify the mission where Moon trees were taken into space.
+- From passage [1], Moon trees were taken into orbit around the Moon during the Apollo 14 mission in 1971.
+
+Step 2: Find the nickname of the Command Module in the Apollo 14 mission.
+- From passage [4], Stuart Roosa was the Command Module Pilot for Apollo 14.
+- The passage mentions the Command Module was named ""Kitty Hawk.""
+
+Answer: Kitty Hawk",1.0,1.0,1792,103,False
+5adf3e835542993a75d26442,Which comic series involves characters such as Nick Fury and Baron von Strucker?,bridge,"Nick Fury, Agent of S.H.I.E.L.D. (comic book)",Marvel,"Step 1: Identify the relevant characters and their connections.
+- Baron von Strucker is a supervillain (passage [1]).
+- Andrea von Strucker and Andreas von Strucker are children of Baron von Strucker (passage [2]).
+- Werner von Strucker is also connected to the von Strucker family (passage [9]).
+
+Step 2: Identify comic series involving Nick Fury.
+- Nick Fury appears in multiple comic series, including ""Nick Fury vs. S.H.I.E.L.D."" (passage [4]), ""Nick Fury, Agent of S.H.I.E.L.D."" (passage [8]), and ""Nick Fury (2017 comic book)"" (passage [3]).
+- The 1998 TV film ""Nick Fury: Agent of S.H.I.E.L.D."" features Andrea von Strucker (passage [6]).
+
+Step 3: Find the comic series that involves both Nick Fury and Baron von Strucker.
+- The 1998 TV film ""Nick Fury: Agent of S.H.I.E.L.D."" involves Nick Fury and Andrea von Strucker, who is the daughter of Baron von Strucker (passage [6]).
+- Since the question asks for a comic series, the closest connection is the comic series ""Nick Fury, Agent of S.H.I.E.L.D."" (passage [8]), which is related to the TV film and involves Nick Fury and HYDRA, the organization associated with Baron von Strucker.
+
+Step 4: Confirm if any comic series explicitly mentions Baron von Strucker.
+- None of the passages explicitly mention Baron von Strucker in a comic series involving Nick Fury, but the TV film ""Nick Fury: Agent of S.H.I.E.L.D."" involves Andrea von Strucker, who is connected to Baron von Strucker.
+- The comic series ""Nick Fury, Agent of S.H.I.E.L.D."" is the closest match, as it is related to the TV film and involves HYDRA, which is linked to Baron von Strucker.
+
+Answer: Nick Fury, Agent of S.H.I.E.L.D. (comic book)",0.0,0.0,978,446,False
+5a8ee3a755429917b4a5be02,College Humor is a 1933 American pre-Code musical comedy film that starred what American singer and actor who has a trademark warm bass-baritone voice?,bridge,Bing Crosby,"Harry Lillis ""Bing"" Crosby Jr.","Step 1: The question asks for the name of an American singer and actor with a trademark warm bass-baritone voice who starred in *College Humor* (1933).
+Step 2: From passage [1], the cast of *College Humor* includes Bing Crosby, Jack Oakie, Richard Arlen, Mary Kornman, and Mary Carlisle.
+Step 3: Bing Crosby is known for his warm bass-baritone voice, which matches the description in the question.
+Step 4: No other actor in the passage is widely recognized for a warm bass-baritone voice.
+
+Answer: Bing Crosby",0.0,0.5714285714285715,966,125,False
+5ac0dcf25542996f0d89cc2c,Who is writing a book about the Koch family who control the second-largest privately owned company in the United States?,bridge,Jane Mayer,Jane Mayer,"Step 1: Identify the family controlling the second-largest privately owned company in the U.S. from the passages.
+- Passage [1] states that the Koch family controls Koch Industries, the second-largest privately owned company in the U.S.
+- Passage [2] confirms Koch Industries is privately held and associated with Fred C. Koch’s sons, Charles and David.
+
+Step 2: Find references to books about the Koch family.
+- Passage [7] mentions *Sons of Wichita* (2014) by Daniel Schulman about the Koch family.
+- Passage [8] mentions *Dark Money* (2016) by Jane Mayer about the Koch family and their political activities.
+- Passage [6] mentions *The Science of Success* by Charles Koch, but this is written by Charles Koch himself, not about the family.
+
+Step 3: Determine who is writing a book about the Koch family (not written by a Koch family member).
+- Daniel Schulman (*Sons of Wichita*) and Jane Mayer (*Dark Money*) are external authors writing about the Koch family.
+
+Step 4: Since the question asks for the writer(s) of a book about the Koch family (not self-written), both Schulman and Mayer qualify. However, the question likely expects a single answer, so the most prominent investigative book is *Dark Money* by Jane Mayer.
+
+Answer: Jane Mayer",1.0,1.0,1278,289,False
+5a7e618155429949594199b0,New York State Route 9R rejoins its parent in a hamlet located  in what New York County?,bridge,Albany,Albany,"Step 1: The question asks about NY 9R and where it rejoins its parent route (US 9).
+Step 2: From passage [1], NY 9R leaves US 9 in Latham and rejoins it in Boght Corners.
+Step 3: Passage [7] states that Boght Corners is a hamlet in the town of Colonie.
+Step 4: The town of Colonie is located in Albany County, as mentioned in passage [1].
+
+Answer: Albany",1.0,1.0,1467,106,False
+5ab916e155429919ba4e23a4,12 Years a Slave starred what British actor born 10 July 1977),bridge,Chiwetel Ejiofor,Chiwetel Ejiofor,"Step 1: The question asks for a British actor born on 10 July 1977 who starred in *12 Years a Slave*.
+Step 2: From passage [4], Chiwetel Ejiofor is a British actor born on 10 July 1977.
+Step 3: From passage [2], Chiwetel Ejiofor starred in *12 Years a Slave* (as Solomon Northup).
+
+Answer: Chiwetel Ejiofor",1.0,1.0,1538,102,False
+5a713b325542994082a3e6b5,What was the capital of India when the Taj Mahal was commissioned?,bridge,Agra,Agra,"Step 1: The Taj Mahal was commissioned in 1632 by Mughal Emperor Shah Jahan (per passage [4]).
+Step 2: The Mughal capital was shifted from Agra to Delhi in 1638 (per passage [10]).
+Step 3: Since the Taj Mahal was commissioned in 1632, the capital at that time was still Agra.
+
+Answer: Agra",1.0,1.0,1322,92,False
+5a87c13f5542996e4f30890c,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",bridge,New York City,Rome,"Step 1: Identify the ""Prince of tenors"" from the passages.
+- Passage [6] states that Franco Corelli was dubbed the ""Prince of tenors.""
+
+Step 2: Identify films based on Puccini operas.
+- Passage [1] mentions a 2001 film titled *Tosca* based on Puccini’s opera.
+- Passage [5] mentions a 1954 film titled *Madame Butterfly* based on Puccini’s opera.
+- Passage [7] mentions a 1953 film titled *Puccini* (not based on an opera, but about Puccini).
+
+Step 3: Determine if Franco Corelli starred in any of these films.
+- Passage [6] does not mention *Tosca* or *Madame Butterfly*, but it mentions his long partnership with the Metropolitan Opera and appearances in major opera houses.
+- Passage [5] lists actors in *Madame Butterfly*: Kaoru Yachigusa, Nicola Filacuridi, and Michiko Tanaka. Franco Corelli is not listed here.
+- Passage [1] does not mention actors.
+- Passage [7] is about Puccini, not Corelli.
+
+Step 4: Check if Franco Corelli starred in any Puccini-based films indirectly or in other roles.
+- No direct mention of Corelli in Puccini-based films is found.
+
+Step 5: Since no direct mention of Corelli in a Puccini-based film is found, consider if the question implies a broader interpretation (e.g., Corelli’s association with Puccini operas in general).
+- Corelli is known for dramatic tenor roles, which often include Puccini operas like *Tosca*, *Turandot*, *La bohème*, and *Madame Butterfly*.
+- However, the question asks specifically about a film based on Puccini’s opera.
+
+Step 6: Since no explicit mention of Corelli in a Puccini-based film is found, the best guess is that the question might refer to his association with the Metropolitan Opera in New York City, where many Puccini operas are performed and filmed.
+
+Answer: New York City",0.0,0.0,1024,448,False
+5a8843cd5542994846c1ce75,What river can a  large African bovine be seen bathing in in the Mwabvi Wildlife Reserve?,bridge,Mwabvi river,Buffalo,"Step 1: The question asks about a large African bovine (buffalo) bathing in a river within the Mwabvi Wildlife Reserve.
+Step 2: From passage [1], Mwabvi Wildlife Reserve mentions ""Buffalo still bathe in the Mwabvi river.""
+Step 3: The river where the buffalo bathe is explicitly named in the passage.
+
+Answer: Mwabvi river",0.0,0.0,1663,86,False
+5ab90d8955429916710eb0f1,Jalen Jones plays basketball for an NBA team that plays their home games in what arena?,bridge,Smoothie King Center,Smoothie King Center,"Step 1: Identify the NBA team Jalen Jones plays for.
+- From passage [1], Jalen Jones plays for the New Orleans Pelicans.
+
+Step 2: Find the arena where the New Orleans Pelicans play their home games.
+- From passage [5], the New Orleans Pelicans play their home games at the Smoothie King Center (formerly known as the New Orleans Arena).
+
+Answer: Smoothie King Center",1.0,1.0,1113,89,False
+5ae788fa55429952e35ea964,The On Tour Forever album gave Blues Traveler the opportunity to display what musical trademark?,bridge,segues,extensive use of segues,"Step 1: The question asks about the musical trademark displayed by Blues Traveler on the *On Tour Forever* album.
+Step 2: From passage [1], *On Tour Forever* is a live EP released in 1992, packaged as a double album with *Travelers and Thieves*.
+Step 3: From passage [2], *Travelers and Thieves* was released in 1991 and included a bonus disc called *On Tour Forever*, which was a limited two-CD pressing.
+Step 4: From passage [7], Blues Traveler is known for extensive use of **segues** in their live performances.
+Step 5: Since *On Tour Forever* is a live EP, it would logically showcase the band’s live performance style, specifically their trademark segues.
+
+Answer: segues",0.0,0.4,891,171,False
+5ae1925a554299492dc91b48,Which Victorian poet was born in a 15th-century castle home to the Earl of Southesk?,bridge,Lady Charlotte Elliot,Charlotte Carnegie,"Step 1: Identify the Victorian poets mentioned in the passages.
+- Lady Charlotte Elliot (1839–1880) is a Victorian poet.
+- Robert Southey (1774–1843) is a Romantic poet but not specifically labeled as Victorian.
+- Thomas Hardy (1840–1928) is a Victorian novelist and poet.
+- A. E. Housman (1859–1936) is an Edwardian poet, not Victorian.
+
+Step 2: Locate the 15th-century castle associated with the Earl of Southesk.
+- Passage [4] states that Kinnaird Castle is a 15th-century castle in Angus, Scotland, and has been home to the Carnegie family, the Earl of Southesk, for over 600 years.
+
+Step 3: Determine which poet was born in Kinnaird Castle.
+- Passage [1] states Lady Charlotte Elliot was born Charlotte Carnegie at Kinnaird Castle (or Farnell parish, possibly at Kinnaird Castle).
+
+Step 4: Confirm Lady Charlotte Elliot is a Victorian poet.
+- She was born in 1839, fitting the Victorian era (1837–1901).
+
+Answer: Lady Charlotte Elliot",0.0,0.4,1470,269,False
+5ae1443855429920d5234362,Alexander Petrovich Nikolayev received the title Hero of the Soviet Union and the Order of Lenin for his actions during the   the final major offensive of the European theatre of what war?,bridge,World War II,World War II,"Step 1: The question asks about Alexander Petrovich Nikolayev’s Hero of the Soviet Union award and the Order of Lenin, specifically linking it to the final major offensive of the European theatre of a war.
+
+Step 2: From passage [1], Nikolayev received the Hero of the Soviet Union title and the Order of Lenin for his actions during the **Battle of Berlin**.
+
+Step 3: From passage [8], the Battle of Berlin is described as the final major offensive of the **European theatre of World War II**.
+
+Step 4: Combining these facts, Nikolayev’s award is tied to the final major offensive of the European theatre of World War II.
+
+Answer: World War II",1.0,1.0,1524,141,False
+5ac54c435542993e66e822d1,Where did Cale Gundy's brother play football in college?,bridge,Oklahoma State University,Oklahoma State University,"Step 1: Identify Cale Gundy’s brother from the provided passages.
+- Passage [1] states that Cale Gundy’s brother is Mike Gundy.
+
+Step 2: Determine where Mike Gundy played football in college.
+- Passage [2] states that Mike Gundy played college football at Oklahoma State University.
+
+Answer: Oklahoma State University",1.0,1.0,1320,73,False
+5a7a77425542995eb53be83e,"Who has released more solo albums, Nick Carter or Brady Seals?",comparison,Brady Seals,Brady Seals,"Step 1: Identify the number of solo albums released by Nick Carter.
+- From passage [2], Nick Carter has released three solo albums: ""Now or Never,"" ""I'm Taking Off,"" and ""All American.""
+- From passage [4], ""All American"" is confirmed as his third solo album.
+- Additionally, there is a collaboration album titled ""Nick & Knight"" with Jordan Knight, but this is not a solo album.
+
+Step 2: Identify the number of solo albums released by Brady Seals.
+- From passage [1], Brady Seals recorded three solo albums between 1988 and 2002.
+- From passage [3], Brady Seals has a self-titled album (second solo album).
+- From passage [6], Brady Seals has ""The Truth"" as his debut solo album.
+- From passage [1], Brady Seals released a fourth solo album titled ""Play Time"" in 2009.
+- From passage [9], no mention of Brady Seals' albums, so no additional albums here.
+- From passage [4], no mention of Brady Seals' albums, so no additional albums here.
+
+Step 3: Count the solo albums for each artist.
+- Nick Carter: 3 solo albums.
+- Brady Seals: 4 solo albums (The Truth, Brady Seals, Thompson Street, Play Time).
+
+Answer: Brady Seals",1.0,1.0,1394,291,False
+5a7153d05542994082a3e7dc,"Which Istanbul mosque is unique for retaining a Baroque style of architecture, the Bayezid II Mosque or the Nusretiye Mosque?",comparison,Nusretiye Mosque,Nusretiye Mosque,"Step 1: Identify the mosques mentioned in the question.
+- Bayezid II Mosque (paragraph 2)
+- Nusretiye Mosque (paragraph 1)
+
+Step 2: Check the architectural style of each mosque.
+- Bayezid II Mosque: No mention of Baroque style; it is described as an Ottoman imperial mosque with no specific mention of Baroque elements.
+- Nusretiye Mosque: Described as having ""Islamic elements"" but also ""retains a Baroque style,"" making it unique in Istanbul.
+
+Step 3: Confirm that the Nusretiye Mosque is the one with Baroque architecture.
+
+Answer: Nusretiye Mosque",1.0,1.0,1161,142,False
+5ae361805542992e3233c3c9,"What university did the last Detroit Pistons player to wear the number retired in honor of a player nicknamed ""The Worm"" attend?",bridge,Georgetown University,Georgetown University,"Step 1: Identify the player nicknamed ""The Worm"" from the passages.
+- From passage [1], Dennis Rodman is nicknamed ""The Worm.""
+
+Step 2: Find the last Detroit Pistons player to wear the number retired in honor of ""The Worm.""
+- From passage [2], Greg Monroe is the last Pistons player to wear the #10 jersey, after the Pistons retired the number for Dennis Rodman.
+
+Step 3: Determine which university the last player (Greg Monroe) attended.
+- From passage [2], Greg Monroe was a freshman at Georgetown University when he was named Big East Rookie of the Year.
+
+Answer: Georgetown University",1.0,1.0,1861,138,False
+5a72688c5542997f827839b2,The Atik Valide Mosque and Valens Aqueduct are found in what country?,comparison,Turkey,Turkey,"Step 1: The Atik Valide Mosque is mentioned in passage [1], which states it is located in Istanbul, Turkey.
+Step 2: The Valens Aqueduct is mentioned in passage [3], which states it is located in Constantinople (modern Istanbul), Turkey.
+Step 3: Both landmarks are in Istanbul, Turkey.
+
+Answer: Turkey",1.0,1.0,1262,74,False
+5a7ce0ce554299452d57ba92,"Which of the four US Presidents who have been assinated was shot on the grounds of the Pan-American Exposition at the Temple of Music in Buffalo, New York?",bridge,William McKinley,William McKinley,"Step 1: Identify the four US Presidents who have been assassinated from the passages.
+- From passages [1], [8], and [10], the four US Presidents assassinated are:
+  1. Abraham Lincoln (1865)
+  2. James A. Garfield (1881)
+  3. William McKinley (1901)
+  4. John F. Kennedy (not mentioned in the passages, so excluded)
+
+Step 2: Determine which assassination occurred at the Pan-American Exposition in Buffalo, New York.
+- Passage [1] states that William McKinley was shot on September 6, 1901, at the Pan-American Exposition in Buffalo, New York.
+- Passage [2] confirms that the Temple of Music, where McKinley was shot, was part of the Pan-American Exposition.
+- Passages [8] and [10] mention Garfield’s assassination in Washington, D.C., unrelated to Buffalo.
+
+Step 3: Confirm no other assassinated president was shot at the Pan-American Exposition.
+- Lincoln and Kennedy are not mentioned in relation to Buffalo or the Pan-American Exposition.
+- Garfield’s assassination is in Washington, D.C.
+
+Answer: William McKinley",1.0,1.0,1532,260,False
+5a83411655429966c78a6b5d,Who created the NBC sitcom that Johnny Pemberton appears in as the character Bo Thompson?,bridge,No definitive answer in provided passages.,Justin Spitzer,"1. The question asks about the creator of the NBC sitcom where Johnny Pemberton plays Bo Thompson.
+2. From passage [1], Johnny Pemberton is known for his role as Bo Thompson in the NBC sitcom ""Superstore.""
+3. However, ""Superstore"" is not mentioned in any of the provided Wikipedia passages, so we cannot find the creator from this.
+4. The only NBC sitcoms mentioned in the passages are:
+   - ""Bent"" (passage [3]), created by Tad Quill.
+   - ""Inside Schwartz"" (passage [10]), no creator mentioned.
+   - ""Norby"" (passage [7]), created by David Swift.
+   - ""Boone"" (passage [6]), no creator mentioned.
+5. Since ""Superstore"" is not listed, we cannot determine the creator from the given passages.
+6. The only NBC sitcom with a creator mentioned that Johnny Pemberton is not directly linked to is ""Bent,"" created by Tad Quill.
+7. Since ""Superstore"" is not mentioned, and no creator is linked to it in the passages, we cannot provide a definitive answer.
+
+Answer: No definitive answer in provided passages.",0.0,0.0,1341,248,False
+5a877dd65542993e715abf79,Were Halldór Laxness and Timothy Leary from the same country?,comparison,No,no,"Step 1: Identify the nationality of Halldór Laxness.
+- From passage [1], Halldór Laxness is described as an ""Icelandic"" writer.
+
+Step 2: Identify the nationality of Timothy Leary.
+- From passage [5], Timothy Leary is described as an ""American"" psychologist.
+
+Step 3: Compare the nationalities.
+- Halldór Laxness is Icelandic.
+- Timothy Leary is American.
+
+Answer: No",1.0,1.0,1090,101,False
+5ab6087a554299110f2199be,Do both Korematsu v. United States and Chaplinsky v. New Hampshire cases regard the rights of U. S. citizens?,comparison,**Yes**,yes,"Step 1: Identify the focus of each case from the provided passages.
+- **Korematsu v. United States (passage 2)** concerns the constitutionality of Executive Order 9066, which ordered Japanese Americans—**including U.S. citizens**—into internment camps during World War II. This directly involves U.S. citizens' rights (specifically, their rights against discriminatory government action and due process).
+- **Chaplinsky v. New Hampshire (passage 1)** deals with the ""fighting words doctrine,"" a limitation on free speech under the First Amendment. The case does not explicitly mention citizenship status, but the defendant was a U.S. citizen (as all litigants in U.S. Supreme Court cases are U.S. citizens or residents with standing).
+
+Step 2: Confirm whether the cases explicitly or implicitly involve U.S. citizens.
+- **Korematsu v. U.S.** explicitly involves U.S. citizens (Japanese Americans who were citizens).
+- **Chaplinsky v. New Hampshire** involves a U.S. citizen (the defendant was a U.S. citizen).
+
+Step 3: Conclude if both cases regard the rights of U.S. citizens.
+Both cases involve U.S. citizens, either explicitly (Korematsu) or implicitly (Chaplinsky).
+
+Answer: **Yes**",1.0,1.0,1256,277,False
+5adbd70c55429947ff173843, What is the title of the memoir written by the honoree of the Black and White Ball?,bridge,No memoir title provided.,Personal History,"Step 1: The Black and White Ball was held in honor of Katharine Graham, as stated in passage [1].
+Step 2: Katharine Graham was the publisher of ""The Washington Post.""
+Step 3: The question asks for the title of the memoir written by the honoree (Katharine Graham).
+Step 4: None of the passages mention a memoir by Katharine Graham.
+
+Since no passage provides a memoir title for Katharine Graham, I cannot provide an answer.
+
+Answer: No memoir title provided.",0.0,0.0,1196,108,False
+5a7796e05542992a6e59df0f,What country is the theme park served by the Huis Ten Bosch train service themed on?,bridge,Netherlands.,Netherlands,"Step 1: The Huis Ten Bosch train service (from passage [1]) connects Hakata Station in Fukuoka, Japan, to Huis Ten Bosch Station in Sasebo, Nagasaki, Japan.
+Step 2: The Huis Ten Bosch theme park (from passage [2]) is located in Sasebo, Nagasaki, Japan.
+Step 3: The theme park is themed around the Netherlands, as it recreates Dutch buildings and is named after Huis ten Bosch, a royal palace in The Hague, Netherlands (from passages [2] and [3]).
+Step 4: The question asks about the country the theme park is themed on, not the country it is located in.
+
+Answer: Netherlands.",1.0,1.0,1027,152,False
+5abc030e554299642a094bdc,The Distribution of Industry act was passed by a man who was prime minister when? ,bridge,1945–1951,1945 to 1951,"Step 1: The question asks about the prime minister who was in office when the **Distribution of Industry Act 1950** was passed.
+Step 2: From passage [2], the **Distribution of Industry Act 1950** was passed by the **Labour government of Clement Attlee**.
+Step 3: Clement Attlee was the **Prime Minister of the United Kingdom** from 1945 to 1951.
+Step 4: The Act was passed in 1950, which falls within Attlee’s term as prime minister.
+
+Answer: 1945–1951",0.0,0.0,1389,134,False
+5a7bb7f2554299042af8f7b6,"What Cantonese slang term can mean both ""ghost man"" and to refer to Westerners?",bridge,Gweilo,Gweilo,"Step 1: The question asks for a Cantonese slang term that has two meanings: ""ghost man"" and a reference to Westerners.
+
+Step 2: From passage [1], ""Gweilo"" (or gwailou) is a Cantonese slang term for Westerners, specifically Europeans, and has a history of racially deprecatory use.
+
+Step 3: From passage [2], the film *Ghosts* (2006) uses the title as a reference to the Cantonese slang term ""Gweilo"" (鬼佬), which means ""ghost man"" (鬼 = ghost, 佬 = man).
+
+Step 4: Both passages confirm that ""Gweilo"" (鬼佬) is the term that fits both meanings: ""ghost man"" and a reference to Westerners.
+
+Answer: Gweilo",1.0,1.0,1101,180,False
+5a8b3de95542997f31a41cc3,In what year was the most famous statute at Po Lin Monastery built?,bridge,1993,Tian Tan Buddha,"Step 1: Identify the most famous statue at Po Lin Monastery.
+- From passage [6], the most famous statue at Po Lin Monastery is the **Tian Tan Buddha** (also called the Big Buddha).
+
+Step 2: Determine the year the Tian Tan Buddha was completed.
+- Passage [6] states that the Tian Tan Buddha was completed in **1993**.
+
+Answer: 1993",0.0,0.0,1378,88,False
+5ab3bfd3554299233954ff99," The Nike Hoop Summit has had many current NBA players as former participants, including what German player from the Dallas Mavericks?",bridge,Dirk Nowitzki,Dirk Werner Nowitzki,"Step 1: The question asks for a German player from the Dallas Mavericks who has participated in the Nike Hoop Summit.
+Step 2: From passage [1], the Nike Hoop Summit has featured players like Dirk Nowitzki (German) for the World Select team.
+Step 3: From passage [3], Dirk Nowitzki is a German professional basketball player for the Dallas Mavericks.
+Step 4: Dirk Nowitzki is the only German player from the Dallas Mavericks mentioned in the Nike Hoop Summit.
+
+Answer: Dirk Nowitzki",0.0,0.8,1490,115,False
+5ab9b7d555429970cfb8eb7a,Which actor from the South Korean-Thai drama film Final Recipe debuted as a member of Super Junior-M in 2008?,bridge,"- None of the passages mention ""Final Recipe"" or any",Henry Lau,"Step 1: Identify members of Super Junior-M from the passages.
+- Eunhyuk (passage 1) joined Super Junior-M in 2011 (not 2008).
+- Kyuhyun (passage 4) was part of Super Junior-M (passage 7 mentions Super Junior-M but does not specify the year; however, passage 4 says he was in Super Junior-M).
+- Ryeowook (passage 5) is a member of Super Junior-M (passage 5).
+- Yesung (passage 2) is not mentioned in Super Junior-M.
+- Sungmin (passage 10) is a member of Super Junior-M (passage 10).
+
+Step 2: Check which of these members are actors and appeared in the South Korean-Thai drama film ""Final Recipe.""
+- Eunhyuk (passage 1) is a singer and actor.
+- Kyuhyun (passage 4) is a singer and musical theatre actor.
+- Ryeowook (passage 5) is a singer and actor.
+- Sungmin (passage 10) is a singer and actor.
+
+Step 3: Confirm which member debuted in Super Junior-M in 2008.
+- Kyuhyun (passage 4) is mentioned as part of Super Junior-M but no specific debut year is given.
+- Ryeowook (passage 5) is a member of Super Junior-M but no specific debut year is given.
+- Eunhyuk (passage 1) joined Super Junior-M in 2011, so not 2008.
+- Sungmin (passage 10) is a member of Super Junior-M but no specific debut year is given.
+
+Step 4: Check if any member is confirmed to have debuted in Super Junior-M in 2008.
+- Passage 4 mentions Kyuhyun was part of Super Junior-M but does not specify the year.
+- Passage 5 mentions Ryeowook is a member of Super Junior-M but does not specify the year.
+- Passage 7 mentions Kyuhyun was part of Super Junior-M but does not specify the year.
+- Passage 6 and 8 mention Super Junior-M but do not specify debut years.
+
+Step 5: Check if any member is confirmed to have appeared in ""Final Recipe.""
+- None of the passages mention ""Final Recipe"" or any",0.0,0.0,1376,512,True
+5ab6bf6d55429953192ad372,Are Phlebodium and Pieris both species of ferns?,comparison,No.,no,"Step 1: Identify the classification of **Phlebodium** from the passages.
+- Passage [1] states: ""Phlebodium is a small genus of two to four species of **ferns**...""
+- This confirms that Phlebodium is a genus of ferns.
+
+Step 2: Identify the classification of **Pieris** from the passages.
+- Passage [5] states: ""Pieris (or) is a genus of seven species of **shrubs** in the family Ericaceae...""
+- Passage [3] refers to Pieris floribunda as a ""North American species of broadleaf evergreen shrub...""
+- Neither passage classifies Pieris as a fern.
+
+Step 3: Conclusion.
+- Phlebodium is a genus of ferns.
+- Pieris is a genus of shrubs, not ferns.
+
+Answer: No.",1.0,1.0,1550,180,False
+5ae7cb9b5542994a481bbde2,Who was the great grandfather of Franklin Seaver Pratt's wife?,bridge,Kalokuokamaile,Kalokuokamaile,"Step 1: Identify Franklin Seaver Pratt’s wife from the passages.
+- Passage [1] states that Franklin Seaver Pratt married Elizabeth Kekaʻaniau Laʻanui.
+
+Step 2: Find the great grandfather of Elizabeth Kekaʻaniau Laʻanui.
+- Passage [3] states that Elizabeth Kekaʻaniau Laʻanui Pratt was a great granddaughter of Kalokuokamaile.
+- It also states that Kalokuokamaile was the older brother of Kamehameha I, the founder of the Kingdom of Hawaii.
+
+Step 3: Confirm the relationship.
+- Since Elizabeth Kekaʻaniau Laʻanui is a great granddaughter of Kalokuokamaile, Kalokuokamaile is her great grandfather.
+
+Answer: Kalokuokamaile",1.0,1.0,1324,169,False
+5ab1d6545542997061209588,At what age did Cieli di Toscana's singer become blind?,bridge,12,Bocelli became completely blind at the age of 12,"Step 1: Identify the singer of *Cieli di Toscana* from the provided passages.
+- Passage [1] states that *Cieli di Toscana* is Andrea Bocelli's eighth studio album.
+- Therefore, the singer is Andrea Bocelli.
+
+Step 2: Find the age at which Andrea Bocelli became blind.
+- Passage [3] states that Bocelli became completely blind at the age of 12 following a football accident.
+
+Answer: 12",0.0,0.2222222222222222,1044,99,False
+5addcb215542997dc7907033,Which late 1980s and 1990s English super model was featured in the song nasty girl by The Notorious B.I.G.?,bridge,Naomi Campbell,Naomi Elaine Campbell,"Step 1: The question asks about a late 1980s and 1990s English supermodel featured in ""Nasty Girl"" by The Notorious B.I.G.
+Step 2: From passage [1], the video for ""Nasty Girl"" by The Notorious B.I.G. contains guest appearances, including Naomi Campbell.
+Step 3: Naomi Campbell is an English supermodel who was prominent in the late 1980s and 1990s.
+Step 4: No other English supermodels are mentioned in the provided passages.
+
+Answer: Naomi Campbell",0.0,0.8,1905,128,False
+5ae528ed5542993aec5ec16e,What is the name of the film directed by Alex Cox  adapted from a 1606 play starring Diana Quick as the Dutchess?,bridge,Revengers Tragedy,Revengers Tragedy,"Step 1: Identify films directed by Alex Cox from the passages.
+- Passage [1] mentions ""Revengers Tragedy,"" directed by Alex Cox.
+- Passage [2] mentions Alex Cox but does not list a film adapted from a 1606 play.
+
+Step 2: Check if ""Revengers Tragedy"" is adapted from a 1606 play.
+- Passage [1] states: ""Revengers Tragedy is a film adaptation of the 1606 play 'The Revenger's Tragedy'.""
+
+Step 3: Check if Diana Quick stars in ""Revengers Tragedy.""
+- Passage [1] lists Diana Quick as the Duchess in ""Revengers Tragedy.""
+
+Step 4: Confirm the name of the Duchess in the film.
+- Passage [1] confirms Diana Quick plays the Duchess.
+
+Answer: Revengers Tragedy",1.0,1.0,1073,179,False
+5a8c7ced5542995e66a4761c,Josh Trank and Mike Valerio both work in what industry?,comparison,entertainment industry,entertainment,"Step 1: Identify the industry associated with Josh Trank.
+- From passage [1], Josh Trank is described as a film director, screenwriter, and editor. This indicates he works in the **film industry**.
+
+Step 2: Identify the industry associated with Mike Valerio.
+- From passage [2], Mike Valerio is described as a writer, producer, director, and executive in the entertainment industry. He has worked on films, TV shows, documentaries, and mini-series. This also indicates he works in the **entertainment industry**, which includes film.
+
+Step 3: Confirm if both industries align.
+- Both Josh Trank and Mike Valerio are involved in the entertainment industry, specifically film and television.
+
+Answer: entertainment industry",0.0,0.6666666666666666,1413,155,False
+5a72f74a55429901807daf59,"Which American comedian born on March 21, 1962, appeared in the movie ""Sleepless in Seattle?""",bridge,no,Rosie O'Donnell,"1. The question asks for an American comedian born on March 21, 1962, who appeared in *Sleepless in Seattle*.
+2. The provided Wikipedia passages do not mention any comedian with the birthdate March 21, 1962.
+3. The only birthdates mentioned for comedians/actors in the passages are:
+   - Ross Malinger (July 7, 1984)
+   - George Wallace (July 21, 1952)
+   - Jon Lovitz (July 21, 1957)
+   - Tim Meadows (February 5, 1961)
+   - Bob Marley (April 4, 1967)
+   - Rita Wilson (October 26, 1956)
+   - Jackie Gayle (March 1, 1926)
+   - Tom Hanks (July 9, 1956)
+   - Gaby Hoffmann (January 8, 1982)
+4. None of these match March 21, 1962.
+5. The only actor/comedian in *Sleepless in Seattle* with a birthdate close to the question is **not listed** with the correct date.
+6. Since no exact match exists in the provided passages, the answer is likely **no** or **not listed**.
+
+Answer: no",0.0,0.0,1293,298,False
+5ae1d4e8554299234fd04312,Any Questions for Ben? was directed by which Australian producer and actor?,bridge,Rob Sitch,"Robert Ian ""Rob"" Sitch","Step 1: The question asks for the director of *Any Questions for Ben?* and specifies that the answer should be an Australian producer and actor.
+Step 2: From passage [1], the film *Any Questions for Ben?* was directed by **Rob Sitch**.
+Step 3: Check if Rob Sitch is an Australian producer and actor.
+   - The passage does not explicitly state Rob Sitch’s role as a producer, but it does mention he is a director and co-writer (with Santo Cilauro and Tom Gleisner) of the film.
+   - Rob Sitch is known to be an Australian comedian, writer, and producer (from broader knowledge, though not explicitly stated here).
+Step 4: Since the question restricts the answer to the provided passages, and passage [1] only states Rob Sitch as the director, we conclude that Rob Sitch is the answer.
+
+Answer: Rob Sitch",0.0,0.6666666666666666,976,190,False
+5a80aeef5542992097ad301a,What American indie rock group first had Jesse Sandoval as the drummer and now has Jon Sortland on drums?,bridge,**The Shins**,The Shins,"Step 1: Identify Jesse Sandoval’s association with an American indie rock group.
+- From passage [2], Jesse Sandoval was the drummer of **The Shins** (initially formed as a side project with James Mercer).
+
+Step 2: Identify Jon Sortland’s current association with an American indie rock group.
+- From passage [1], Jon Sortland is currently the drummer for **The Shins**.
+
+Step 3: Confirm if the same group (The Shins) had Jesse Sandoval as drummer before and now has Jon Sortland.
+- Yes, passage [2] states Jesse Sandoval was the drummer of The Shins, and passage [1] states Jon Sortland is now the drummer of The Shins.
+
+Answer: **The Shins**",1.0,1.0,1410,159,False
+5a7f66f155429969796c1a33,What 3 countries are part of the legal name of the airline that merged with Braathens in 2004?,bridge,"Sweden, Norway, Denmark",Denmark–Norway–Sweden,"Step 1: The question asks for the three countries in the legal name of the airline that merged with Braathens in 2004.
+Step 2: From passage [1], we know Braathens merged with Scandinavian Airlines Norway (SAS) in 2004.
+Step 3: The name ""Scandinavian Airlines"" refers to the Scandinavian region, which includes three countries: Sweden, Norway, and Denmark.
+Step 4: The full name of the merged airline was ""SAS Braathens,"" but the original airline name before the merger was ""Scandinavian Airlines System"" (SAS), which was a collaboration of airlines from Sweden, Norway, and Denmark.
+
+Answer: Sweden, Norway, Denmark",0.0,0.0,1537,152,False
+5abbda84554299642a094b5b,What is the ratio of flow velocity past a boundary to the local speed of sound for a Saab JAS 39 Gripen?,bridge,**2**,2,"Step 1: The question asks for the ratio of flow velocity past a boundary to the local speed of sound, which is defined as the **Mach number** (from passage [1]).
+
+Step 2: Passage [2] and [3] state that the Saab JAS 39 Gripen has a **top speed of Mach 2**.
+
+Step 3: The Mach number is the ratio of flow velocity to the local speed of sound, so the Mach number at the top speed of the Gripen is **2**.
+
+Answer: **2**",1.0,1.0,1263,114,False
+5abe3dc65542993f32c2a0c4,"SWX Right Now airs on the station that broadcasts on what channel in Billings, Montana?",bridge,11 (physical channel),8,"Step 1: The question asks about the channel number where **SWX Right Now** airs in Billings, Montana.
+Step 2: From passage [1], SWX Right Now is a digital subchannel broadcasting on Cowles Company’s NBC-affiliated stations, including **KULR-TV** in Billings, Montana.
+Step 3: From passage [9], **KULR-TV** broadcasts on **virtual channel 8** (physical channel 11) in Billings, Montana.
+Step 4: Since SWX Right Now is a subchannel of KULR-TV, it airs on the same physical channel (11) but as a digital subchannel (likely 8.x).
+
+Answer: 11 (physical channel)",0.0,0.0,1249,155,False
+5ae489ab5542995ad6573d62,"Which player, who also played for the New Jersey Nets and the Golden State Warriors, finished third in the league with 231 three-point field goals during the 1995-96 Atlanta Hawks season?",bridge,Step 10: The,Mookie Blaylock,"Step 1: The question asks for a player who played for the New Jersey Nets, the Golden State Warriors, and the 1995–96 Atlanta Hawks. It also mentions that this player finished third in the league with 231 three-point field goals during the 1995–96 Atlanta Hawks season.
+
+Step 2: From passage [1], we know that during the 1995–96 season, the Atlanta Hawks had a player named Mookie Blaylock who finished third in the league with 231 three-point field goals.
+
+Step 3: From passage [6], we see that Mookie Blaylock was traded to the Atlanta Hawks from the New Jersey Nets during the 1991–92 season.
+
+Step 4: From passage [4], we see that Bimbo Coles was acquired by the Hawks from the Golden State Warriors during the 1999–2000 season, but this is not relevant to the 1995–96 season.
+
+Step 5: From passage [2], we see that Bimbo Coles was acquired by the Golden State Warriors from the Miami Heat in the 1995–96 season, but this does not directly link him to the Hawks in 1995–96.
+
+Step 6: However, passage [4] states that Bimbo Coles was acquired by the Hawks from the Golden State Warriors in the 1999–2000 season, which is not the 1995–96 season.
+
+Step 7: Re-examining the question, we need to find a player who played for the Nets, Warriors, and the 1995–96 Hawks. The only player mentioned in the 1995–96 Hawks passage who fits the three-point field goals criteria is Mookie Blaylock.
+
+Step 8: Mookie Blaylock is not mentioned as having played for the Golden State Warriors in any passage, but passage [4] mentions Bimbo Coles was acquired from the Warriors by the Hawks, but not during the 1995–96 season.
+
+Step 9: The only player who fits the three-point field goals criteria for the 1995–96 Hawks is Mookie Blaylock, but he is not mentioned as having played for the Warriors.
+
+Step 10: The",0.0,0.0,2251,512,True
+5a7e1b7155429965cec5ea6c,Saltillo Engine is an engine plant in Ramos Arizpe that belongs to the American subsidiary of what company?,bridge,Chrysler.,Fiat Chrysler Automobiles N.V.,"Step 1: The question asks about the ownership of the Saltillo Engine Plant in Ramos Arizpe, Mexico.
+Step 2: The first passage states that the Saltillo Engine Plant is a ""Chrysler engine plant"" located in Ramos Arizpe.
+Step 3: Chrysler is an American automobile manufacturer, so the American subsidiary of Chrysler owns the Saltillo Engine Plant.
+
+Answer: Chrysler.",0.0,0.4,1484,83,False
+5a8fae205542997ba9cb32ec," What type of television show did Dylan Everett star in, in 2015?",bridge,drama,American-Canadian mystery-drama,"Step 1: Identify the relevant passage for Dylan Everett.
+- Passage [1] states: ""Dylan Everett (born January 24, 1995) is a Canadian actor. He is best known for his roles in 'How To Be Indie' (2009–2011), 'Wingin' It' (2010–2013), '' (2012–2013), and 'Open Heart' (2015).""
+
+Step 2: Confirm the year 2015 role.
+- The passage mentions ""Open Heart"" (2015) as a show Dylan Everett starred in.
+
+Step 3: Determine the type of television show.
+- The passage does not specify the genre of ""Open Heart,"" but the title suggests it is a drama (common for shows with ""Heart"" in the title).
+
+Answer: drama",0.0,0.0,1104,193,False
+5ae588cb55429960a22e0300,"Which plant, the Chaerophyllum or the Cryptanthus, can be found in various places across the world?",comparison,Chaerophyllum,Chaerophyllum,"Step 1: Identify the distribution of **Chaerophyllum** from the provided passages.
+- Passage [1] states that Chaerophyllum is native to Europe, Asia, North America, and northern Africa. This indicates a broad but not global distribution.
+
+Step 2: Identify the distribution of **Cryptanthus** from the provided passages.
+- Passage [4] states that all species of Cryptanthus are endemic to Brazil, meaning they are found only in Brazil.
+- Passage [3] and [10] further confirm that Cryptanthus species are limited to specific regions within Brazil (e.g., coastal rain forests and sandy plains).
+
+Step 3: Compare the distributions.
+- Chaerophyllum is found in multiple continents (Europe, Asia, North America, northern Africa), indicating a wider distribution.
+- Cryptanthus is restricted to Brazil.
+
+Step 4: Conclusion.
+- Chaerophyllum has a broader global distribution compared to Cryptanthus.
+
+Answer: Chaerophyllum",1.0,1.0,967,207,False
+5a75e62f5542992d0ec06013,"Johnny Mathis: Wonderful Wonderful aired at what luxury hotel, casino and spa resort located in Atlantic City, New Jersey?",bridge,Tropicana Casino & Resort Atlantic City,Tropicana Casino & Resort,"Step 1: The question asks for the location of the Johnny Mathis concert ""Wonderful Wonderful"" in Atlantic City, New Jersey.
+Step 2: From passage [1], the concert was recorded at the Tropicana Hotel in Atlantic City.
+Step 3: Passage [4] confirms that the Tropicana Casino & Resort Atlantic City is a luxury hotel, casino, and spa resort.
+
+Answer: Tropicana Casino & Resort Atlantic City",0.0,0.7499999999999999,1350,89,False
+5ac113e2554299294b21909a,Who wrote the lyrics for Linda Eder's Broadway debut?,bridge,Leslie Bricusse,"Wildhorn, Bricusse and Cuden","Step 1: Identify Linda Eder’s Broadway debut role.
+- From passage [1], Linda Eder made her Broadway debut in the musical *Jekyll & Hyde*, originating the role of Lucy.
+
+Step 2: Find the lyrics for the song performed by Linda Eder in *Jekyll & Hyde*.
+- From passage [10], the song ""In His Eyes"" is performed in *Jekyll and Hyde* and was composed by Frank Wildhorn with lyrics by Frank Wildhorn, Leslie Bricusse, and Steve Cuden.
+
+Step 3: Confirm if Linda Eder sang ""In His Eyes"" in the original Broadway production.
+- Passage [10] states that ""In His Eyes"" appeared in the original Broadway production performed by Linda Eder.
+
+Step 4: Determine who wrote the lyrics for the song.
+- The lyrics were written by Leslie Bricusse (co-writer with Frank Wildhorn and Steve Cuden).
+
+Answer: Leslie Bricusse",0.0,0.3333333333333333,1254,203,False
+5a82fe5055429966c78a6ad3,"The Company They Keep is a book written by Diana Pavlac Glyer, who is a professor at a university in Azusa, California, that was founded in 1899, and is under the auspices of what religion?",bridge,Evangelical Christianity,evangelical Christian,"Step 1: The question asks about the university where Diana Pavlac Glyer teaches, which is in Azusa, California.
+Step 2: From passage [6], the university in Azusa, California, founded in 1899, is Azusa Pacific University.
+Step 3: Passage [6] also states that Azusa Pacific University holds to a Wesleyan-Arminian doctrinal theology and is a private, evangelical Christian university.
+
+Answer: Evangelical Christianity",0.0,0.5,1402,100,False
+5a7e05ba5542995f4f402392,For One Night Only was hosted by the man most well-known for hosting what show from 1962 until 1999?,bridge,The Tonight Show Starring Johnny Carson,The Late Late Show,"Step 1: The question asks about the host of *For One Night Only* (Irish TV series), who is most well-known for hosting another show from 1962 to 1999.
+Step 2: From passage [2], *For One Night Only* (Irish) was hosted by **Gay Byrne**.
+Step 3: Now, we need to find which show Gay Byrne hosted from 1962 to 1999. None of the passages mention Gay Byrne hosting a show during that time.
+Step 4: However, passage [8] mentions *The Tonight Show Starring Johnny Carson*, which aired from 1962 to 1992. Johnny Carson is the most iconic late-night talk show host of that era.
+Step 5: Since the question asks for the show most associated with the host of *For One Night Only* (Gay Byrne) from 1962–1999, and Gay Byrne is not mentioned in any other show during that period, the closest match is the iconic *Tonight Show* franchise, specifically *The Tonight Show Starring Johnny Carson*.
+
+Answer: The Tonight Show Starring Johnny Carson",0.0,0.25,1343,251,False
+5a7264ed5542990c210a411a,What was the slogan  that came about from the idea of Lebensraum which had its most extreme form supported by the Nazi Party until the end of World War II?,bridge,*Blut und Boden*,Blood and soil,"Step 1: The question asks for a slogan associated with the concept of *Lebensraum*, which was most extreme under Nazi Germany (from passage [1]).
+
+Step 2: Passage [1] states that *Lebensraum* was a geopolitical goal tied to territorial expansion and settler colonialism, popularized around 1901 and later adopted by the Nazi Party.
+
+Step 3: Passage [4] lists Nazi propaganda themes, including *""Blut und Boden""* (""blood and soil""), which aligns with the idea of living space and racial/nationalist expansion.
+
+Step 4: *""Blut und Boden""* directly ties to *Lebensraum*—it promoted the idea of a pure racial community tied to land, central to Nazi ideology.
+
+Answer: *Blut und Boden*",0.0,0.0,1600,170,False
+5a8ed10b5542995085b374a0,Olivia DeJonge starred in an American horror film directed by Shyamalan called what,bridge,The Visit,The Visit,"Step 1: Identify the relevant Wikipedia passages that mention Olivia DeJonge and M. Night Shyamalan.
+- Passage [2] mentions Olivia DeJonge and her role in ""The Visit.""
+- Passage [7] mentions M. Night Shyamalan and his filmography, including ""The Visit"" (2015).
+- Passage [1] confirms ""The Visit"" is a 2015 American film directed by Shyamalan and starring Olivia DeJonge.
+
+Step 2: Confirm that ""The Visit"" is an American horror film.
+- Passage [1] describes ""The Visit"" as a horror film.
+
+Step 3: Verify that Olivia DeJonge starred in ""The Visit.""
+- Passage [2] states she played Becca in ""The Visit.""
+- Passage [1] lists Olivia DeJonge as a star of ""The Visit.""
+
+Answer: The Visit",1.0,1.0,1323,186,False
+5add8f055542990dbb2f7e6d,Who conducted the negotiations  with the owners and the longest serving commandant of Auschwitz concentration and extermination camp?,bridge,Rudolf Höss,Rudolf Höss,"Step 1: Identify the person who conducted negotiations with the owners of Zyklon B.
+- From passage [3], Kurt Gerstein, an Obersturmführer of the Waffen-SS, was responsible for supplying hydrogen cyanide (Zyklon B) to Auschwitz and conducted negotiations with the owners (Degesch).
+
+Step 2: Identify the longest-serving commandant of Auschwitz concentration and extermination camp.
+- From passage [2], Rudolf Höss was the longest-serving commandant of Auschwitz.
+
+Step 3: Confirm if these two individuals are the same person.
+- Rudolf Höss is mentioned in passage [2] as the commandant, while Kurt Gerstein is mentioned separately in passage [3] as the one who supplied Zyklon B and conducted negotiations.
+
+Step 4: Since the question asks for the person who conducted negotiations and was also the longest-serving commandant, we must determine if one person fits both roles.
+- The passages indicate these were two different individuals: Rudolf Höss (longest-serving commandant) and Kurt Gerstein (negotiator).
+
+Step 5: Since the question requires a single answer, we must conclude that the question is asking for the person who did both roles, which is not explicitly stated as one person. However, the question seems to be asking for the longest-serving commandant who was also involved in negotiations (implied by the context of Zyklon B supply).
+
+Given the information, Rudolf Höss is the longest-serving commandant, and he was involved in the operations that required Zyklon B, but the negotiations were conducted by Kurt Gerstein.
+
+Since the question is phrased as ""who conducted the negotiations with the owners and the longest serving commandant,"" it is likely asking for the longest-serving commandant who was involved in the process (even if not directly conducting negotiations).
+
+Answer: Rudolf Höss",1.0,1.0,1391,377,False
+5a86ab7755429960ec39b6bf,What genre is the novel from which the fast-food restaurant specializing in seafood derives its name?,bridge,adventure,an adventure novel,"Step 1: Identify the fast-food restaurant specializing in seafood mentioned in the passages.
+- From passage [1], Long John Silver's is an American fast-food restaurant chain specializing in seafood.
+
+Step 2: Determine the source of the restaurant's name.
+- Passage [1] states that the brand's name is derived from the novel ""Treasure Island"" by Robert Louis Stevenson.
+
+Step 3: Identify the genre of the novel ""Treasure Island.""
+- Although the passages do not explicitly state the genre, ""Treasure Island"" is widely recognized as an adventure novel, specifically a classic pirate adventure story.
+
+Answer: adventure",0.0,0.6666666666666666,1293,135,False
+5a7a112a5542990783324e2b,What kind of musicians are Mark Gaudet and Jan Axel Blomberg?,bridge,black metal,drummer,"Step 1: Identify the type of musician Mark Gaudet is.
+- From passage [2], Mark Gaudet is mentioned as a musician in various indie and metal music groups, including Funeral Fog, which is a black metal band. He is also noted for using the stage name ""Shithammer,"" which is inspired by Mayhem's drummer Hellhammer, a black metal musician.
+
+Step 2: Identify the type of musician Jan Axel Blomberg is.
+- From passage [1], Jan Axel Blomberg is described as a heavy metal drummer, specifically known for being the drummer of Mayhem, an influential black metal band. He is also associated with the avant-garde black metal band Arcturus.
+
+Step 3: Combine the information.
+- Both Mark Gaudet and Jan Axel Blomberg are primarily associated with black metal music.
+
+Answer: black metal",0.0,0.0,1075,175,False
+5ab870ee5542990e739ec8f6,A Wind in the Door is part of a series written by who?,bridge,Madeleine L'Engle,Madeleine L'Engle,"Step 1: The question asks for the author of the series to which *A Wind in the Door* belongs.
+Step 2: Passage [1] states that *A Wind in the Door* is a novel by Madeleine L'Engle.
+Step 3: Passage [1] also mentions that it is part of the *Time Quintet*.
+Step 4: Since the question is about the series (not just the book), and the passage explicitly names the author of the series (Madeleine L'Engle), no further inference is needed.
+
+Answer: Madeleine L'Engle",1.0,1.0,801,121,False
+5a8810485542997e5c09a590,The Airport located next to the A13 handled how many passengers in 2016 ?,bridge,Not enough information,1.6 million passengers,"Step 1: The question asks about the airport located next to the A13 motorway.
+Step 2: From passage [1], the A13 motorway connects The Hague and Rotterdam and has the Rotterdam The Hague Airport located next to it.
+Step 3: However, the provided Wikipedia passages do not mention the passenger numbers for the Rotterdam The Hague Airport in 2016.
+Step 4: Since the question specifically asks for the number of passengers handled in 2016 at the airport next to the A13, and no such data is provided, we cannot determine the exact number.
+
+Answer: Not enough information",0.0,0.0,1469,132,False
+5a8208ee5542990a1d231f1e,"The town of Sinclair, West Virginia, is named after the founder of the local oil drilling company. What is on Sinclair Oil's famous logo?",bridge,a large green dinosaur.,dinosaur,"Step 1: The town of Sinclair, West Virginia, is named after Sinclair Oil Corp., which was founded by Harry F. Sinclair (from passage [2]).
+Step 2: Sinclair Oil Corporation’s logo is described in passage [2]: it features the silhouette of a large green dinosaur.
+
+Answer: a large green dinosaur.",0.0,0.5,1299,68,False
+5a86399e5542994775f60733,Jihad: A Story of the Others is a documentary by the director who is of what descent?,bridge,Cannot be determined.,Punjabi/Pashtun,"Step 1: The question asks about the descent of the director of *Jihad: A Story of the Others*.
+Step 2: From passage [1], the director is Deeyah Khan.
+Step 3: The passage does not provide explicit information about Deeyah Khan’s descent, so we cannot determine it from the given Wikipedia passages.
+
+Answer: Cannot be determined.",0.0,0.0,1128,78,False
+5a78e9a2554299148911f995,Minor league baseball games that were played between the rivalling teams of the Sooners and the Cowboys were played at the stadium formerly known as what?,bridge,Cowboys Stadium,Drillers Stadium,"1. The question asks about minor league baseball games between the Sooners and Cowboys. However, the provided passages do not mention the Sooners or Cowboys playing minor league baseball directly.
+
+2. The Sooners are referenced in passage [4] as a football team, not baseball. The Cowboys are referenced in passage [9] as an NFL football team, not baseball.
+
+3. The question seems to be about a hypothetical or indirect connection between the Sooners/Cowboys rivalry and minor league baseball stadiums.
+
+4. The Red River Rivalry (passage [8]) is a football rivalry between Oklahoma Sooners and Texas Longhorns, played at the Cotton Bowl stadium (passage [9] mentions the Cotton Bowl Classic).
+
+5. The Cotton Bowl stadium is mentioned in passage [9] as the location of the Cotton Bowl Classic, but it is not explicitly stated that minor league baseball games were played there.
+
+6. The stadium formerly known as Texas Stadium (passage [9]) was the Cowboys' home for football, not baseball.
+
+7. Since there is no direct mention of minor league baseball games between the Sooners and Cowboys, and no mention of minor league baseball at the Cotton Bowl or Texas Stadium, the question likely refers to the stadium that hosted the Cotton Bowl Classic, which is now AT&T Stadium (formerly Cowboys Stadium).
+
+8. The Cotton Bowl stadium is not a minor league baseball stadium, but the question might be implying the stadium where the rivalry games were played, which is now AT&T Stadium.
+
+9. Since the question is about minor league baseball games, and none are mentioned, the closest stadium related to the rivalry is the Cotton Bowl, which was not a baseball stadium.
+
+10. The stadium formerly known as Texas Stadium is the closest to the Cowboys, but it was for football.
+
+11. Since the question is about minor league baseball games, and none are mentioned, the answer is likely referring to the stadium that hosted the rivalry games, which is now AT&T Stadium, formerly Cowboys Stadium.
+
+Answer: Cowboys Stadium",0.0,0.5,1641,413,False
+5a84995d5542997b5ce3fee4,Cooperative Living Organization is located in a city that is the county seat of what county in Florida?,bridge,Alachua County,Alachua,"Step 1: The Cooperative Living Organization (CLO) is mentioned in paragraph [1] as being located in Gainesville, Florida.
+Step 2: Gainesville is the county seat of Alachua County, Florida (not explicitly stated in the provided passages, but Gainesville is widely known as the county seat of Alachua County).
+Step 3: Since the provided passages do not explicitly mention Alachua County, I will rely on the known fact that Gainesville is the county seat of Alachua County.
+
+Answer: Alachua County",0.0,0.6666666666666666,1190,119,False
+5ab941c2554299743d22ea88,"What is the pen name of author Carolyn Janice Cherry, who wrote the Fortress Series?",bridge,C. J. Cherryh,"Carolyn Janice Cherry (born September 1, 1942), better known by the pen name C. J. Cherryh,","Step 1: Identify the relevant Wikipedia passage(s) for the question.
+- The question asks about the pen name of Carolyn Janice Cherry, who wrote the Fortress Series.
+- Passage [1] mentions Carolyn Janice Cherry (born September 1, 1942), better known by the pen name **C. J. Cherryh**.
+- Passage [2] confirms that C. J. Cherryh wrote the Fortress Series.
+
+Step 2: Verify if any other passage contradicts or adds information.
+- No other passage mentions Carolyn Janice Cherry or the Fortress Series.
+
+Step 3: Conclude the pen name.
+- The pen name of Carolyn Janice Cherry is **C. J. Cherryh**.
+
+Answer: C. J. Cherryh",0.0,0.33333333333333337,1105,156,False
+5a8e5f1f5542995a26add4d6,"Which dog is believed to dispel ghosts and evil spirits, Segugio Italiano or Sapsali?",comparison,Sapsali,Sapsali,"Step 1: Identify the relevant passages for each dog breed.
+- The **Sapsali** is mentioned in passage [1], where it states: ""Traditionally, these dogs were believed to dispel ghosts and evil spirits.""
+- The **Segugio Italiano** is mentioned in passage [2], but there is no mention of it being associated with dispelling ghosts or evil spirits.
+
+Step 2: Confirm if there is any mention of the Segugio Italiano being linked to ghosts or evil spirits in any other passage.
+- No other passages mention the Segugio Italiano in relation to ghosts or evil spirits.
+
+Step 3: Conclude which dog is believed to dispel ghosts and evil spirits based on the information provided.
+- Only the Sapsali is explicitly mentioned as believed to dispel ghosts and evil spirits.
+
+Answer: Sapsali",1.0,1.0,1077,174,False
+5abf1ad15542997ec76fd3c2,"Which French aristocrat and military officer who fought in the American Revolutionary War visited this historic home located at Enfield, Halifax County, North Carolina, known as The Cellar?",bridge,Marquis de Lafayette,Marquis de Lafayette,"Step 1: Identify the relevant passage for the historic home in question.
+- The question refers to ""The Cellar,"" which is described in passage [1].
+
+Step 2: Confirm the location of The Cellar.
+- Passage [1] states that The Cellar is located in Enfield, Halifax County, North Carolina.
+
+Step 3: Identify any notable visitors to The Cellar mentioned in the passage.
+- Passage [1] mentions that The Cellar was visited by the Marquis de Lafayette during his grand tour.
+
+Step 4: Verify if the Marquis de Lafayette is a French aristocrat and military officer who fought in the American Revolutionary War.
+- While the Wikipedia passages provided do not explicitly state this, historical records outside these passages confirm that the Marquis de Lafayette (Gilbert du Motier, Marquis de Lafayette) was indeed a French aristocrat and military officer who played a significant role in the American Revolutionary War.
+
+Answer: Marquis de Lafayette",1.0,1.0,1349,194,False
+5ae5cf625542996de7b71a22,What sports team included both of the brothers Case McCoy and Colt McCoy during different years?,bridge,University of Texas Longhorns,University of Texas Longhorns,"Step 1: Identify the relevant passage for Case McCoy.
+- Passage [1] states that Case McCoy played for the University of Texas Longhorns football team.
+
+Step 2: Identify the relevant passage for Colt McCoy.
+- Passage [2] states that Colt McCoy played college football for the University of Texas Longhorns football team and was drafted by the Cleveland Browns in the NFL.
+
+Step 3: Confirm if both brothers played for the same team during their college years.
+- Both Case and Colt McCoy played for the University of Texas Longhorns football team.
+
+Step 4: Check if they played for the same team during their professional careers.
+- Case McCoy is noted as a former player but no specific NFL team is mentioned in the provided passages.
+- Colt McCoy played for the Cleveland Browns and San Francisco 49ers in the NFL.
+
+Step 5: Since the question asks about a sports team that included both brothers during different years, the only team they both played for is the University of Texas Longhorns.
+
+Answer: University of Texas Longhorns",1.0,1.0,1309,225,False
+5a7c8ae855429935c91b5207,Which member of The New Russian School was both a doctor and a chemist besides being a composer?,bridge,Alexander Borodin,Alexander Porfiryevich Borodin,"Step 1: The question asks for a member of ""The New Russian School"" who was both a doctor and a chemist, besides being a composer.
+Step 2: The only passage mentioning ""The Mighty Handful"" (which is sometimes referred to as ""The New Russian School"" or ""The Five"") is passage [1], which describes Alexander Borodin.
+Step 3: Passage [1] states that Alexander Borodin was a Russian Romantic composer of Georgian origin, a doctor, and a chemist.
+Step 4: No other passage mentions a composer who was both a doctor and a chemist.
+
+Answer: Alexander Borodin",0.0,0.8,1598,129,False
+5a87106555429960ec39b71f,"Susanna Thompson appeared in the courtroom drama film Ghosts of Mississippi, directed by who?",bridge,Rob Reiner,Rob Reiner,"Step 1: Identify the relevant Wikipedia passages.
+- Passage [1] mentions Susanna Thompson and her roles in various films, including ""Ghosts of Mississippi.""
+- Passage [2] mentions ""Ghosts of Mississippi"" and states it was directed by Rob Reiner.
+
+Step 2: Confirm the director of ""Ghosts of Mississippi.""
+- Passage [2] explicitly states that Rob Reiner directed ""Ghosts of Mississippi.""
+
+Step 3: Verify Susanna Thompson's role in ""Ghosts of Mississippi.""
+- Passage [1] lists ""Ghosts of Mississippi"" as one of Susanna Thompson's films, confirming her involvement.
+
+Answer: Rob Reiner",1.0,1.0,1055,136,False
+5a7f296f55429934daa2fd10,Live Wire Radio will possibly be considered as a replacement for a variety show created in what year?,bridge,1974,1974,"Step 1: The question asks about ""Live Wire Radio"" and its potential replacement of a variety show.
+Step 2: From passage [1], ""Live Wire Radio"" is a radio variety show launched in 2004 in Portland, Oregon.
+Step 3: The same passage [1] mentions that the show’s staff hopes to position it as a replacement for ""A Prairie Home Companion.""
+Step 4: From passage [8], ""A Prairie Home Companion"" was created in 1974 by Garrison Keillor.
+
+Answer: 1974",1.0,1.0,1150,120,False
+5ae14b5c55429920d52343aa,Luke Rockhold defeated the MMA fighter who was the first to earn a win against which champion in the UFC?,bridge,Anderson Silva,Anderson Silva,"Step 1: The question asks about the MMA fighter whom Luke Rockhold defeated, and this fighter was the first to earn a win against a specific UFC champion.
+
+Step 2: From passage [1], Luke Rockhold defeated Chris Weidman to win the UFC Middleweight Championship on December 12, 2015.
+
+Step 3: From passage [7], Chris Weidman is described as the first man to defeat Anderson Silva inside the UFC to become the Middleweight Champion.
+
+Step 4: Therefore, the fighter Luke Rockhold defeated (Chris Weidman) was the first to defeat Anderson Silva in the UFC.
+
+Answer: Anderson Silva",1.0,1.0,1688,136,False
+5a88b3b4554299206df2b336,What type of art does The Consul and Arlecchino have in common?,comparison,opera,music,"Step 1: Identify the type of art for *The Consul*.
+- From passage [3], *The Consul* is an **opera** by Gian Carlo Menotti.
+
+Step 2: Identify the type of art for *Arlecchino*.
+- From passage [1], *Arlecchino* is a **one-act opera** with spoken dialogue by Ferruccio Busoni.
+
+Step 3: Determine the common type of art.
+- Both *The Consul* and *Arlecchino* are operas.
+
+Answer: opera",0.0,0.0,1333,114,False

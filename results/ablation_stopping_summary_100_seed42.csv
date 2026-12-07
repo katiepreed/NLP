@@ -1,0 +1,3 @@
+Method,EM,F1,Final recall,Final both,Retrieval calls,Gold passages recovered,Gold passages lost,Complete evidence lost
+Evidence-Adaptive RAG,0.48,0.6742820971299233,0.91,0.83,1.9,0.22,0.02,0.01
+Always retrieve twice,0.48,0.6742820971299233,0.915,0.84,2.0,0.24,0.03,0.02

@@ -1,0 +1,5 @@
+,EM,F1,prompt_tokens,completion_tokens,Recall@10,Both@10,Total tokens
+LLM without retrieval,0.27,0.34529365079365076,91.52,216.4,,,307.92
+Single-step Hybrid RAG,0.44,0.5973434343434344,1310.49,176.56,0.81,0.63,1487.05
+Evidence-Adaptive RAG,0.48,0.6742820971299232,2697.75,263.66,0.91,0.83,2961.41
+Oracle context,0.56,0.7590685425685426,328.29,120.65,,,448.94000000000005
