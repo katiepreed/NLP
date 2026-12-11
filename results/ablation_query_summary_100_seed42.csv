@@ -1,3 +1,0 @@
-Method,EM,F1,Final recall,Final both,Retrieval calls,Gold passages recovered,Gold passages lost,Complete evidence lost
-Evidence-Adaptive RAG,0.48,0.6742820971299233,0.91,0.83,1.9,0.22,0.02,0.01
-Generic follow-up query,0.49,0.650663216011042,0.895,0.81,1.9,0.19,0.02,0.01

@@ -1,0 +1,801 @@
+Method,ID,Question type,Question,Correct answer,Prediction,EM,F1,Precision,Recall
+baseline,5ae16efe55429920d52343d3,bridge,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,1.0,1.0,1.0,1.0
+baseline,5a8d54c75542994ba4e3dc75,bridge,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,Arsenal Island,0.0,0.0,0.0,0.0
+baseline,5a85b86d5542994c784ddb63,bridge,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,1.0,1.0,1.0,1.0
+baseline,5ab588e75542992aa134a351,comparison,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,1.0,1.0,1.0,1.0
+baseline,5a8975a4554299515336130d,comparison,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,No,0.0,0.0,0.0,0.0
+baseline,5a7215c255429971e9dc9252,comparison,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,1.0,1.0,1.0,1.0
+baseline,5ab5c2ec554299494045f058,bridge,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,0.0,0.0,0.0,0.0
+baseline,5ac03c24554299294b218f5c,bridge,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1.0,1.0,1.0,1.0
+baseline,5abbe3d255429931dba145cb,comparison,Both The Wachowskis and Frank McDonald work in which industry?,film,Film,1.0,1.0,1.0,1.0
+baseline,5adf3a195542995534e8c76e,comparison,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No,1.0,1.0,1.0,1.0
+baseline,5ab8308a5542992aa3b8c8ad,bridge,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,Max Martin,0.0,0.0,0.0,0.0
+baseline,5a85f2125542991dd0999ed0,bridge,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway",0.0,0.5,0.5,0.5
+baseline,5ae7295b5542995703ce8bdc,bridge,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,1.0,1.0,1.0,1.0
+baseline,5ab3e737554299753aec59e1,comparison,Were Fred Schneider and Thomas Anders bassists?,no,No,1.0,1.0,1.0,1.0
+baseline,5a7c27175542990527d55464,comparison,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Andrea Hlaváčková,0.0,0.0,0.0,0.0
+baseline,5ae750df5542997b22f6a6bf,bridge,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,1.0,1.0,1.0,1.0
+baseline,5adc43cf55429944faac24a4,bridge,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",Hjørring Idrætsforening and Frederikshavn fI,0.0,0.1111111111111111,0.2,0.07692307692307693
+baseline,5a812fce55429926c1cdad02,bridge,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France","Italy, United States",0.0,0.5454545454545454,1.0,0.375
+baseline,5a7412775542993a88ae2efa,bridge,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,1.0,1.0,1.0,1.0
+baseline,5a83736a554299123d8c2130,bridge,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,1.0,1.0,1.0,1.0
+baseline,5a7f55d05542992097ad2f21,bridge,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,1.0,1.0,1.0,1.0
+baseline,5a87a4045542994846c1cdbc,bridge,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,1.0,1.0,1.0,1.0
+baseline,5ae07f6155429906c02daad6,bridge,What is the nationality of the person who Space Art opened for in 1981?,French,French,1.0,1.0,1.0,1.0
+baseline,5ae129e1554299422ee99616,comparison,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Die Walküre,0.0,0.0,0.0,0.0
+baseline,5ae225aa554299234fd043f4,bridge,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam,0.0,0.6666666666666666,1.0,0.5
+baseline,5abf66265542997ec76fd3f1,bridge,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,1.0,1.0,1.0,1.0
+baseline,5ae792f15542997b22f6a7b0,bridge,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson,1.0,1.0,1.0,1.0
+baseline,5ab8f15f5542991b5579f070,comparison,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,1.0,1.0,1.0,1.0
+baseline,5a8b0eb555429949d91db490,comparison,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,No,0.0,0.0,0.0,0.0
+baseline,5ab83ec055429919ba4e2283,comparison,Do Allagoptera and Agathis both produce conifers?,no,No,1.0,1.0,1.0,1.0
+baseline,5ae0c77f55429906c02dab45,bridge,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",Time 4 Me,1.0,1.0,1.0,1.0
+baseline,5ac513d05542994611c8b36d,bridge,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,Alpine skiing,0.0,0.4,0.5,0.3333333333333333
+baseline,5adc50cd5542996e685252ff,comparison,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,1.0,1.0,1.0,1.0
+baseline,5abdb21255429965af743dd5,bridge,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,0.0,0.4,0.3333333333333333,0.5
+baseline,5ab506b655429942dd415fd3,bridge,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,0.0,0.6666666666666666,1.0,0.5
+baseline,5a7bc4f855429927d897c03c,bridge,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,Naval Air Station South Weymouth,0.0,0.0,0.0,0.0
+baseline,5ade0f7f5542997545bbbe38,bridge,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,0.0,0.5,1.0,0.3333333333333333
+baseline,5ae601075542992663a4f239,bridge,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,1.0,1.0,1.0,1.0
+baseline,5adf8aea5542993344016ce9,bridge,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,1970,0.0,0.0,0.0,0.0
+baseline,5a8f6cc25542997ba9cb3254,bridge,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,Rachamim Talbi,1.0,1.0,1.0,1.0
+baseline,5ae33d765542992e3233c32c,bridge,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,0.0,0.0,0.0,0.0
+baseline,5a805306554299485f5985c2,bridge,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,1.0,1.0,1.0,1.0
+baseline,5a721f3d55429971e9dc929a,comparison,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,1908,0.0,0.0,0.0,0.0
+baseline,5ac266d555429963665199a4,comparison,"What game can have more players, Ouija or Onyx?",Ouija,Onyx,0.0,0.0,0.0,0.0
+baseline,5ab76c145542993667793fdb,bridge,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,V-2 rocket,0.0,0.8,1.0,0.6666666666666666
+baseline,5ae393385542994393b9e70d,bridge,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),All Progressives Congress,0.0,0.5714285714285715,0.6666666666666666,0.5
+baseline,5ab74945554299110f219af7,comparison,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,0.0,0.0,0.0,0.0
+baseline,5adcc8ca5542990d50227d1a,bridge,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",Ruhm,0.0,0.0,0.0,0.0
+baseline,5ab41c945542996a3a969f46,comparison,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,1.0,1.0,1.0,1.0
+baseline,5ab60f9c554299637185c65b,bridge,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,Brooklyn Navy Yard,0.0,0.0,0.0,0.0
+baseline,5a84a3935542997175ce1f03,bridge,What is the population of the largest town on Kaua' i?,"10,699",Kapaʻa,0.0,0.0,0.0,0.0
+baseline,5ae1554855429901ffe4ae68,bridge,Kevin Smith was a member of a team that defeated what American Football Conference champions?,New England Patriots,Houston Cougars,0.0,0.0,0.0,0.0
+baseline,5a8727985542991e771816f6,bridge,Which English actor known for typecast roles in horror films stars in Flaming Fury?,Boris Karloff,Boris Karloff,1.0,1.0,1.0,1.0
+baseline,5a85ffdf5542994775f606ec,bridge,What political affiliation of the president whose favorite painter was Porfirio Salinas?,Democrat,Democratic,0.0,0.0,0.0,0.0
+baseline,5a8a433d55429930ff3c0d36,comparison,"Which drink was introduced first, Mist Twst or Monster Energy?",Monster Energy,Monster Energy,1.0,1.0,1.0,1.0
+baseline,5a72b82c5542994cef4bc3de,comparison,A Death in the Afternoon and an Agua de Valencia both share what ingredient?,Champagne,Champagne,1.0,1.0,1.0,1.0
+baseline,5ab94e91554299743d22eaf0,bridge,How old is the currently active shield volcano located in the Kaʻ ū Desert?,"between 300,000 and 600,000 years",300000–600000,0.0,0.0,0.0,0.0
+baseline,5a7e134c5542995ed0d16683,bridge,When was the football player that beat John Alder in the 2010 congressional election born?,"November 27, 1973",Jon Runyan,0.0,0.0,0.0,0.0
+baseline,5ae6658a5542992ae0d16324,bridge,Who directed the 1988 film in which the exterior of the abandoned W.S. Kelly gas station and general store in Cogar can be seen?,Barry Levinson,Peter Yates,0.0,0.0,0.0,0.0
+baseline,5a71838f5542994082a3e860,comparison,Does Sal's Pizza or Pie Five have location in the southern United States? ,Pie Five,Yes,0.0,0.0,0.0,0.0
+baseline,5ab2f4905542991669774153,bridge,Who wrote Doomquest which establishes Doctor Doom as a member of his rogues gallery?,David Michelinie and Bob Layton,David Michelinie,0.0,0.5714285714285715,1.0,0.4
+baseline,5ae77e2a5542997b22f6a79a,bridge,The cheap gold jewelry in which a Cockney Wanker wears is manufactured by a catalog retailer that is a subsidiary of which company?,Sainsbury's,Signet Jewelers,0.0,0.0,0.0,0.0
+baseline,5ae1f14f554299492dc91bb4,bridge,Bob Acres is a character from a play by a satirist who passed away in which year ?,1816,1992,0.0,0.0,0.0,0.0
+baseline,5a8329995542990548d0b1b2,bridge,What posthumous collection of essays by William Gaddis was published at the same time as Gaddis's last novel ublished posthumously in 2002 by Viking?,The Rush for Second Place,The Rush for Second Place,1.0,1.0,1.0,1.0
+baseline,5ab3d9ec55429969a97a81d4,bridge,"No team has won a championship since the Redskins at a Superbowl, at this superbowl what was the final score?",score of 37–24,27–17,0.0,0.0,0.0,0.0
+baseline,5a89e8ae5542992e4fca8471,bridge,Melatonin MAgik is an album by an artist born in what year?,1974,1978,0.0,0.0,0.0,0.0
+baseline,5a803bc55542996402f6a48f,bridge,What was the original French title of the book by philosopher Henry Bergson which is based on a hypothetical explanation for evolution and development of organisms?,L'Évolution créatrice,L'Évolution créatrice,1.0,1.0,1.0,1.0
+baseline,5a8c5d2f5542995e66a475d3,bridge,What is the average weekly attendance at the church founded by the author of The Purpose Driven Life ?,"over 20,000",20000,0.0,0.6666666666666666,1.0,0.5
+baseline,5ac28ed25542992f1f2b3902,comparison,"Which media and animation company do ""Cars"" and ""The Little Mermaid"" have in common?",Disney,Walt Disney Animation Studios,0.0,0.4,0.25,1.0
+baseline,5a8b437555429949d91db51a,bridge,"The 14th Golden Melody Awards was pushed back to August 2, 2003 from the original May date due to what viral respiratory disease of zoonotic origin caused by coronavirus?",SARS,SARS,1.0,1.0,1.0,1.0
+baseline,5a7c666f554299683c1c62f8,bridge,"The song ""Living Better Now"" is by Eric Marlon Bishop also know as who?",Jamie Foxx,Jamie Foxx,1.0,1.0,1.0,1.0
+baseline,5a7cfcd455429907fabef08f,comparison,"Who is more popular in mainland Europe, LaFee or The Smiths?",LaFee,LaFee,1.0,1.0,1.0,1.0
+baseline,5a74848855429974ef308c17,bridge,Which cartridge did John Browning design that has a rim that is the same in diameter as the .50 GI?,.45 ACP,.45 ACP,1.0,1.0,1.0,1.0
+baseline,5a8b1bdc5542997f31a41c6f,comparison,Was Candlebox formed before Chris Cornell founded Temple of the Dog?,yes,No,0.0,0.0,0.0,0.0
+baseline,5ae645d25542992663a4f280,bridge,"What two stars shared the screen with Andrew Keegan in the 2001 adaptation of William Shakespeare's ""Othello""?",Mekhi Phifer and Josh Hartnett,Mekhi Phifer Josh Hartnett,0.0,0.888888888888889,1.0,0.8
+baseline,5a7a42d65542994f819ef19c,comparison,"Who is older, Tanya Seghatchian or Alexis Ohanian?",Seghatchian,Tanya Seghatchian,0.0,0.6666666666666666,0.5,1.0
+baseline,5ac028855542997d642959d3,bridge,What was the founding member of The Football League that Willie Almond played for?,Accrington,Accrington,1.0,1.0,1.0,1.0
+baseline,5a8b846c55429971feec472f,comparison,Is Jean Cocteau's full name longer than Tim Robbins' full name?,yes,No,0.0,0.0,0.0,0.0
+baseline,5ab433dc554299753aec5a68,comparison,Ultra Vivid Scene and Warpaint are bands in what genre?,rock,Alternative rock,0.0,0.6666666666666666,0.5,1.0
+baseline,5ae269eb5542992decbdccf4,comparison,Are both Brassocattleya and Buckinghamia orchids?,no,No,1.0,1.0,1.0,1.0
+baseline,5a7db9b95542990b8f503a45,bridge,Who starred in Rough Magic that wasborn 7 April 1964?,Russell Crowe,Bridget Fonda,0.0,0.0,0.0,0.0
+baseline,5a82b0bc55429966c78a6a7d,bridge,Which American singer stars in the 2008 sports comedy Semi-Pro,André Lauren Benjamin,André Benjamin,0.0,0.8,1.0,0.6666666666666666
+baseline,5a74f6355542993748c89757,comparison,"Who is older, Phil Collins or Brett Scallions?",Philip David Charles Collins,Phil Collins,0.0,0.3333333333333333,0.5,0.25
+baseline,5add98735542990dbb2f7e81,comparison,Do Robert Plant and Brandon Flowers have the same nationality ?,no,No,1.0,1.0,1.0,1.0
+baseline,5ae477165542995ad6573d47,bridge,What is the accreditation body for the university where Ellis Cashmore taught before 1993?,Southern Association of Colleges and Schools,University of Hong Kong,0.0,0.2,0.25,0.16666666666666666
+baseline,5a713c3c5542994082a3e6c2,bridge,Greek philosopher Aspasius would later be joined by medieval Christian scholars contributing to what massof literature?,Commentaries on Aristotle,Commentaries on Aristotle,1.0,1.0,1.0,1.0
+baseline,5ade0b785542990dbb2f7f34,bridge,What is the currency code for the prize for the Gwen Harwood Poetry Prize?,AUD,AUD,1.0,1.0,1.0,1.0
+baseline,5ab4839b5542990594ba9c43,bridge,"During the 2017-18 season, the Denver Nuggets appointed which former player to general manager?",Artūras Karnišovas,Artūras Karnišovas,1.0,1.0,1.0,1.0
+baseline,5a8f5258554299458435d5b0,bridge,With which western series is the star of The Last of the Vikings associated ? ,The High Chaparral,Cameron Mitchell,0.0,0.0,0.0,0.0
+baseline,5ae0706b55429945ae959353,bridge,What do both The Man and Raymond Briggs have in comman?,graphic novel,1992,0.0,0.0,0.0,0.0
+baseline,5ae1de865542997283cd22b2,bridge,"What American football coach once took over for Mike Cavan, and now coaches the Panthers?",Phil Bennett,Phil Bennett,1.0,1.0,1.0,1.0
+baseline,5ab3b38e554299753aec59b6,bridge,Hayuya was a chief from a group that was found in what general location on Earth?,Western Hemisphere,Caribbean,0.0,0.0,0.0,0.0
+baseline,5ab97efe55429970cfb8eb26,bridge,Who was the Pakistani People's Party founder died at the age of 87 via execution?,Zulfikar Ali Bhutto,Zulfikar Ali Bhutto,1.0,1.0,1.0,1.0
+baseline,5abdbdaa5542993f32c2a03f,comparison,Are Aiphanes and Cymbalaria both spiny plants?,no,No,1.0,1.0,1.0,1.0
+baseline,5a71224d5542994082a3e5c0,comparison,"Which university is located in San Antonio, Texas- Carnegie Mellon University or Trinity University?",Trinity University,Trinity University,1.0,1.0,1.0,1.0
+baseline,5ab414035542996a3a969f1c,comparison,Are both Skye Sweetnam and Spin Doctors considered American musicians?,no,No,1.0,1.0,1.0,1.0
+baseline,5a898b1455429946c8d6e944,comparison,What field of work do both Gerhard Thiele and Léopold Eyharts have in common?,ESA astronaut,ESA astronaut,1.0,1.0,1.0,1.0
+baseline,5abbd9d15542993f40c73bea,bridge, Adrienne Maloof is an American businesswoman whose family name is of what descent?,Lebanese,Lebanese,1.0,1.0,1.0,1.0
+baseline,5a8a37ea55429930ff3c0d0e,bridge,What rapper from Harlem appears on 12?,ASAP Ferg,ASAP Rocky,0.0,0.5,0.5,0.5
+baseline,5abfa73c5542990832d3a185,bridge,where is the  public university that funds Florida Digital Newspaper Library located  ,"Jacksonville, Florida",University of Florida,0.0,0.4,0.3333333333333333,0.5
+baseline,5ac138aa5542994ab5c67cc3,bridge,Where in Iowa's second largest city was an Ultimate Fighting Championship held?,Five Seasons Events Center,Cedar Rapids,0.0,0.0,0.0,0.0
+baseline,5a7af4565542992d025e6729,bridge,What Indian actress starred in a six part British drama miniseries called Guerrilla?,Freida Pinto,No,0.0,0.0,0.0,0.0
+baseline,5a7f3d0b55429934daa2fd36,bridge,Life Under Water starred which Canadian actress and singer?,Joanna Gleason,Linda Chung,0.0,0.0,0.0,0.0
+baseline,5add29a65542994ed6169ca3,bridge,Ricky Lyon worked with who on the fictional character of a popsicle stick with googly eyes?,Nickelodeon,Rick Lyon,0.0,0.0,0.0,0.0
+baseline,5a8f630d5542992414482aa3,bridge,What Manhattan college was Theodore Shapiro a professor emeritus at?,Weill Cornell Medicine,Weill Cornell Medical College,0.0,0.5714285714285715,0.5,0.6666666666666666
+baseline,5a8f16a9554299458435d55a,bridge,Wyndham Lake Buena Vista is located across from a shopping complex opened in what year?,1975,1975,1.0,1.0,1.0,1.0
+baseline,5ade68aa55429939a52fe8ac,bridge,Ishmael Muhammad is the assistant minister to which leader formerly known as Louis X?,Louis Farrakhan,Louis Farrakhan,1.0,1.0,1.0,1.0
+baseline,5ae7e9f65542994a481bbe11,bridge,"What is the birthdate of this American retired professional basketball player, who played point guard, and who had 13.1 assists per game with the Los Angeles Lakers?","August 14, 1959",August 14 1959,1.0,1.0,1.0,1.0
+baseline,5a8c4bd3554299585d9e364f,bridge,What is the seating capacity of the stadium that hosed the 12th edition of the UEFA Women's Championship?,"30,205",50000,0.0,0.0,0.0,0.0
+baseline,5a8f88465542997ba9cb32a3,bridge,"The actor that won the BAFTA for Best Actor in a Leading Role for his performance in ""Billy Elliot"" also starred with Devon Alan and Dermot Mulroney in what 2004 film? ",Undertow,King Kong,0.0,0.0,0.0,0.0
+baseline,5ab90ec555429934fafe6e52,bridge,Battle of the Buffet contained a studs-up challenge by which retired Dutch footballer?,"Rutgerus Johannes Martinus ""Ruud"" van Nistelrooy",Ruud van Nistelrooy,0.0,0.6666666666666666,1.0,0.5
+baseline,5ae1d6b6554299234fd04325,bridge,"Which rap duo includes a performer who starred in ""Sol Goode""?",The Wow,Jamie Kennedy,0.0,0.0,0.0,0.0
+baseline,5a88dfad5542997e5c09a6c0,bridge,"Including this First Nations tribe located in Maine, how many are linked in a confederation?",five principal nations,5,0.0,0.0,0.0,0.0
+baseline,5ac28b455542996773102577,bridge,"Corbin Bleu starred in the Disney Channel Original Movie ""Jump In"" in what year?",2007,2007,1.0,1.0,1.0,1.0
+baseline,5a7518db55429916b016425a,bridge,What North Dakota politician went to the college who's current president is Sabah Randhawa?,Patrick Hatlestad,University of North Dakota,0.0,0.0,0.0,0.0
+baseline,5ab879675542992aa3b8c8e7,bridge,"The Pineapple Bowl was replaced by which National Collegiate Athletic Association Football Bowl Subdivision (then known as Division I-A) college football bowl game played in Honolulu, Hawaii at Aloha Stadium?",Aloha Bowl,Aloha Bowl,1.0,1.0,1.0,1.0
+baseline,5a8f078f5542995b44241f30,bridge,"The 37th Air Army was equipped with what bomber whose NATO reporting name is ""Bear""?",The Tupolev Tu-95,Tu-95,0.0,0.6666666666666666,1.0,0.5
+baseline,5ac31c4f554299741d48a200,comparison,"Which is a type of succulent, Hoya or Beschorneria?",Beschorneria,Beschorneria,1.0,1.0,1.0,1.0
+baseline,5ac2a439554299657fa28ffd,bridge,"Which county in England did the new, in 2016, assistant coach of  Kolkata Knight Riders play ? ",Lancashire,South Australia,0.0,0.0,0.0,0.0
+baseline,5ab3b362554299233954ff8c,bridge,Kenwood is the home to what American politician who served as the 44th President of the United States?,Barack Hussein Obama II,Barack Obama,0.0,0.6666666666666666,1.0,0.5
+baseline,5a8c4a3e554299585d9e3648,bridge,"What English rock band, formed in 1995 by Dominic Scott, performs the song ""Try Again""?",Keane,Keane,1.0,1.0,1.0,1.0
+baseline,5adece9e55429975fa854fa3,bridge,Who owns the country format radio station based in Nelson County's Bardstown in Kentucky?,"Central Kentucky Broadcasting, Inc","Central Kentucky Broadcasting, Inc.",1.0,1.0,1.0,1.0
+baseline,5ae553cc55429960a22e02b4,comparison,Were Pier Paolo Pasolini and Franco Rossi of the same nationality?,yes,Yes,1.0,1.0,1.0,1.0
+baseline,5a7c1d645542990527d55458,bridge,"The Beatles' 1964 US album ""Something New"" contains ""When I Get Home"", ""Slow Down"", and which classic song sung in German?",I Want to Hold Your Hand,I Want to Hold Your Hand,1.0,1.0,1.0,1.0
+baseline,5abfd00f5542994516f454fe,bridge,The politician who is the U.S. Representative for Virginia's 9th congressional district and is a member of what is also known as the House Freedom Caucas is a member of which political party?,Republican Party,Republican,0.0,0.6666666666666666,1.0,0.5
+baseline,5aded747554299728e26c7d6,comparison,FPT University and Cavite State University Rosario Campus are both what types of facilities?,university,public university campuses,0.0,0.5,0.3333333333333333,1.0
+baseline,5ab9c8c155429970cfb8eba1,bridge,"A Monster Folk member and guitarist teamed up with what American singer songwriter to record the album ""The Coincidentalist""?",Howe Gelb,M. Ward,0.0,0.0,0.0,0.0
+baseline,5ae01d70554299603e4183ea,bridge,Martin Beck grew up 20 blocks from a neighborhood within what city of New York?,Niagara Falls,Niagara Falls,1.0,1.0,1.0,1.0
+baseline,5a90602a55429933b8a20502,bridge,Lindsay Parker played the role of Carrie in a 1987 film based on a book by what author?,V. C. Andrews,Stephen King,0.0,0.0,0.0,0.0
+baseline,5add89fa5542995b365fab43,bridge,Where was Royal Military Academy and Royal Air Force College based?,southwest of London,Royal Military Academy (Belgium) - Brussels,0.0,0.0,0.0,0.0
+baseline,5ab6669555429954757d3286,comparison,"Which beverage is sold in more countries, Schweppes or Lilt?",Schweppes,Schweppes,1.0,1.0,1.0,1.0
+baseline,5a8700245542994775f6079c,bridge,Cameron Leslie operates the nightclub Fabric and then opened a 2nd nightclub under what name?,Matter,Matter,1.0,1.0,1.0,1.0
+baseline,5ab6c144554299710c8d1f4a,comparison,"In between Knut Hamsun and Marguerite Duras, who's film is ""Hiroshima mon amour""?",Marguerite Donnadieu,Alain Resnais,0.0,0.0,0.0,0.0
+baseline,5adf362c5542992d7e9f92d1,bridge,Megan Amram was a staff writer for which Disney Channel show between 1997-2002?,A.N.T. Farm,A.N.T. Farm,1.0,1.0,1.0,1.0
+baseline,5a87f17b5542994846c1ce01,bridge,What Australian actress played the lead role in the 2013 American film based on Isaac Marion's novel of the same name?,Teresa Mary Palmer,Teresa Palmer,0.0,0.8,1.0,0.6666666666666666
+baseline,5a90c9375542995651fb51f1,comparison,Did George Lucas and Lewis Allen work in the same country?,yes,No,0.0,0.0,0.0,0.0
+baseline,5a9042285542990a984935d4,comparison,"Which was fought in Europe, the Battle of the Wilderness or the Meuse-Argonne Offensive?",Meuse-Argonne Offensive,Meuse-Argonne Offensive,1.0,1.0,1.0,1.0
+baseline,5a7729a055429937353601fd,bridge,"Which woman was executed first, Karla Faye Tucker or Margie Velma Barfield?",Margie Velma Barfield,Margie Velma Barfield,1.0,1.0,1.0,1.0
+baseline,5a8469de5542996488c2e53d,bridge,Which NFL team did Doug Kingsriter and Fran Tarkenton spend the majority of their NFL careers with?,Minnesota Vikings,Minnesota Vikings,1.0,1.0,1.0,1.0
+baseline,5ac3c373554299204fd21e3e,bridge,"What was the 1975 debut album of the author that wrote ""The Coral Sea""?","""Horses""",The 1975 (album),0.0,0.0,0.0,0.0
+baseline,5ac1161f554299012d1db693,bridge,"After winning the Miss Montana pageant, Brittany Wiser represented Montana in which subsequent contest?",Miss America pageant,Miss America,0.0,0.8,1.0,0.6666666666666666
+baseline,5a850f635542992a431d1ac6,comparison,Sara Teasdale Filsinger and Priscilla Denise Levertov poets are from which country?,American poet,United States,0.0,0.0,0.0,0.0
+baseline,5ab55c0a5542992aa134a2c5,bridge,Henk Dijkhuize currently plays for the team whose stadium is what?,Eredivisie,Burgemeester Van de Wiele Stadion,0.0,0.0,0.0,0.0
+baseline,5a85ee2d5542996432c5713a,comparison,Were Zora Neale Hurston and James Schuyler both known for their literary contributions to society?,yes,Yes,1.0,1.0,1.0,1.0
+baseline,5ac45c83554299076e296db2,bridge,Who is the director of the 2003 American action slasher film written by Damian Shannon and Mark Swift in which the fictional character Alice Johnson appears?,Ronny Yu,Ronny Yu,1.0,1.0,1.0,1.0
+baseline,5ae0bbd455429906c02dab0f,bridge,The Imperial Arcade opened in 1891 on the site now occupied by a shopping centre operated by what company?,Scentre Group,Westfield,0.0,0.0,0.0,0.0
+baseline,5abab2e255429939ce03dd42,comparison,"Which plant can be found on more continents, Tillandsia or Lamarckia?",Tillandsia,Tillandsia,1.0,1.0,1.0,1.0
+baseline,5a8a3d185542992d82986f07,bridge,"Getting Away with It was the first single by the English band Electronic, which included an English singer who was a founding member of both Joy Division and what other band? ",New Order,New Order,1.0,1.0,1.0,1.0
+baseline,5ac35525554299741d48a250,bridge,where was the English rock band who made the album Rank formed ,Manchester,North London,0.0,0.0,0.0,0.0
+baseline,5ab56fe4554299637185c59d,comparison,Are Hoonah Airport and Lubbock Preston Smith International Airport both located in the US?,yes,Yes,1.0,1.0,1.0,1.0
+baseline,5a72c0e75542994cef4bc3f8,bridge,"What footballer, born March 16 1989, scored a goal in the 2015 FA Cup Final?",Theo Walcott,Alexis Sánchez,0.0,0.0,0.0,0.0
+baseline,5a9042d95542995651fb50fe,comparison,What role with their bands do both Brandon Flowers and Petri Lindroos hold ?,lead singer,Lead vocalist,0.0,0.5,0.5,0.5
+baseline,5ae4cabe55429960a22e01e6,bridge,Which one of Canada's three Maritime provinces is The Back Bay Formation  a geologic formation in,New Brunswick,New Brunswick,1.0,1.0,1.0,1.0
+baseline,5ae01fe4554299025d62a413,comparison,Are Stanka Gjurić and Stanley Kwan of the same nationality?,no,No,1.0,1.0,1.0,1.0
+baseline,5a74faf45542993748c89774,comparison,Did Ivan Lendl or Lisa Raymond reach a high rank in singles tennis?,Ivan Lendl,Ivan Lendl,1.0,1.0,1.0,1.0
+baseline,5ab95b4c55429970cfb8ea87,bridge,How many branches does the bank of which the New York Commercial Bank is a subsidiary have ?,225 branches,225,0.0,0.6666666666666666,1.0,0.5
+baseline,5ae4c1cd5542995dadf243e4,bridge,A Tale of 2 Citiez was a song from the album released on what date?,"December 9, 2014",2014,0.0,0.5,1.0,0.3333333333333333
+baseline,5ab976325542996be2020508,comparison,Do J. K. Rowling and Henri Bergson have the same nationality?,no,No,1.0,1.0,1.0,1.0
+baseline,5adfe37255429942ec259b6b,bridge,"What Soviet-born Dutch-British physicist wrote a paper that described devices that contained just one, two, or three atomic layers?",Andre Konstantin Geim,Andre Konstantin Geim,1.0,1.0,1.0,1.0
+baseline,5adcfdbe5542992c1e3a24e9,comparison,Are Patty Fendick and Eugenia Maniokova both tennis coaches?,no,No,1.0,1.0,1.0,1.0
+baseline,5ae6439a55429929b0807b15,bridge,"When was the American stand-up comedian who was a supporting cast in ""Who's the Caboose?"" born? ","April 4, 1964",July 22 1964,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+baseline,5ab6972c55429953192ad30d,bridge,When was the buiding built that housed the first pay-per-view promoted by Ring of Honor?,1906,May 12 2007,0.0,0.0,0.0,0.0
+baseline,5a8fcaba55429933b8a20461,bridge,William Moxon Cook wrote for the first South Australian newspaper which was first published in what year?,1836,1836,1.0,1.0,1.0,1.0
+baseline,5a8670165542994775f6075c,bridge,Chris Lilley was known for the mockmentary series about a 14-year-old Tongan boy produced by which company?,Princess Pictures,Princess Pictures,1.0,1.0,1.0,1.0
+baseline,5adbf5ae55429947ff173869,comparison,"Which of these bands is American, Siouxsie and the Banshees or The Connells?",The Connells,Siouxsie and the Banshees,0.0,0.0,0.0,0.0
+baseline,5a7fa4405542994857a76799,bridge,"Colleen Barrett joined Southwest Airlines in 1978, after working as executive assistant to a man with what title at Southwest Airlines?","co-founder, Chairman Emeritus and former CEO",Chairman Emeritus,0.0,0.5,1.0,0.3333333333333333
+baseline,5a90c9d45542995651fb51f6,bridge,"When was the party Bernard Rudolf ""Ben"" Bot  is in formed?",1977,1937,0.0,0.0,0.0,0.0
+baseline,5a90675955429916514e74ae,bridge,The Volkswagen New Compact Coupé uses how many distinct types of power to run?,uses two or more,2,0.0,0.0,0.0,0.0
+baseline,5a72f6015542992359bc31eb,bridge,Who built the first Garden City Hotel that is situated across the street from Garden City Railroad?,A.T. Stewart,A.T. Stewart,1.0,1.0,1.0,1.0
+baseline,5ade174b55429975fa854e32,comparison,Are Esquire and Penthouse magazines primarily touted as a men's magazine or a women's magazine?,men's magazine,Men's,0.0,0.6666666666666666,1.0,0.5
+baseline,5a82670d5542995ce29dccf8,bridge,What was the politician's position that was in the biography Percy Jackson wrote?,Prime Minister,Judge of the Commonwealth Industrial Court,0.0,0.0,0.0,0.0
+baseline,5add24d45542994734353877,bridge,Who was the first love interest for J. K. Rowling's orphan character who attends Hogwarts School of Witchcraft and Wizardry?,Cho Chang,Hermione Granger,0.0,0.0,0.0,0.0
+baseline,5a90c0a055429916514e7556,bridge,Where is the place Norman Allen Adie moved to the United States to work at located in?,Rockefeller Center,New York City,0.0,0.0,0.0,0.0
+baseline,5ade469c5542992fa25da722,comparison,What genre of film does Burden of Dreams and The Judge and the General fall under?,documentary film,documentary,0.0,0.6666666666666666,1.0,0.5
+baseline,5ac4c1415542997ea680cab3,bridge,"TLC: Tables, Ladders & Chairs was an event that was held at the arena in what part of Dallas?",Victory Park,American Airlines Center,0.0,0.0,0.0,0.0
+baseline,5abbdb785542993f40c73bf4,comparison,Are Anaïs Lameche and Alex Turner both in the same line of work?,yes,No,0.0,0.0,0.0,0.0
+baseline,5abefe945542993fe9a41dba,bridge,What organization does 1989 Western Michigan Broncos football team and Mid-American Conference have in common?,NCAA,Mid-American Conference,0.0,0.0,0.0,0.0
+baseline,5ae805695542994a481bbe88,bridge,"What album features the song ""Somebody's Me"", by the singer known as the King of Latin Pop?",Insomniac,Insomniac,1.0,1.0,1.0,1.0
+baseline,5ae2fb5f5542991a06ce9917,bridge,How many cultural/linguistic divisions are there in the tribe of which Sacajawea was a member?,four,4,0.0,0.0,0.0,0.0
+baseline,5ab302e4554299166977417a,bridge,"Which Russian physician originally proposed the death drive in her paper ""Destruction as the Cause of Coming into Being""?",Sabina Nikolayevna Spielrein,Sabina Spielrein,0.0,0.8,1.0,0.6666666666666666
+baseline,5abbddbb554299642a094b78,bridge,ARA Sarandí is the fourth and last ship of what class of warships built in Germany,MEKO 360H2 type,MEKO 360H2,0.0,0.8,1.0,0.6666666666666666
+baseline,5a7528fa55429916b016427b,comparison,"Who is older, John Fitzgerald or Andy Murray?",John Basil Fitzgerald,John Fitzgerald,0.0,0.8,1.0,0.6666666666666666
+baseline,5abd431955429924427fcf55,bridge,"Frank Schaeffer, son of the late Edith Schaeffer, wrote which acclaimed novels? ","""Portofino"", ""Zermatt"", and ""Saving Grandma"".","Portofino, Zermatt, Saving Grandma",0.0,0.888888888888889,1.0,0.8
+baseline,5ab23a7c55429970612095c8,bridge,What city in Pinellas County contains at least 145 historic buildings?,"Tarpon Springs, Florida",Tarpon Springs,0.0,0.8,1.0,0.6666666666666666
+baseline,5ab9c795554299753720f867,comparison,Which group was formed first Hurricane No. 1 or DC Talk?,DC Talk,DC Talk,1.0,1.0,1.0,1.0
+baseline,5abfa1dc5542993fe9a41e16,bridge,The 2010 Russian Super Cup was held at which 81000-seat Russian stadium?,Luzhniki Stadium,Luzhniki Stadium,1.0,1.0,1.0,1.0
+baseline,5ae78f1a554299540e5a5607,bridge,Konnichiwa was launched in a broadcast that was streamed by the platform that was founded in what city in 2010?,London,Tokyo,0.0,0.0,0.0,0.0
+baseline,5a735afd55429901807dafe8,bridge,"The actor that played Louis Stevens in the Disney Channel series ""Even Stevens"" stars in what European two-part film?",Shia LaBeouf,"The Beast/Prince in Walt Disney's live action adaptation of ""Beauty and the Beast""",0.0,0.0,0.0,0.0
+baseline,5ac4fdb955429924173fb540,comparison,Did Stevie Ray Vaughan or Hugh Cornwell have a longer mainstream career span?,Hugh Alan Cornwell,Stevie Ray Vaughan,0.0,0.0,0.0,0.0
+baseline,5a847c91554299123d8c2268,bridge,What generation of a hybrid cat which is a cross between a serval and domestic cat is the first to be considered a domestic cat legally?,F5,F5,1.0,1.0,1.0,1.0
+baseline,5ab834755542990e739ec872,bridge,Bob Scucci formerly worked at a casino located where?,"Las Vegas Strip in Winchester, Nevada",Stardust Resort and Casino,0.0,0.0,0.0,0.0
+baseline,5ae82b5a5542997ec272773e,bridge,"Which winner of America's Best Dance Crew was formed in 2007 by Matthew ""Dumbo"" Nguyen?",Poreotics,Poreotix,0.0,0.0,0.0,0.0
+baseline,5a76a59a5542993569682c72,bridge,"Who was the original executive producer of the children's television series, produced by Sesame Workshop and created by Joan Ganz Cooney and Lloyd Morrisett?",David Connell,David Connell,1.0,1.0,1.0,1.0
+baseline,5adf388b5542993344016c41,bridge,"The Commonwealth of Australia and China are currently large trading partners as well as active members of the international forum for the governments and central bank governors from 20 major economies, known as what?",G20,G20,1.0,1.0,1.0,1.0
+baseline,5a8abe845542996c9b8d5f6d,bridge,"Mike Dee is a former President of Fenway Sports Group, owner of which Premier League football team?",Liverpool,Liverpool Football Club,0.0,0.5,0.3333333333333333,1.0
+baseline,5ae401545542996836b02c11,bridge,What was the record label on which Taylor Swift recorded her debut studio album with the producer who graduated from Lee University?,Big Machine Records,Big Machine Records,1.0,1.0,1.0,1.0
+baseline,5abaaa1555429939ce03dd40,bridge,Who played three seasons of college basketball for Georgetown and was later given the Dave Gavitt Trophy?,Jeff Green,Jeff Green,1.0,1.0,1.0,1.0
+baseline,5add4b575542997545bbbd1f,bridge,We Need a Little Christmas was first performed by what British-American-Irish actress whose career has spanned seven decades?,Dame Angela Brigid Lansbury,Angela Lansbury,0.0,0.6666666666666666,1.0,0.5
+baseline,5ab7e5f65542995dae37e9e5,bridge,Jonas Černius was appointed to be Prime Minister of Lithuania by an official in which government office?,the President of Lithuania,President of Lithuania,1.0,1.0,1.0,1.0
+baseline,5a884a955542996e4f308936,bridge,"Where is the singer and songwriter who recorded a demo of ""Love the Way You Lie"" alongside Alex da Kid from?","Mazomanie, Wisconsin",Barbados,0.0,0.0,0.0,0.0
+best_practices,5ae16efe55429920d52343d3,bridge,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,global terrorism,0.0,0.0,0.0,0.0
+best_practices,5a8d54c75542994ba4e3dc75,bridge,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"Arsenal Island, Illinois",0.0,0.5,0.3333333333333333,1.0
+best_practices,5a85b86d5542994c784ddb63,bridge,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,1.0,1.0,1.0,1.0
+best_practices,5ab588e75542992aa134a351,comparison,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,1.0,1.0,1.0,1.0
+best_practices,5a8975a4554299515336130d,comparison,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,No,0.0,0.0,0.0,0.0
+best_practices,5a7215c255429971e9dc9252,comparison,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,1.0,1.0,1.0,1.0
+best_practices,5ab5c2ec554299494045f058,bridge,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,0.0,0.0,0.0,0.0
+best_practices,5ac03c24554299294b218f5c,bridge,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1.0,1.0,1.0,1.0
+best_practices,5abbe3d255429931dba145cb,comparison,Both The Wachowskis and Frank McDonald work in which industry?,film,Film and television,0.0,0.5,0.3333333333333333,1.0
+best_practices,5adf3a195542995534e8c76e,comparison,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No.,1.0,1.0,1.0,1.0
+best_practices,5ab8308a5542992aa3b8c8ad,bridge,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,Max Martin,0.0,0.0,0.0,0.0
+best_practices,5a85f2125542991dd0999ed0,bridge,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway",0.0,0.5,0.5,0.5
+best_practices,5ae7295b5542995703ce8bdc,bridge,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,1.0,1.0,1.0,1.0
+best_practices,5ab3e737554299753aec59e1,comparison,Were Fred Schneider and Thomas Anders bassists?,no,No.,1.0,1.0,1.0,1.0
+best_practices,5a7c27175542990527d55464,comparison,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Andrea Hlaváčková,0.0,0.0,0.0,0.0
+best_practices,5ae750df5542997b22f6a6bf,bridge,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,1.0,1.0,1.0,1.0
+best_practices,5adc43cf55429944faac24a4,bridge,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",Hjørring Idrætsforening and Frederikshavn fI,0.0,0.1111111111111111,0.2,0.07692307692307693
+best_practices,5a812fce55429926c1cdad02,bridge,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France","Italy, United States",0.0,0.5454545454545454,1.0,0.375
+best_practices,5a7412775542993a88ae2efa,bridge,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,1.0,1.0,1.0,1.0
+best_practices,5a83736a554299123d8c2130,bridge,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,1.0,1.0,1.0,1.0
+best_practices,5a7f55d05542992097ad2f21,bridge,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,1.0,1.0,1.0,1.0
+best_practices,5a87a4045542994846c1cdbc,bridge,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,1.0,1.0,1.0,1.0
+best_practices,5ae07f6155429906c02daad6,bridge,What is the nationality of the person who Space Art opened for in 1981?,French,French,1.0,1.0,1.0,1.0
+best_practices,5ae129e1554299422ee99616,comparison,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Die Walküre,0.0,0.0,0.0,0.0
+best_practices,5ae225aa554299234fd043f4,bridge,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam,0.0,0.6666666666666666,1.0,0.5
+best_practices,5abf66265542997ec76fd3f1,bridge,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,1.0,1.0,1.0,1.0
+best_practices,5ae792f15542997b22f6a7b0,bridge,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson,1.0,1.0,1.0,1.0
+best_practices,5ab8f15f5542991b5579f070,comparison,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,1.0,1.0,1.0,1.0
+best_practices,5a8b0eb555429949d91db490,comparison,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,No.,0.0,0.0,0.0,0.0
+best_practices,5ab83ec055429919ba4e2283,comparison,Do Allagoptera and Agathis both produce conifers?,no,No.,1.0,1.0,1.0,1.0
+best_practices,5ae0c77f55429906c02dab45,bridge,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",Time 4 Me,1.0,1.0,1.0,1.0
+best_practices,5ac513d05542994611c8b36d,bridge,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,alpine skiing,0.0,0.4,0.5,0.3333333333333333
+best_practices,5adc50cd5542996e685252ff,comparison,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,1.0,1.0,1.0,1.0
+best_practices,5abdb21255429965af743dd5,bridge,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,0.0,0.4,0.3333333333333333,0.5
+best_practices,5ab506b655429942dd415fd3,bridge,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,0.0,0.6666666666666666,1.0,0.5
+best_practices,5a7bc4f855429927d897c03c,bridge,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,"The original purpose of Naval Air Station South Weymouth, where VMA-322 was based, is not explicitly stated in the provided passages. However, since VMA-322 was a Marine attack squadron, the base likely supported Marine aviation operations, including training and deployment of attack aircraft. No specific",0.0,0.04545454545454545,0.024390243902439025,0.3333333333333333
+best_practices,5ade0f7f5542997545bbbe38,bridge,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,0.0,0.5,1.0,0.3333333333333333
+best_practices,5ae601075542992663a4f239,bridge,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,1.0,1.0,1.0,1.0
+best_practices,5adf8aea5542993344016ce9,bridge,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,1970,0.0,0.0,0.0,0.0
+best_practices,5a8f6cc25542997ba9cb3254,bridge,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,Rachamim Talbi,1.0,1.0,1.0,1.0
+best_practices,5ae33d765542992e3233c32c,bridge,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,0.0,0.0,0.0,0.0
+best_practices,5a805306554299485f5985c2,bridge,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,1.0,1.0,1.0,1.0
+best_practices,5a721f3d55429971e9dc929a,comparison,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,The Wind in the Willows,1.0,1.0,1.0,1.0
+best_practices,5ac266d555429963665199a4,comparison,"What game can have more players, Ouija or Onyx?",Ouija,Onyx,0.0,0.0,0.0,0.0
+best_practices,5ab76c145542993667793fdb,bridge,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,V-2 rocket; yes,0.0,0.6666666666666666,0.6666666666666666,0.6666666666666666
+best_practices,5ae393385542994393b9e70d,bridge,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),All Progressives Congress (APC),0.0,0.75,0.75,0.75
+best_practices,5ab74945554299110f219af7,comparison,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,0.0,0.0,0.0,0.0
+best_practices,5adcc8ca5542990d50227d1a,bridge,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",Ruhm,0.0,0.0,0.0,0.0
+best_practices,5ab41c945542996a3a969f46,comparison,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,1.0,1.0,1.0,1.0
+best_practices,5ab60f9c554299637185c65b,bridge,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,Brooklyn Navy Yard,0.0,0.0,0.0,0.0
+best_practices,5a84a3935542997175ce1f03,bridge,What is the population of the largest town on Kaua' i?,"10,699",Kapaʻa,0.0,0.0,0.0,0.0
+best_practices,5ae1554855429901ffe4ae68,bridge,Kevin Smith was a member of a team that defeated what American Football Conference champions?,New England Patriots,Houston Cougars,0.0,0.0,0.0,0.0
+best_practices,5a8727985542991e771816f6,bridge,Which English actor known for typecast roles in horror films stars in Flaming Fury?,Boris Karloff,Boris Karloff,1.0,1.0,1.0,1.0
+best_practices,5a85ffdf5542994775f606ec,bridge,What political affiliation of the president whose favorite painter was Porfirio Salinas?,Democrat,Democratic,0.0,0.0,0.0,0.0
+best_practices,5a8a433d55429930ff3c0d36,comparison,"Which drink was introduced first, Mist Twst or Monster Energy?",Monster Energy,Monster Energy,1.0,1.0,1.0,1.0
+best_practices,5a72b82c5542994cef4bc3de,comparison,A Death in the Afternoon and an Agua de Valencia both share what ingredient?,Champagne,champagne,1.0,1.0,1.0,1.0
+best_practices,5ab94e91554299743d22eaf0,bridge,How old is the currently active shield volcano located in the Kaʻ ū Desert?,"between 300,000 and 600,000 years","300,000–600,000 years old",0.0,0.25,0.3333333333333333,0.2
+best_practices,5a7e134c5542995ed0d16683,bridge,When was the football player that beat John Alder in the 2010 congressional election born?,"November 27, 1973","Jon Runyan (born June 26, 1960)",0.0,0.0,0.0,0.0
+best_practices,5ae6658a5542992ae0d16324,bridge,Who directed the 1988 film in which the exterior of the abandoned W.S. Kelly gas station and general store in Cogar can be seen?,Barry Levinson,Peter Yates,0.0,0.0,0.0,0.0
+best_practices,5a71838f5542994082a3e860,comparison,Does Sal's Pizza or Pie Five have location in the southern United States? ,Pie Five,yes,0.0,0.0,0.0,0.0
+best_practices,5ab2f4905542991669774153,bridge,Who wrote Doomquest which establishes Doctor Doom as a member of his rogues gallery?,David Michelinie and Bob Layton,David Michelinie and Bob Layton,1.0,1.0,1.0,1.0
+best_practices,5ae77e2a5542997b22f6a79a,bridge,The cheap gold jewelry in which a Cockney Wanker wears is manufactured by a catalog retailer that is a subsidiary of which company?,Sainsbury's,Signet Jewelers,0.0,0.0,0.0,0.0
+best_practices,5ae1f14f554299492dc91bb4,bridge,Bob Acres is a character from a play by a satirist who passed away in which year ?,1816,1992,0.0,0.0,0.0,0.0
+best_practices,5a8329995542990548d0b1b2,bridge,What posthumous collection of essays by William Gaddis was published at the same time as Gaddis's last novel ublished posthumously in 2002 by Viking?,The Rush for Second Place,The Rush for Second Place,1.0,1.0,1.0,1.0
+best_practices,5ab3d9ec55429969a97a81d4,bridge,"No team has won a championship since the Redskins at a Superbowl, at this superbowl what was the final score?",score of 37–24,Super Bowl XVII 27–17,0.0,0.0,0.0,0.0
+best_practices,5a89e8ae5542992e4fca8471,bridge,Melatonin MAgik is an album by an artist born in what year?,1974,1978,0.0,0.0,0.0,0.0
+best_practices,5a803bc55542996402f6a48f,bridge,What was the original French title of the book by philosopher Henry Bergson which is based on a hypothetical explanation for evolution and development of organisms?,L'Évolution créatrice,L'Évolution créatrice,1.0,1.0,1.0,1.0
+best_practices,5a8c5d2f5542995e66a475d3,bridge,What is the average weekly attendance at the church founded by the author of The Purpose Driven Life ?,"over 20,000","20,000",0.0,0.6666666666666666,1.0,0.5
+best_practices,5ac28ed25542992f1f2b3902,comparison,"Which media and animation company do ""Cars"" and ""The Little Mermaid"" have in common?",Disney,Walt Disney Animation Studios,0.0,0.4,0.25,1.0
+best_practices,5a8b437555429949d91db51a,bridge,"The 14th Golden Melody Awards was pushed back to August 2, 2003 from the original May date due to what viral respiratory disease of zoonotic origin caused by coronavirus?",SARS,SARS,1.0,1.0,1.0,1.0
+best_practices,5a7c666f554299683c1c62f8,bridge,"The song ""Living Better Now"" is by Eric Marlon Bishop also know as who?",Jamie Foxx,Jamie Foxx,1.0,1.0,1.0,1.0
+best_practices,5a7cfcd455429907fabef08f,comparison,"Who is more popular in mainland Europe, LaFee or The Smiths?",LaFee,LaFee,1.0,1.0,1.0,1.0
+best_practices,5a74848855429974ef308c17,bridge,Which cartridge did John Browning design that has a rim that is the same in diameter as the .50 GI?,.45 ACP,.45 ACP,1.0,1.0,1.0,1.0
+best_practices,5a8b1bdc5542997f31a41c6f,comparison,Was Candlebox formed before Chris Cornell founded Temple of the Dog?,yes,No,0.0,0.0,0.0,0.0
+best_practices,5ae645d25542992663a4f280,bridge,"What two stars shared the screen with Andrew Keegan in the 2001 adaptation of William Shakespeare's ""Othello""?",Mekhi Phifer and Josh Hartnett,"Mekhi Phifer, Josh Hartnett",0.0,0.888888888888889,1.0,0.8
+best_practices,5a7a42d65542994f819ef19c,comparison,"Who is older, Tanya Seghatchian or Alexis Ohanian?",Seghatchian,Tanya Seghatchian,0.0,0.6666666666666666,0.5,1.0
+best_practices,5ac028855542997d642959d3,bridge,What was the founding member of The Football League that Willie Almond played for?,Accrington,Accrington,1.0,1.0,1.0,1.0
+best_practices,5a8b846c55429971feec472f,comparison,Is Jean Cocteau's full name longer than Tim Robbins' full name?,yes,Yes,1.0,1.0,1.0,1.0
+best_practices,5ab433dc554299753aec5a68,comparison,Ultra Vivid Scene and Warpaint are bands in what genre?,rock,alternative rock,0.0,0.6666666666666666,0.5,1.0
+best_practices,5ae269eb5542992decbdccf4,comparison,Are both Brassocattleya and Buckinghamia orchids?,no,No.,1.0,1.0,1.0,1.0
+best_practices,5a7db9b95542990b8f503a45,bridge,Who starred in Rough Magic that wasborn 7 April 1964?,Russell Crowe,Bridget Fonda,0.0,0.0,0.0,0.0
+best_practices,5a82b0bc55429966c78a6a7d,bridge,Which American singer stars in the 2008 sports comedy Semi-Pro,André Lauren Benjamin,André Benjamin,0.0,0.8,1.0,0.6666666666666666
+best_practices,5a74f6355542993748c89757,comparison,"Who is older, Phil Collins or Brett Scallions?",Philip David Charles Collins,Phil Collins,0.0,0.3333333333333333,0.5,0.25
+best_practices,5add98735542990dbb2f7e81,comparison,Do Robert Plant and Brandon Flowers have the same nationality ?,no,No,1.0,1.0,1.0,1.0
+best_practices,5ae477165542995ad6573d47,bridge,What is the accreditation body for the university where Ellis Cashmore taught before 1993?,Southern Association of Colleges and Schools,University of Hong Kong,0.0,0.2,0.25,0.16666666666666666
+best_practices,5a713c3c5542994082a3e6c2,bridge,Greek philosopher Aspasius would later be joined by medieval Christian scholars contributing to what massof literature?,Commentaries on Aristotle,Commentaries on Aristotle,1.0,1.0,1.0,1.0
+best_practices,5ade0b785542990dbb2f7f34,bridge,What is the currency code for the prize for the Gwen Harwood Poetry Prize?,AUD,AUD,1.0,1.0,1.0,1.0
+best_practices,5ab4839b5542990594ba9c43,bridge,"During the 2017-18 season, the Denver Nuggets appointed which former player to general manager?",Artūras Karnišovas,Artūras Karnišovas,1.0,1.0,1.0,1.0
+best_practices,5a8f5258554299458435d5b0,bridge,With which western series is the star of The Last of the Vikings associated ? ,The High Chaparral,Cameron Mitchell,0.0,0.0,0.0,0.0
+best_practices,5ae0706b55429945ae959353,bridge,What do both The Man and Raymond Briggs have in comman?,graphic novel,children's graphic novels,0.0,0.4,0.3333333333333333,0.5
+best_practices,5ae1de865542997283cd22b2,bridge,"What American football coach once took over for Mike Cavan, and now coaches the Panthers?",Phil Bennett,Phil Bennett,1.0,1.0,1.0,1.0
+best_practices,5ab3b38e554299753aec59b6,bridge,Hayuya was a chief from a group that was found in what general location on Earth?,Western Hemisphere,Puerto Rico,0.0,0.0,0.0,0.0
+best_practices,5ab97efe55429970cfb8eb26,bridge,Who was the Pakistani People's Party founder died at the age of 87 via execution?,Zulfikar Ali Bhutto,Zulfikar Ali Bhutto,1.0,1.0,1.0,1.0
+best_practices,5abdbdaa5542993f32c2a03f,comparison,Are Aiphanes and Cymbalaria both spiny plants?,no,no,1.0,1.0,1.0,1.0
+best_practices,5a71224d5542994082a3e5c0,comparison,"Which university is located in San Antonio, Texas- Carnegie Mellon University or Trinity University?",Trinity University,Trinity University,1.0,1.0,1.0,1.0
+best_practices,5ab414035542996a3a969f1c,comparison,Are both Skye Sweetnam and Spin Doctors considered American musicians?,no,No.,1.0,1.0,1.0,1.0
+best_practices,5a898b1455429946c8d6e944,comparison,What field of work do both Gerhard Thiele and Léopold Eyharts have in common?,ESA astronaut,astronaut,0.0,0.6666666666666666,1.0,0.5
+best_practices,5abbd9d15542993f40c73bea,bridge, Adrienne Maloof is an American businesswoman whose family name is of what descent?,Lebanese,Lebanese,1.0,1.0,1.0,1.0
+best_practices,5a8a37ea55429930ff3c0d0e,bridge,What rapper from Harlem appears on 12?,ASAP Ferg,ASAP Rocky,0.0,0.5,0.5,0.5
+best_practices,5abfa73c5542990832d3a185,bridge,where is the  public university that funds Florida Digital Newspaper Library located  ,"Jacksonville, Florida",University of Florida,0.0,0.4,0.3333333333333333,0.5
+best_practices,5ac138aa5542994ab5c67cc3,bridge,Where in Iowa's second largest city was an Ultimate Fighting Championship held?,Five Seasons Events Center,Cedar Rapids,0.0,0.0,0.0,0.0
+best_practices,5a7af4565542992d025e6729,bridge,What Indian actress starred in a six part British drama miniseries called Guerrilla?,Freida Pinto,Babou Ceesay,0.0,0.0,0.0,0.0
+best_practices,5a7f3d0b55429934daa2fd36,bridge,Life Under Water starred which Canadian actress and singer?,Joanna Gleason,Linda Chung,0.0,0.0,0.0,0.0
+best_practices,5add29a65542994ed6169ca3,bridge,Ricky Lyon worked with who on the fictional character of a popsicle stick with googly eyes?,Nickelodeon,Rick Lyon,0.0,0.0,0.0,0.0
+best_practices,5a8f630d5542992414482aa3,bridge,What Manhattan college was Theodore Shapiro a professor emeritus at?,Weill Cornell Medicine,Weill Cornell Medical College,0.0,0.5714285714285715,0.5,0.6666666666666666
+best_practices,5a8f16a9554299458435d55a,bridge,Wyndham Lake Buena Vista is located across from a shopping complex opened in what year?,1975,1975,1.0,1.0,1.0,1.0
+best_practices,5ade68aa55429939a52fe8ac,bridge,Ishmael Muhammad is the assistant minister to which leader formerly known as Louis X?,Louis Farrakhan,Louis Farrakhan,1.0,1.0,1.0,1.0
+best_practices,5ae7e9f65542994a481bbe11,bridge,"What is the birthdate of this American retired professional basketball player, who played point guard, and who had 13.1 assists per game with the Los Angeles Lakers?","August 14, 1959","August 14, 1959",1.0,1.0,1.0,1.0
+best_practices,5a8c4bd3554299585d9e364f,bridge,What is the seating capacity of the stadium that hosed the 12th edition of the UEFA Women's Championship?,"30,205",Insufficient evidence.,0.0,0.0,0.0,0.0
+best_practices,5a8f88465542997ba9cb32a3,bridge,"The actor that won the BAFTA for Best Actor in a Leading Role for his performance in ""Billy Elliot"" also starred with Devon Alan and Dermot Mulroney in what 2004 film? ",Undertow,Jamie Bell,0.0,0.0,0.0,0.0
+best_practices,5ab90ec555429934fafe6e52,bridge,Battle of the Buffet contained a studs-up challenge by which retired Dutch footballer?,"Rutgerus Johannes Martinus ""Ruud"" van Nistelrooy",Ruud van Nistelrooy,0.0,0.6666666666666666,1.0,0.5
+best_practices,5ae1d6b6554299234fd04325,bridge,"Which rap duo includes a performer who starred in ""Sol Goode""?",The Wow,Danny Comden,0.0,0.0,0.0,0.0
+best_practices,5a88dfad5542997e5c09a6c0,bridge,"Including this First Nations tribe located in Maine, how many are linked in a confederation?",five principal nations,5,0.0,0.0,0.0,0.0
+best_practices,5ac28b455542996773102577,bridge,"Corbin Bleu starred in the Disney Channel Original Movie ""Jump In"" in what year?",2007,2007,1.0,1.0,1.0,1.0
+best_practices,5a7518db55429916b016425a,bridge,What North Dakota politician went to the college who's current president is Sabah Randhawa?,Patrick Hatlestad,University of North Dakota,0.0,0.0,0.0,0.0
+best_practices,5ab879675542992aa3b8c8e7,bridge,"The Pineapple Bowl was replaced by which National Collegiate Athletic Association Football Bowl Subdivision (then known as Division I-A) college football bowl game played in Honolulu, Hawaii at Aloha Stadium?",Aloha Bowl,Aloha Bowl,1.0,1.0,1.0,1.0
+best_practices,5a8f078f5542995b44241f30,bridge,"The 37th Air Army was equipped with what bomber whose NATO reporting name is ""Bear""?",The Tupolev Tu-95,Tupolev Tu-95,1.0,1.0,1.0,1.0
+best_practices,5ac31c4f554299741d48a200,comparison,"Which is a type of succulent, Hoya or Beschorneria?",Beschorneria,Beschorneria,1.0,1.0,1.0,1.0
+best_practices,5ac2a439554299657fa28ffd,bridge,"Which county in England did the new, in 2016, assistant coach of  Kolkata Knight Riders play ? ",Lancashire,Simon Katich,0.0,0.0,0.0,0.0
+best_practices,5ab3b362554299233954ff8c,bridge,Kenwood is the home to what American politician who served as the 44th President of the United States?,Barack Hussein Obama II,Barack Obama,0.0,0.6666666666666666,1.0,0.5
+best_practices,5a8c4a3e554299585d9e3648,bridge,"What English rock band, formed in 1995 by Dominic Scott, performs the song ""Try Again""?",Keane,Keane,1.0,1.0,1.0,1.0
+best_practices,5adece9e55429975fa854fa3,bridge,Who owns the country format radio station based in Nelson County's Bardstown in Kentucky?,"Central Kentucky Broadcasting, Inc","Central Kentucky Broadcasting, Inc.",1.0,1.0,1.0,1.0
+best_practices,5ae553cc55429960a22e02b4,comparison,Were Pier Paolo Pasolini and Franco Rossi of the same nationality?,yes,yes,1.0,1.0,1.0,1.0
+best_practices,5a7c1d645542990527d55458,bridge,"The Beatles' 1964 US album ""Something New"" contains ""When I Get Home"", ""Slow Down"", and which classic song sung in German?",I Want to Hold Your Hand,I Want to Hold Your Hand,1.0,1.0,1.0,1.0
+best_practices,5abfd00f5542994516f454fe,bridge,The politician who is the U.S. Representative for Virginia's 9th congressional district and is a member of what is also known as the House Freedom Caucas is a member of which political party?,Republican Party,Republican,0.0,0.6666666666666666,1.0,0.5
+best_practices,5aded747554299728e26c7d6,comparison,FPT University and Cavite State University Rosario Campus are both what types of facilities?,university,public university and state university,0.0,0.33333333333333337,0.2,1.0
+best_practices,5ab9c8c155429970cfb8eba1,bridge,"A Monster Folk member and guitarist teamed up with what American singer songwriter to record the album ""The Coincidentalist""?",Howe Gelb,M. Ward,0.0,0.0,0.0,0.0
+best_practices,5ae01d70554299603e4183ea,bridge,Martin Beck grew up 20 blocks from a neighborhood within what city of New York?,Niagara Falls,Niagara Falls,1.0,1.0,1.0,1.0
+best_practices,5a90602a55429933b8a20502,bridge,Lindsay Parker played the role of Carrie in a 1987 film based on a book by what author?,V. C. Andrews,Stephen King,0.0,0.0,0.0,0.0
+best_practices,5add89fa5542995b365fab43,bridge,Where was Royal Military Academy and Royal Air Force College based?,southwest of London,Royal Military Academy (Belgium) is based in Brussels. The Royal Air Force College is based at RAF Cranwell.,0.0,0.0,0.0,0.0
+best_practices,5ab6669555429954757d3286,comparison,"Which beverage is sold in more countries, Schweppes or Lilt?",Schweppes,Schweppes,1.0,1.0,1.0,1.0
+best_practices,5a8700245542994775f6079c,bridge,Cameron Leslie operates the nightclub Fabric and then opened a 2nd nightclub under what name?,Matter,Matter,1.0,1.0,1.0,1.0
+best_practices,5ab6c144554299710c8d1f4a,comparison,"In between Knut Hamsun and Marguerite Duras, who's film is ""Hiroshima mon amour""?",Marguerite Donnadieu,Alain Resnais,0.0,0.0,0.0,0.0
+best_practices,5adf362c5542992d7e9f92d1,bridge,Megan Amram was a staff writer for which Disney Channel show between 1997-2002?,A.N.T. Farm,Armstrong and Miller,0.0,0.0,0.0,0.0
+best_practices,5a87f17b5542994846c1ce01,bridge,What Australian actress played the lead role in the 2013 American film based on Isaac Marion's novel of the same name?,Teresa Mary Palmer,Teresa Palmer,0.0,0.8,1.0,0.6666666666666666
+best_practices,5a90c9375542995651fb51f1,comparison,Did George Lucas and Lewis Allen work in the same country?,yes,No,0.0,0.0,0.0,0.0
+best_practices,5a9042285542990a984935d4,comparison,"Which was fought in Europe, the Battle of the Wilderness or the Meuse-Argonne Offensive?",Meuse-Argonne Offensive,Meuse-Argonne Offensive,1.0,1.0,1.0,1.0
+best_practices,5a7729a055429937353601fd,bridge,"Which woman was executed first, Karla Faye Tucker or Margie Velma Barfield?",Margie Velma Barfield,Margie Velma Barfield,1.0,1.0,1.0,1.0
+best_practices,5a8469de5542996488c2e53d,bridge,Which NFL team did Doug Kingsriter and Fran Tarkenton spend the majority of their NFL careers with?,Minnesota Vikings,Minnesota Vikings,1.0,1.0,1.0,1.0
+best_practices,5ac3c373554299204fd21e3e,bridge,"What was the 1975 debut album of the author that wrote ""The Coral Sea""?","""Horses""","The 1975 is not the answer. The author of ""The Coral Sea"" is Patti Smith, who has no album titled ""The 1975"". No relevant album by Patti Smith is mentioned in the passages.",0.0,0.0,0.0,0.0
+best_practices,5ac1161f554299012d1db693,bridge,"After winning the Miss Montana pageant, Brittany Wiser represented Montana in which subsequent contest?",Miss America pageant,Miss America,0.0,0.8,1.0,0.6666666666666666
+best_practices,5a850f635542992a431d1ac6,comparison,Sara Teasdale Filsinger and Priscilla Denise Levertov poets are from which country?,American poet,United States,0.0,0.0,0.0,0.0
+best_practices,5ab55c0a5542992aa134a2c5,bridge,Henk Dijkhuize currently plays for the team whose stadium is what?,Eredivisie,Burgemeester Van de Wiele Stadion,0.0,0.0,0.0,0.0
+best_practices,5a85ee2d5542996432c5713a,comparison,Were Zora Neale Hurston and James Schuyler both known for their literary contributions to society?,yes,yes,1.0,1.0,1.0,1.0
+best_practices,5ac45c83554299076e296db2,bridge,Who is the director of the 2003 American action slasher film written by Damian Shannon and Mark Swift in which the fictional character Alice Johnson appears?,Ronny Yu,Ronny Yu,1.0,1.0,1.0,1.0
+best_practices,5ae0bbd455429906c02dab0f,bridge,The Imperial Arcade opened in 1891 on the site now occupied by a shopping centre operated by what company?,Scentre Group,Westfield,0.0,0.0,0.0,0.0
+best_practices,5abab2e255429939ce03dd42,comparison,"Which plant can be found on more continents, Tillandsia or Lamarckia?",Tillandsia,Tillandsia,1.0,1.0,1.0,1.0
+best_practices,5a8a3d185542992d82986f07,bridge,"Getting Away with It was the first single by the English band Electronic, which included an English singer who was a founding member of both Joy Division and what other band? ",New Order,New Order,1.0,1.0,1.0,1.0
+best_practices,5ac35525554299741d48a250,bridge,where was the English rock band who made the album Rank formed ,Manchester,North London,0.0,0.0,0.0,0.0
+best_practices,5ab56fe4554299637185c59d,comparison,Are Hoonah Airport and Lubbock Preston Smith International Airport both located in the US?,yes,yes,1.0,1.0,1.0,1.0
+best_practices,5a72c0e75542994cef4bc3f8,bridge,"What footballer, born March 16 1989, scored a goal in the 2015 FA Cup Final?",Theo Walcott,Louis Saha,0.0,0.0,0.0,0.0
+best_practices,5a9042d95542995651fb50fe,comparison,What role with their bands do both Brandon Flowers and Petri Lindroos hold ?,lead singer,Lead vocalist,0.0,0.5,0.5,0.5
+best_practices,5ae4cabe55429960a22e01e6,bridge,Which one of Canada's three Maritime provinces is The Back Bay Formation  a geologic formation in,New Brunswick,New Brunswick,1.0,1.0,1.0,1.0
+best_practices,5ae01fe4554299025d62a413,comparison,Are Stanka Gjurić and Stanley Kwan of the same nationality?,no,No,1.0,1.0,1.0,1.0
+best_practices,5a74faf45542993748c89774,comparison,Did Ivan Lendl or Lisa Raymond reach a high rank in singles tennis?,Ivan Lendl,Ivan Lendl,1.0,1.0,1.0,1.0
+best_practices,5ab95b4c55429970cfb8ea87,bridge,How many branches does the bank of which the New York Commercial Bank is a subsidiary have ?,225 branches,New York Community Bank has 225 branches.,0.0,0.4444444444444445,0.2857142857142857,1.0
+best_practices,5ae4c1cd5542995dadf243e4,bridge,A Tale of 2 Citiez was a song from the album released on what date?,"December 9, 2014",2014 Forest Hills Drive,0.0,0.28571428571428575,0.25,0.3333333333333333
+best_practices,5ab976325542996be2020508,comparison,Do J. K. Rowling and Henri Bergson have the same nationality?,no,No,1.0,1.0,1.0,1.0
+best_practices,5adfe37255429942ec259b6b,bridge,"What Soviet-born Dutch-British physicist wrote a paper that described devices that contained just one, two, or three atomic layers?",Andre Konstantin Geim,Andre Geim,0.0,0.8,1.0,0.6666666666666666
+best_practices,5adcfdbe5542992c1e3a24e9,comparison,Are Patty Fendick and Eugenia Maniokova both tennis coaches?,no,no,1.0,1.0,1.0,1.0
+best_practices,5ae6439a55429929b0807b15,bridge,"When was the American stand-up comedian who was a supporting cast in ""Who's the Caboose?"" born? ","April 4, 1964","July 22, 1964",0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+best_practices,5ab6972c55429953192ad30d,bridge,When was the buiding built that housed the first pay-per-view promoted by Ring of Honor?,1906,"May 12, 2007",0.0,0.0,0.0,0.0
+best_practices,5a8fcaba55429933b8a20461,bridge,William Moxon Cook wrote for the first South Australian newspaper which was first published in what year?,1836,1836,1.0,1.0,1.0,1.0
+best_practices,5a8670165542994775f6075c,bridge,Chris Lilley was known for the mockmentary series about a 14-year-old Tongan boy produced by which company?,Princess Pictures,Princess Pictures,1.0,1.0,1.0,1.0
+best_practices,5adbf5ae55429947ff173869,comparison,"Which of these bands is American, Siouxsie and the Banshees or The Connells?",The Connells,Siouxsie and the Banshees,0.0,0.0,0.0,0.0
+best_practices,5a7fa4405542994857a76799,bridge,"Colleen Barrett joined Southwest Airlines in 1978, after working as executive assistant to a man with what title at Southwest Airlines?","co-founder, Chairman Emeritus and former CEO",founder,0.0,0.0,0.0,0.0
+best_practices,5a90c9d45542995651fb51f6,bridge,"When was the party Bernard Rudolf ""Ben"" Bot  is in formed?",1977,"No evidence in the provided passages indicates the formation date of the party Bernard Rudolf ""Ben"" Bot is associated with. The passages only mention his birth date and political roles.",0.0,0.0,0.0,0.0
+best_practices,5a90675955429916514e74ae,bridge,The Volkswagen New Compact Coupé uses how many distinct types of power to run?,uses two or more,1,0.0,0.0,0.0,0.0
+best_practices,5a72f6015542992359bc31eb,bridge,Who built the first Garden City Hotel that is situated across the street from Garden City Railroad?,A.T. Stewart,A.T. Stewart,1.0,1.0,1.0,1.0
+best_practices,5ade174b55429975fa854e32,comparison,Are Esquire and Penthouse magazines primarily touted as a men's magazine or a women's magazine?,men's magazine,men's magazine,1.0,1.0,1.0,1.0
+best_practices,5a82670d5542995ce29dccf8,bridge,What was the politician's position that was in the biography Percy Jackson wrote?,Prime Minister,Sir Robert Menzies,0.0,0.0,0.0,0.0
+best_practices,5add24d45542994734353877,bridge,Who was the first love interest for J. K. Rowling's orphan character who attends Hogwarts School of Witchcraft and Wizardry?,Cho Chang,Hermione Granger,0.0,0.0,0.0,0.0
+best_practices,5a90c0a055429916514e7556,bridge,Where is the place Norman Allen Adie moved to the United States to work at located in?,Rockefeller Center,New York City,0.0,0.0,0.0,0.0
+best_practices,5ade469c5542992fa25da722,comparison,What genre of film does Burden of Dreams and The Judge and the General fall under?,documentary film,documentary,0.0,0.6666666666666666,1.0,0.5
+best_practices,5ac4c1415542997ea680cab3,bridge,"TLC: Tables, Ladders & Chairs was an event that was held at the arena in what part of Dallas?",Victory Park,American Airlines Center,0.0,0.0,0.0,0.0
+best_practices,5abbdb785542993f40c73bf4,comparison,Are Anaïs Lameche and Alex Turner both in the same line of work?,yes,No,0.0,0.0,0.0,0.0
+best_practices,5abefe945542993fe9a41dba,bridge,What organization does 1989 Western Michigan Broncos football team and Mid-American Conference have in common?,NCAA,Mid-American Conference,0.0,0.0,0.0,0.0
+best_practices,5ae805695542994a481bbe88,bridge,"What album features the song ""Somebody's Me"", by the singer known as the King of Latin Pop?",Insomniac,Insomniac,1.0,1.0,1.0,1.0
+best_practices,5ae2fb5f5542991a06ce9917,bridge,How many cultural/linguistic divisions are there in the tribe of which Sacajawea was a member?,four,4,0.0,0.0,0.0,0.0
+best_practices,5ab302e4554299166977417a,bridge,"Which Russian physician originally proposed the death drive in her paper ""Destruction as the Cause of Coming into Being""?",Sabina Nikolayevna Spielrein,Sabina Spielrein,0.0,0.8,1.0,0.6666666666666666
+best_practices,5abbddbb554299642a094b78,bridge,ARA Sarandí is the fourth and last ship of what class of warships built in Germany,MEKO 360H2 type,MEKO 360H2,0.0,0.8,1.0,0.6666666666666666
+best_practices,5a7528fa55429916b016427b,comparison,"Who is older, John Fitzgerald or Andy Murray?",John Basil Fitzgerald,John Fitzgerald,0.0,0.8,1.0,0.6666666666666666
+best_practices,5abd431955429924427fcf55,bridge,"Frank Schaeffer, son of the late Edith Schaeffer, wrote which acclaimed novels? ","""Portofino"", ""Zermatt"", and ""Saving Grandma"".","Portofino, Zermatt, Saving Grandma",0.0,0.888888888888889,1.0,0.8
+best_practices,5ab23a7c55429970612095c8,bridge,What city in Pinellas County contains at least 145 historic buildings?,"Tarpon Springs, Florida",Tarpon Springs,0.0,0.8,1.0,0.6666666666666666
+best_practices,5ab9c795554299753720f867,comparison,Which group was formed first Hurricane No. 1 or DC Talk?,DC Talk,DC Talk,1.0,1.0,1.0,1.0
+best_practices,5abfa1dc5542993fe9a41e16,bridge,The 2010 Russian Super Cup was held at which 81000-seat Russian stadium?,Luzhniki Stadium,Luzhniki Stadium,1.0,1.0,1.0,1.0
+best_practices,5ae78f1a554299540e5a5607,bridge,Konnichiwa was launched in a broadcast that was streamed by the platform that was founded in what city in 2010?,London,Tokyo,0.0,0.0,0.0,0.0
+best_practices,5a735afd55429901807dafe8,bridge,"The actor that played Louis Stevens in the Disney Channel series ""Even Stevens"" stars in what European two-part film?",Shia LaBeouf,Shia LaBeouf,1.0,1.0,1.0,1.0
+best_practices,5ac4fdb955429924173fb540,comparison,Did Stevie Ray Vaughan or Hugh Cornwell have a longer mainstream career span?,Hugh Alan Cornwell,Stevie Ray Vaughan,0.0,0.0,0.0,0.0
+best_practices,5a847c91554299123d8c2268,bridge,What generation of a hybrid cat which is a cross between a serval and domestic cat is the first to be considered a domestic cat legally?,F5,F5,1.0,1.0,1.0,1.0
+best_practices,5ab834755542990e739ec872,bridge,Bob Scucci formerly worked at a casino located where?,"Las Vegas Strip in Winchester, Nevada",Stardust Resort and Casino,0.0,0.0,0.0,0.0
+best_practices,5ae82b5a5542997ec272773e,bridge,"Which winner of America's Best Dance Crew was formed in 2007 by Matthew ""Dumbo"" Nguyen?",Poreotics,Poreotix,0.0,0.0,0.0,0.0
+best_practices,5a76a59a5542993569682c72,bridge,"Who was the original executive producer of the children's television series, produced by Sesame Workshop and created by Joan Ganz Cooney and Lloyd Morrisett?",David Connell,David Connell,1.0,1.0,1.0,1.0
+best_practices,5adf388b5542993344016c41,bridge,"The Commonwealth of Australia and China are currently large trading partners as well as active members of the international forum for the governments and central bank governors from 20 major economies, known as what?",G20,G20,1.0,1.0,1.0,1.0
+best_practices,5a8abe845542996c9b8d5f6d,bridge,"Mike Dee is a former President of Fenway Sports Group, owner of which Premier League football team?",Liverpool,Liverpool Football Club,0.0,0.5,0.3333333333333333,1.0
+best_practices,5ae401545542996836b02c11,bridge,What was the record label on which Taylor Swift recorded her debut studio album with the producer who graduated from Lee University?,Big Machine Records,Big Machine Records,1.0,1.0,1.0,1.0
+best_practices,5abaaa1555429939ce03dd40,bridge,Who played three seasons of college basketball for Georgetown and was later given the Dave Gavitt Trophy?,Jeff Green,Jeff Green,1.0,1.0,1.0,1.0
+best_practices,5add4b575542997545bbbd1f,bridge,We Need a Little Christmas was first performed by what British-American-Irish actress whose career has spanned seven decades?,Dame Angela Brigid Lansbury,Angela Lansbury,0.0,0.6666666666666666,1.0,0.5
+best_practices,5ab7e5f65542995dae37e9e5,bridge,Jonas Černius was appointed to be Prime Minister of Lithuania by an official in which government office?,the President of Lithuania,President of Lithuania,1.0,1.0,1.0,1.0
+best_practices,5a884a955542996e4f308936,bridge,"Where is the singer and songwriter who recorded a demo of ""Love the Way You Lie"" alongside Alex da Kid from?","Mazomanie, Wisconsin",Skylar Grey,0.0,0.0,0.0,0.0
+cot_zero_shot,5ae16efe55429920d52343d3,bridge,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,digital age,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8d54c75542994ba4e3dc75,bridge,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"No (The 181st Infantry Brigade's headquarters is not located at Rock Island Arsenal; it is based at Fort McCoy, Wisconsin.)",0.0,0.0,0.0,0.0
+cot_zero_shot,5a85b86d5542994c784ddb63,bridge,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab588e75542992aa134a351,comparison,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8975a4554299515336130d,comparison,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,Yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7215c255429971e9dc9252,comparison,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab5c2ec554299494045f058,bridge,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,0.0,0.0,0.0,0.0
+cot_zero_shot,5ac03c24554299294b218f5c,bridge,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1.0,1.0,1.0,1.0
+cot_zero_shot,5abbe3d255429931dba145cb,comparison,Both The Wachowskis and Frank McDonald work in which industry?,film,Film and television.,0.0,0.5,0.3333333333333333,1.0
+cot_zero_shot,5adf3a195542995534e8c76e,comparison,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab8308a5542992aa3b8c8ad,bridge,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,Taylor Swift,1.0,1.0,1.0,1.0
+cot_zero_shot,5a85f2125542991dd0999ed0,bridge,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway",0.0,0.5,0.5,0.5
+cot_zero_shot,5ae7295b5542995703ce8bdc,bridge,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab3e737554299753aec59e1,comparison,Were Fred Schneider and Thomas Anders bassists?,no,No.,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7c27175542990527d55464,comparison,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Richard Gasquet,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae750df5542997b22f6a6bf,bridge,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,1.0,1.0,1.0,1.0
+cot_zero_shot,5adc43cf55429944faac24a4,bridge,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",No information available.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a812fce55429926c1cdad02,bridge,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France",Cannot be determined from the provided passages.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a7412775542993a88ae2efa,bridge,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,1.0,1.0,1.0,1.0
+cot_zero_shot,5a83736a554299123d8c2130,bridge,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7f55d05542992097ad2f21,bridge,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,1.0,1.0,1.0,1.0
+cot_zero_shot,5a87a4045542994846c1cdbc,bridge,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae07f6155429906c02daad6,bridge,What is the nationality of the person who Space Art opened for in 1981?,French,French,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae129e1554299422ee99616,comparison,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Cendrillon.,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae225aa554299234fd043f4,bridge,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam district,1.0,1.0,1.0,1.0
+cot_zero_shot,5abf66265542997ec76fd3f1,bridge,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae792f15542997b22f6a7b0,bridge,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab8f15f5542991b5579f070,comparison,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8b0eb555429949d91db490,comparison,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,Yes.,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab83ec055429919ba4e2283,comparison,Do Allagoptera and Agathis both produce conifers?,no,No.,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae0c77f55429906c02dab45,bridge,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",Time 4 Me,1.0,1.0,1.0,1.0
+cot_zero_shot,5ac513d05542994611c8b36d,bridge,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,alpine skiing,0.0,0.4,0.5,0.3333333333333333
+cot_zero_shot,5adc50cd5542996e685252ff,comparison,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,1.0,1.0,1.0,1.0
+cot_zero_shot,5abdb21255429965af743dd5,bridge,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,0.0,0.4,0.3333333333333333,0.5
+cot_zero_shot,5ab506b655429942dd415fd3,bridge,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5a7bc4f855429927d897c03c,bridge,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,Unknown,0.0,0.0,0.0,0.0
+cot_zero_shot,5ade0f7f5542997545bbbe38,bridge,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,0.0,0.5,1.0,0.3333333333333333
+cot_zero_shot,5ae601075542992663a4f239,bridge,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,1.0,1.0,1.0,1.0
+cot_zero_shot,5adf8aea5542993344016ce9,bridge,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,Not enough information,0.0,0.0,0.0,0.0
+cot_zero_shot,5a8f6cc25542997ba9cb3254,bridge,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,Rachamim Talbi,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae33d765542992e3233c32c,bridge,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,0.0,0.0,0.0,0.0
+cot_zero_shot,5a805306554299485f5985c2,bridge,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,1.0,1.0,1.0,1.0
+cot_zero_shot,5a721f3d55429971e9dc929a,comparison,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,The novel *The Wind in the Willows* (1908).,0.0,0.7499999999999999,0.6,1.0
+cot_zero_shot,5ac266d555429963665199a4,comparison,"What game can have more players, Ouija or Onyx?",Ouija,Ouija,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab76c145542993667793fdb,bridge,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,"V-2 rocket, V-2 rocket program",0.0,0.7499999999999999,0.6,1.0
+cot_zero_shot,5ae393385542994393b9e70d,bridge,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),People's Democratic Party (PDP),0.0,0.0,0.0,0.0
+cot_zero_shot,5ab74945554299110f219af7,comparison,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,0.0,0.0,0.0,0.0
+cot_zero_shot,5adcc8ca5542990d50227d1a,bridge,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",Fame,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab41c945542996a3a969f46,comparison,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab60f9c554299637185c65b,bridge,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,"Brooklyn Navy Yard, New York",0.0,0.0,0.0,0.0
+cot_zero_shot,5a84a3935542997175ce1f03,bridge,What is the population of the largest town on Kaua' i?,"10,699","6,455",0.0,0.0,0.0,0.0
+cot_zero_shot,5ae1554855429901ffe4ae68,bridge,Kevin Smith was a member of a team that defeated what American Football Conference champions?,New England Patriots,New York Jets,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+cot_zero_shot,5a8727985542991e771816f6,bridge,Which English actor known for typecast roles in horror films stars in Flaming Fury?,Boris Karloff,Boris Karloff,1.0,1.0,1.0,1.0
+cot_zero_shot,5a85ffdf5542994775f606ec,bridge,What political affiliation of the president whose favorite painter was Porfirio Salinas?,Democrat,Democrat,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8a433d55429930ff3c0d36,comparison,"Which drink was introduced first, Mist Twst or Monster Energy?",Monster Energy,Monster Energy,1.0,1.0,1.0,1.0
+cot_zero_shot,5a72b82c5542994cef4bc3de,comparison,A Death in the Afternoon and an Agua de Valencia both share what ingredient?,Champagne,Champagne.,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab94e91554299743d22eaf0,bridge,How old is the currently active shield volcano located in the Kaʻ ū Desert?,"between 300,000 and 600,000 years","300,000–600,000 years old",0.0,0.25,0.3333333333333333,0.2
+cot_zero_shot,5a7e134c5542995ed0d16683,bridge,When was the football player that beat John Alder in the 2010 congressional election born?,"November 27, 1973",Not enough information,0.0,0.0,0.0,0.0
+cot_zero_shot,5ae6658a5542992ae0d16324,bridge,Who directed the 1988 film in which the exterior of the abandoned W.S. Kelly gas station and general store in Cogar can be seen?,Barry Levinson,Unknown (not listed in provided passages),0.0,0.0,0.0,0.0
+cot_zero_shot,5a71838f5542994082a3e860,comparison,Does Sal's Pizza or Pie Five have location in the southern United States? ,Pie Five,Pie Five,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab2f4905542991669774153,bridge,Who wrote Doomquest which establishes Doctor Doom as a member of his rogues gallery?,David Michelinie and Bob Layton,David Michelinie and Bob Layton,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae77e2a5542997b22f6a79a,bridge,The cheap gold jewelry in which a Cockney Wanker wears is manufactured by a catalog retailer that is a subsidiary of which company?,Sainsbury's,No clear answer based on provided passages.,0.0,0.0,0.0,0.0
+cot_zero_shot,5ae1f14f554299492dc91bb4,bridge,Bob Acres is a character from a play by a satirist who passed away in which year ?,1816,1816,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8329995542990548d0b1b2,bridge,What posthumous collection of essays by William Gaddis was published at the same time as Gaddis's last novel ublished posthumously in 2002 by Viking?,The Rush for Second Place,The Rush for Second Place,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab3d9ec55429969a97a81d4,bridge,"No team has won a championship since the Redskins at a Superbowl, at this superbowl what was the final score?",score of 37–24,27–17,0.0,0.0,0.0,0.0
+cot_zero_shot,5a89e8ae5542992e4fca8471,bridge,Melatonin MAgik is an album by an artist born in what year?,1974,Cannot be determined,0.0,0.0,0.0,0.0
+cot_zero_shot,5a803bc55542996402f6a48f,bridge,What was the original French title of the book by philosopher Henry Bergson which is based on a hypothetical explanation for evolution and development of organisms?,L'Évolution créatrice,L'Évolution créatrice,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8c5d2f5542995e66a475d3,bridge,What is the average weekly attendance at the church founded by the author of The Purpose Driven Life ?,"over 20,000","20,000+",0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5ac28ed25542992f1f2b3902,comparison,"Which media and animation company do ""Cars"" and ""The Little Mermaid"" have in common?",Disney,Walt Disney Company,0.0,0.5,0.3333333333333333,1.0
+cot_zero_shot,5a8b437555429949d91db51a,bridge,"The 14th Golden Melody Awards was pushed back to August 2, 2003 from the original May date due to what viral respiratory disease of zoonotic origin caused by coronavirus?",SARS,SARS,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7c666f554299683c1c62f8,bridge,"The song ""Living Better Now"" is by Eric Marlon Bishop also know as who?",Jamie Foxx,Jamie Foxx,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7cfcd455429907fabef08f,comparison,"Who is more popular in mainland Europe, LaFee or The Smiths?",LaFee,LaFee,1.0,1.0,1.0,1.0
+cot_zero_shot,5a74848855429974ef308c17,bridge,Which cartridge did John Browning design that has a rim that is the same in diameter as the .50 GI?,.45 ACP,.45 ACP,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8b1bdc5542997f31a41c6f,comparison,Was Candlebox formed before Chris Cornell founded Temple of the Dog?,yes,No (cannot confirm),0.0,0.0,0.0,0.0
+cot_zero_shot,5ae645d25542992663a4f280,bridge,"What two stars shared the screen with Andrew Keegan in the 2001 adaptation of William Shakespeare's ""Othello""?",Mekhi Phifer and Josh Hartnett,Mekhi Phifer and Josh Hartnett,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7a42d65542994f819ef19c,comparison,"Who is older, Tanya Seghatchian or Alexis Ohanian?",Seghatchian,Tanya Seghatchian.,0.0,0.6666666666666666,0.5,1.0
+cot_zero_shot,5ac028855542997d642959d3,bridge,What was the founding member of The Football League that Willie Almond played for?,Accrington,Accrington,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8b846c55429971feec472f,comparison,Is Jean Cocteau's full name longer than Tim Robbins' full name?,yes,Yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab433dc554299753aec5a68,comparison,Ultra Vivid Scene and Warpaint are bands in what genre?,rock,alternative rock and indie rock,0.0,0.33333333333333337,0.2,1.0
+cot_zero_shot,5ae269eb5542992decbdccf4,comparison,Are both Brassocattleya and Buckinghamia orchids?,no,No.,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7db9b95542990b8f503a45,bridge,Who starred in Rough Magic that wasborn 7 April 1964?,Russell Crowe,Russell Crowe,1.0,1.0,1.0,1.0
+cot_zero_shot,5a82b0bc55429966c78a6a7d,bridge,Which American singer stars in the 2008 sports comedy Semi-Pro,André Lauren Benjamin,André Benjamin,0.0,0.8,1.0,0.6666666666666666
+cot_zero_shot,5a74f6355542993748c89757,comparison,"Who is older, Phil Collins or Brett Scallions?",Philip David Charles Collins,Phil Collins,0.0,0.3333333333333333,0.5,0.25
+cot_zero_shot,5add98735542990dbb2f7e81,comparison,Do Robert Plant and Brandon Flowers have the same nationality ?,no,No,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae477165542995ad6573d47,bridge,What is the accreditation body for the university where Ellis Cashmore taught before 1993?,Southern Association of Colleges and Schools,Not specified in the provided passages.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a713c3c5542994082a3e6c2,bridge,Greek philosopher Aspasius would later be joined by medieval Christian scholars contributing to what massof literature?,Commentaries on Aristotle,commentaries on Aristotle,1.0,1.0,1.0,1.0
+cot_zero_shot,5ade0b785542990dbb2f7f34,bridge,What is the currency code for the prize for the Gwen Harwood Poetry Prize?,AUD,AUD,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab4839b5542990594ba9c43,bridge,"During the 2017-18 season, the Denver Nuggets appointed which former player to general manager?",Artūras Karnišovas,Artūras Karnišovas,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8f5258554299458435d5b0,bridge,With which western series is the star of The Last of the Vikings associated ? ,The High Chaparral,Cameron Mitchell,0.0,0.0,0.0,0.0
+cot_zero_shot,5ae0706b55429945ae959353,bridge,What do both The Man and Raymond Briggs have in comman?,graphic novel,"Raymond Briggs created ""The Man"".",0.0,0.0,0.0,0.0
+cot_zero_shot,5ae1de865542997283cd22b2,bridge,"What American football coach once took over for Mike Cavan, and now coaches the Panthers?",Phil Bennett,No,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab3b38e554299753aec59b6,bridge,Hayuya was a chief from a group that was found in what general location on Earth?,Western Hemisphere,Caribbean.,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab97efe55429970cfb8eb26,bridge,Who was the Pakistani People's Party founder died at the age of 87 via execution?,Zulfikar Ali Bhutto,Zulfikar Ali Bhutto,1.0,1.0,1.0,1.0
+cot_zero_shot,5abdbdaa5542993f32c2a03f,comparison,Are Aiphanes and Cymbalaria both spiny plants?,no,No.,1.0,1.0,1.0,1.0
+cot_zero_shot,5a71224d5542994082a3e5c0,comparison,"Which university is located in San Antonio, Texas- Carnegie Mellon University or Trinity University?",Trinity University,Trinity University,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab414035542996a3a969f1c,comparison,Are both Skye Sweetnam and Spin Doctors considered American musicians?,no,No.,1.0,1.0,1.0,1.0
+cot_zero_shot,5a898b1455429946c8d6e944,comparison,What field of work do both Gerhard Thiele and Léopold Eyharts have in common?,ESA astronaut,ESA astronauts,0.0,0.5,0.5,0.5
+cot_zero_shot,5abbd9d15542993f40c73bea,bridge, Adrienne Maloof is an American businesswoman whose family name is of what descent?,Lebanese,Lebanese.,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8a37ea55429930ff3c0d0e,bridge,What rapper from Harlem appears on 12?,ASAP Ferg,ASAP Rocky,0.0,0.5,0.5,0.5
+cot_zero_shot,5abfa73c5542990832d3a185,bridge,where is the  public university that funds Florida Digital Newspaper Library located  ,"Jacksonville, Florida",University of Florida,0.0,0.4,0.3333333333333333,0.5
+cot_zero_shot,5ac138aa5542994ab5c67cc3,bridge,Where in Iowa's second largest city was an Ultimate Fighting Championship held?,Five Seasons Events Center,Five Seasons Events Center,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7af4565542992d025e6729,bridge,What Indian actress starred in a six part British drama miniseries called Guerrilla?,Freida Pinto,No Indian actress.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a7f3d0b55429934daa2fd36,bridge,Life Under Water starred which Canadian actress and singer?,Joanna Gleason,Not mentioned.,0.0,0.0,0.0,0.0
+cot_zero_shot,5add29a65542994ed6169ca3,bridge,Ricky Lyon worked with who on the fictional character of a popsicle stick with googly eyes?,Nickelodeon,Paul Christie,0.0,0.0,0.0,0.0
+cot_zero_shot,5a8f630d5542992414482aa3,bridge,What Manhattan college was Theodore Shapiro a professor emeritus at?,Weill Cornell Medicine,Weill Cornell Medical College,0.0,0.5714285714285715,0.5,0.6666666666666666
+cot_zero_shot,5a8f16a9554299458435d55a,bridge,Wyndham Lake Buena Vista is located across from a shopping complex opened in what year?,1975,1975,1.0,1.0,1.0,1.0
+cot_zero_shot,5ade68aa55429939a52fe8ac,bridge,Ishmael Muhammad is the assistant minister to which leader formerly known as Louis X?,Louis Farrakhan,Louis Farrakhan,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae7e9f65542994a481bbe11,bridge,"What is the birthdate of this American retired professional basketball player, who played point guard, and who had 13.1 assists per game with the Los Angeles Lakers?","August 14, 1959","August 14, 1959",1.0,1.0,1.0,1.0
+cot_zero_shot,5a8c4bd3554299585d9e364f,bridge,What is the seating capacity of the stadium that hosed the 12th edition of the UEFA Women's Championship?,"30,205",Not specified in provided passages,0.0,0.0,0.0,0.0
+cot_zero_shot,5a8f88465542997ba9cb32a3,bridge,"The actor that won the BAFTA for Best Actor in a Leading Role for his performance in ""Billy Elliot"" also starred with Devon Alan and Dermot Mulroney in what 2004 film? ",Undertow,Since there is no mention of a 2004 film involving Jamie Bell and Derm,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab90ec555429934fafe6e52,bridge,Battle of the Buffet contained a studs-up challenge by which retired Dutch footballer?,"Rutgerus Johannes Martinus ""Ruud"" van Nistelrooy",Ruud van Nistelrooy,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5ae1d6b6554299234fd04325,bridge,"Which rap duo includes a performer who starred in ""Sol Goode""?",The Wow,"Step 7: Since no direct connection is found, check if any of the names in the rap duos/groups are similar or could be confused with the names in",0.0,0.0,0.0,0.0
+cot_zero_shot,5a88dfad5542997e5c09a6c0,bridge,"Including this First Nations tribe located in Maine, how many are linked in a confederation?",five principal nations,5,0.0,0.0,0.0,0.0
+cot_zero_shot,5ac28b455542996773102577,bridge,"Corbin Bleu starred in the Disney Channel Original Movie ""Jump In"" in what year?",2007,2007,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7518db55429916b016425a,bridge,What North Dakota politician went to the college who's current president is Sabah Randhawa?,Patrick Hatlestad,Earl Strinden,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab879675542992aa3b8c8e7,bridge,"The Pineapple Bowl was replaced by which National Collegiate Athletic Association Football Bowl Subdivision (then known as Division I-A) college football bowl game played in Honolulu, Hawaii at Aloha Stadium?",Aloha Bowl,Aloha Bowl,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8f078f5542995b44241f30,bridge,"The 37th Air Army was equipped with what bomber whose NATO reporting name is ""Bear""?",The Tupolev Tu-95,Tupolev Tu-95,1.0,1.0,1.0,1.0
+cot_zero_shot,5ac31c4f554299741d48a200,comparison,"Which is a type of succulent, Hoya or Beschorneria?",Beschorneria,Beschorneria,1.0,1.0,1.0,1.0
+cot_zero_shot,5ac2a439554299657fa28ffd,bridge,"Which county in England did the new, in 2016, assistant coach of  Kolkata Knight Riders play ? ",Lancashire,No English county mentioned.,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab3b362554299233954ff8c,bridge,Kenwood is the home to what American politician who served as the 44th President of the United States?,Barack Hussein Obama II,Barack Obama,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5a8c4a3e554299585d9e3648,bridge,"What English rock band, formed in 1995 by Dominic Scott, performs the song ""Try Again""?",Keane,Keane,1.0,1.0,1.0,1.0
+cot_zero_shot,5adece9e55429975fa854fa3,bridge,Who owns the country format radio station based in Nelson County's Bardstown in Kentucky?,"Central Kentucky Broadcasting, Inc","Central Kentucky Broadcasting, Inc.",1.0,1.0,1.0,1.0
+cot_zero_shot,5ae553cc55429960a22e02b4,comparison,Were Pier Paolo Pasolini and Franco Rossi of the same nationality?,yes,Yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7c1d645542990527d55458,bridge,"The Beatles' 1964 US album ""Something New"" contains ""When I Get Home"", ""Slow Down"", and which classic song sung in German?",I Want to Hold Your Hand,I Want to Hold Your Hand (German version),0.0,0.8571428571428571,0.75,1.0
+cot_zero_shot,5abfd00f5542994516f454fe,bridge,The politician who is the U.S. Representative for Virginia's 9th congressional district and is a member of what is also known as the House Freedom Caucas is a member of which political party?,Republican Party,Republican,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5aded747554299728e26c7d6,comparison,FPT University and Cavite State University Rosario Campus are both what types of facilities?,university,"universities (one standalone private, one satellite campus of a state university).",0.0,0.18181818181818182,0.1,1.0
+cot_zero_shot,5ab9c8c155429970cfb8eba1,bridge,"A Monster Folk member and guitarist teamed up with what American singer songwriter to record the album ""The Coincidentalist""?",Howe Gelb,Howe Gelb,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae01d70554299603e4183ea,bridge,Martin Beck grew up 20 blocks from a neighborhood within what city of New York?,Niagara Falls,Niagara Falls,1.0,1.0,1.0,1.0
+cot_zero_shot,5a90602a55429933b8a20502,bridge,Lindsay Parker played the role of Carrie in a 1987 film based on a book by what author?,V. C. Andrews,V.C. Andrews,0.0,0.4,0.5,0.3333333333333333
+cot_zero_shot,5add89fa5542995b365fab43,bridge,Where was Royal Military Academy and Royal Air Force College based?,southwest of London,"Royal Military Academy Sandhurst (UK) - Camberley, Royal Military Academy (Belgium) - Brussels, Royal Air Force College - RAF Cranwell",0.0,0.0,0.0,0.0
+cot_zero_shot,5ab6669555429954757d3286,comparison,"Which beverage is sold in more countries, Schweppes or Lilt?",Schweppes,Schweppes.,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8700245542994775f6079c,bridge,Cameron Leslie operates the nightclub Fabric and then opened a 2nd nightclub under what name?,Matter,Matter,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab6c144554299710c8d1f4a,comparison,"In between Knut Hamsun and Marguerite Duras, who's film is ""Hiroshima mon amour""?",Marguerite Donnadieu,Alain Resnais,0.0,0.0,0.0,0.0
+cot_zero_shot,5adf362c5542992d7e9f92d1,bridge,Megan Amram was a staff writer for which Disney Channel show between 1997-2002?,A.N.T. Farm,No,0.0,0.0,0.0,0.0
+cot_zero_shot,5a87f17b5542994846c1ce01,bridge,What Australian actress played the lead role in the 2013 American film based on Isaac Marion's novel of the same name?,Teresa Mary Palmer,No Australian actress played the lead role in the 2013 American film based on Isaac Marion's novel.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a90c9375542995651fb51f1,comparison,Did George Lucas and Lewis Allen work in the same country?,yes,Yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5a9042285542990a984935d4,comparison,"Which was fought in Europe, the Battle of the Wilderness or the Meuse-Argonne Offensive?",Meuse-Argonne Offensive,Meuse-Argonne Offensive,1.0,1.0,1.0,1.0
+cot_zero_shot,5a7729a055429937353601fd,bridge,"Which woman was executed first, Karla Faye Tucker or Margie Velma Barfield?",Margie Velma Barfield,Margie Velma Barfield,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8469de5542996488c2e53d,bridge,Which NFL team did Doug Kingsriter and Fran Tarkenton spend the majority of their NFL careers with?,Minnesota Vikings,Minnesota Vikings,1.0,1.0,1.0,1.0
+cot_zero_shot,5ac3c373554299204fd21e3e,bridge,"What was the 1975 debut album of the author that wrote ""The Coral Sea""?","""Horses""",No relevant album by Patti Smith.,0.0,0.0,0.0,0.0
+cot_zero_shot,5ac1161f554299012d1db693,bridge,"After winning the Miss Montana pageant, Brittany Wiser represented Montana in which subsequent contest?",Miss America pageant,Miss USA.,0.0,0.4,0.5,0.3333333333333333
+cot_zero_shot,5a850f635542992a431d1ac6,comparison,Sara Teasdale Filsinger and Priscilla Denise Levertov poets are from which country?,American poet,United States.,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab55c0a5542992aa134a2c5,bridge,Henk Dijkhuize currently plays for the team whose stadium is what?,Eredivisie,Cannot be determined.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a85ee2d5542996432c5713a,comparison,Were Zora Neale Hurston and James Schuyler both known for their literary contributions to society?,yes,Yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5ac45c83554299076e296db2,bridge,Who is the director of the 2003 American action slasher film written by Damian Shannon and Mark Swift in which the fictional character Alice Johnson appears?,Ronny Yu,Ronny Yu,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae0bbd455429906c02dab0f,bridge,The Imperial Arcade opened in 1891 on the site now occupied by a shopping centre operated by what company?,Scentre Group,Westfield Group,0.0,0.5,0.5,0.5
+cot_zero_shot,5abab2e255429939ce03dd42,comparison,"Which plant can be found on more continents, Tillandsia or Lamarckia?",Tillandsia,Lamarckia,0.0,0.0,0.0,0.0
+cot_zero_shot,5a8a3d185542992d82986f07,bridge,"Getting Away with It was the first single by the English band Electronic, which included an English singer who was a founding member of both Joy Division and what other band? ",New Order,Step 9: The question might be interpreted as asking for the other band whose founding member was part of Electronic,0.0,0.0,0.0,0.0
+cot_zero_shot,5ac35525554299741d48a250,bridge,where was the English rock band who made the album Rank formed ,Manchester,"Manchester (commonly known formation city, though not confirmed in the provided passages).",0.0,0.16666666666666669,0.09090909090909091,1.0
+cot_zero_shot,5ab56fe4554299637185c59d,comparison,Are Hoonah Airport and Lubbock Preston Smith International Airport both located in the US?,yes,yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5a72c0e75542994cef4bc3f8,bridge,"What footballer, born March 16 1989, scored a goal in the 2015 FA Cup Final?",Theo Walcott,Theo Walcott,1.0,1.0,1.0,1.0
+cot_zero_shot,5a9042d95542995651fb50fe,comparison,What role with their bands do both Brandon Flowers and Petri Lindroos hold ?,lead singer,Lead vocalist,0.0,0.5,0.5,0.5
+cot_zero_shot,5ae4cabe55429960a22e01e6,bridge,Which one of Canada's three Maritime provinces is The Back Bay Formation  a geologic formation in,New Brunswick,New Brunswick,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae01fe4554299025d62a413,comparison,Are Stanka Gjurić and Stanley Kwan of the same nationality?,no,No,1.0,1.0,1.0,1.0
+cot_zero_shot,5a74faf45542993748c89774,comparison,Did Ivan Lendl or Lisa Raymond reach a high rank in singles tennis?,Ivan Lendl,Yes,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab95b4c55429970cfb8ea87,bridge,How many branches does the bank of which the New York Commercial Bank is a subsidiary have ?,225 branches,225,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5ae4c1cd5542995dadf243e4,bridge,A Tale of 2 Citiez was a song from the album released on what date?,"December 9, 2014",2014,0.0,0.5,1.0,0.3333333333333333
+cot_zero_shot,5ab976325542996be2020508,comparison,Do J. K. Rowling and Henri Bergson have the same nationality?,no,No,1.0,1.0,1.0,1.0
+cot_zero_shot,5adfe37255429942ec259b6b,bridge,"What Soviet-born Dutch-British physicist wrote a paper that described devices that contained just one, two, or three atomic layers?",Andre Konstantin Geim,Andre Geim,0.0,0.8,1.0,0.6666666666666666
+cot_zero_shot,5adcfdbe5542992c1e3a24e9,comparison,Are Patty Fendick and Eugenia Maniokova both tennis coaches?,no,No,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae6439a55429929b0807b15,bridge,"When was the American stand-up comedian who was a supporting cast in ""Who's the Caboose?"" born? ","April 4, 1964",None of the comedians listed in passages [2]–[9,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab6972c55429953192ad30d,bridge,When was the buiding built that housed the first pay-per-view promoted by Ring of Honor?,1906,1969 (estimated),0.0,0.0,0.0,0.0
+cot_zero_shot,5a8fcaba55429933b8a20461,bridge,William Moxon Cook wrote for the first South Australian newspaper which was first published in what year?,1836,1836,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8670165542994775f6075c,bridge,Chris Lilley was known for the mockmentary series about a 14-year-old Tongan boy produced by which company?,Princess Pictures,Princess Pictures,1.0,1.0,1.0,1.0
+cot_zero_shot,5adbf5ae55429947ff173869,comparison,"Which of these bands is American, Siouxsie and the Banshees or The Connells?",The Connells,Siouxsie and the Banshees are not American. (No information about The Connells),0.0,0.18181818181818182,0.1,1.0
+cot_zero_shot,5a7fa4405542994857a76799,bridge,"Colleen Barrett joined Southwest Airlines in 1978, after working as executive assistant to a man with what title at Southwest Airlines?","co-founder, Chairman Emeritus and former CEO",co-founder,0.0,0.2857142857142857,1.0,0.16666666666666666
+cot_zero_shot,5a90c9d45542995651fb51f6,bridge,"When was the party Bernard Rudolf ""Ben"" Bot  is in formed?",1977,Not mentioned in the provided passages.,0.0,0.0,0.0,0.0
+cot_zero_shot,5a90675955429916514e74ae,bridge,The Volkswagen New Compact Coupé uses how many distinct types of power to run?,uses two or more,2,0.0,0.0,0.0,0.0
+cot_zero_shot,5a72f6015542992359bc31eb,bridge,Who built the first Garden City Hotel that is situated across the street from Garden City Railroad?,A.T. Stewart,A.T. Stewart,1.0,1.0,1.0,1.0
+cot_zero_shot,5ade174b55429975fa854e32,comparison,Are Esquire and Penthouse magazines primarily touted as a men's magazine or a women's magazine?,men's magazine,Men's magazine,1.0,1.0,1.0,1.0
+cot_zero_shot,5a82670d5542995ce29dccf8,bridge,What was the politician's position that was in the biography Percy Jackson wrote?,Prime Minister,None (fictional Percy Jackson did not write a biography about a politician).,0.0,0.0,0.0,0.0
+cot_zero_shot,5add24d45542994734353877,bridge,Who was the first love interest for J. K. Rowling's orphan character who attends Hogwarts School of Witchcraft and Wizardry?,Cho Chang,No,0.0,0.0,0.0,0.0
+cot_zero_shot,5a90c0a055429916514e7556,bridge,Where is the place Norman Allen Adie moved to the United States to work at located in?,Rockefeller Center,"New York City, New York",0.0,0.0,0.0,0.0
+cot_zero_shot,5ade469c5542992fa25da722,comparison,What genre of film does Burden of Dreams and The Judge and the General fall under?,documentary film,documentary,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5ac4c1415542997ea680cab3,bridge,"TLC: Tables, Ladders & Chairs was an event that was held at the arena in what part of Dallas?",Victory Park,Downtown Dallas,0.0,0.0,0.0,0.0
+cot_zero_shot,5abbdb785542993f40c73bf4,comparison,Are Anaïs Lameche and Alex Turner both in the same line of work?,yes,Yes,1.0,1.0,1.0,1.0
+cot_zero_shot,5abefe945542993fe9a41dba,bridge,What organization does 1989 Western Michigan Broncos football team and Mid-American Conference have in common?,NCAA,Mid-American Conference (MAC),0.0,0.0,0.0,0.0
+cot_zero_shot,5ae805695542994a481bbe88,bridge,"What album features the song ""Somebody's Me"", by the singer known as the King of Latin Pop?",Insomniac,Insomniac,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae2fb5f5542991a06ce9917,bridge,How many cultural/linguistic divisions are there in the tribe of which Sacajawea was a member?,four,4,0.0,0.0,0.0,0.0
+cot_zero_shot,5ab302e4554299166977417a,bridge,"Which Russian physician originally proposed the death drive in her paper ""Destruction as the Cause of Coming into Being""?",Sabina Nikolayevna Spielrein,No Russian physician in the provided passages.,0.0,0.0,0.0,0.0
+cot_zero_shot,5abbddbb554299642a094b78,bridge,ARA Sarandí is the fourth and last ship of what class of warships built in Germany,MEKO 360H2 type,Almirante Brown class,0.0,0.0,0.0,0.0
+cot_zero_shot,5a7528fa55429916b016427b,comparison,"Who is older, John Fitzgerald or Andy Murray?",John Basil Fitzgerald,John Fitzgerald,0.0,0.8,1.0,0.6666666666666666
+cot_zero_shot,5abd431955429924427fcf55,bridge,"Frank Schaeffer, son of the late Edith Schaeffer, wrote which acclaimed novels? ","""Portofino"", ""Zermatt"", and ""Saving Grandma"".","Portofino, Zermatt, Saving Grandma",0.0,0.888888888888889,1.0,0.8
+cot_zero_shot,5ab23a7c55429970612095c8,bridge,What city in Pinellas County contains at least 145 historic buildings?,"Tarpon Springs, Florida",Tarpon Springs,0.0,0.8,1.0,0.6666666666666666
+cot_zero_shot,5ab9c795554299753720f867,comparison,Which group was formed first Hurricane No. 1 or DC Talk?,DC Talk,DC Talk,1.0,1.0,1.0,1.0
+cot_zero_shot,5abfa1dc5542993fe9a41e16,bridge,The 2010 Russian Super Cup was held at which 81000-seat Russian stadium?,Luzhniki Stadium,Luzhniki Stadium,1.0,1.0,1.0,1.0
+cot_zero_shot,5ae78f1a554299540e5a5607,bridge,Konnichiwa was launched in a broadcast that was streamed by the platform that was founded in what city in 2010?,London,No answer possible with provided passages,0.0,0.0,0.0,0.0
+cot_zero_shot,5a735afd55429901807dafe8,bridge,"The actor that played Louis Stevens in the Disney Channel series ""Even Stevens"" stars in what European two-part film?",Shia LaBeouf,No (no European two-part film mentioned),0.0,0.0,0.0,0.0
+cot_zero_shot,5ac4fdb955429924173fb540,comparison,Did Stevie Ray Vaughan or Hugh Cornwell have a longer mainstream career span?,Hugh Alan Cornwell,Hugh Cornwell,0.0,0.8,1.0,0.6666666666666666
+cot_zero_shot,5a847c91554299123d8c2268,bridge,What generation of a hybrid cat which is a cross between a serval and domestic cat is the first to be considered a domestic cat legally?,F5,F5,1.0,1.0,1.0,1.0
+cot_zero_shot,5ab834755542990e739ec872,bridge,Bob Scucci formerly worked at a casino located where?,"Las Vegas Strip in Winchester, Nevada",Stardust Resort and Casino,0.0,0.0,0.0,0.0
+cot_zero_shot,5ae82b5a5542997ec272773e,bridge,"Which winner of America's Best Dance Crew was formed in 2007 by Matthew ""Dumbo"" Nguyen?",Poreotics,Poreotix,0.0,0.0,0.0,0.0
+cot_zero_shot,5a76a59a5542993569682c72,bridge,"Who was the original executive producer of the children's television series, produced by Sesame Workshop and created by Joan Ganz Cooney and Lloyd Morrisett?",David Connell,David Connell,1.0,1.0,1.0,1.0
+cot_zero_shot,5adf388b5542993344016c41,bridge,"The Commonwealth of Australia and China are currently large trading partners as well as active members of the international forum for the governments and central bank governors from 20 major economies, known as what?",G20,G20,1.0,1.0,1.0,1.0
+cot_zero_shot,5a8abe845542996c9b8d5f6d,bridge,"Mike Dee is a former President of Fenway Sports Group, owner of which Premier League football team?",Liverpool,Liverpool Football Club,0.0,0.5,0.3333333333333333,1.0
+cot_zero_shot,5ae401545542996836b02c11,bridge,What was the record label on which Taylor Swift recorded her debut studio album with the producer who graduated from Lee University?,Big Machine Records,Big Machine Records,1.0,1.0,1.0,1.0
+cot_zero_shot,5abaaa1555429939ce03dd40,bridge,Who played three seasons of college basketball for Georgetown and was later given the Dave Gavitt Trophy?,Jeff Green,Jeff Green,1.0,1.0,1.0,1.0
+cot_zero_shot,5add4b575542997545bbbd1f,bridge,We Need a Little Christmas was first performed by what British-American-Irish actress whose career has spanned seven decades?,Dame Angela Brigid Lansbury,Angela Lansbury,0.0,0.6666666666666666,1.0,0.5
+cot_zero_shot,5ab7e5f65542995dae37e9e5,bridge,Jonas Černius was appointed to be Prime Minister of Lithuania by an official in which government office?,the President of Lithuania,Seimas,0.0,0.0,0.0,0.0
+cot_zero_shot,5a884a955542996e4f308936,bridge,"Where is the singer and songwriter who recorded a demo of ""Love the Way You Lie"" alongside Alex da Kid from?","Mazomanie, Wisconsin",Not specified in the provided passages.,0.0,0.0,0.0,0.0
+cot_few_shot,5ae16efe55429920d52343d3,bridge,Libra is a novel written by an American essayist whose works have covered the advent of what?,the digital age,the advent of the digital age,0.0,0.6666666666666666,0.5,1.0
+cot_few_shot,5a8d54c75542994ba4e3dc75,bridge,Where is the 181st Infantry Brigade's headquarters in Rock Island Arsenal located in the U.S?,Illinois,"Fort McCoy, Wisconsin",0.0,0.0,0.0,0.0
+cot_few_shot,5a85b86d5542994c784ddb63,bridge,Jamie Bell stars a 2008 American science fiction action film that is loosely based a 1992 novel written by whom? ,Steven Gould,Steven Gould,1.0,1.0,1.0,1.0
+cot_few_shot,5ab588e75542992aa134a351,comparison,"Which genus is in the Zingiberaceae family, Curcuma or Alopecurus?",Curcuma,Curcuma,1.0,1.0,1.0,1.0
+cot_few_shot,5a8975a4554299515336130d,comparison,Were Walter Lippmann and H. P. Lovecraft both authors?,yes,Yes,1.0,1.0,1.0,1.0
+cot_few_shot,5a7215c255429971e9dc9252,comparison,"Which filmmaker is not German, David Gordon Green or Detlev Buck?",David Gordon Green,David Gordon Green,1.0,1.0,1.0,1.0
+cot_few_shot,5ab5c2ec554299494045f058,bridge,"According to the Blackfeet, where is the most sacred part of Glacier National Park located?",eastern border of Glacier National Park and the Blackfeet Indian Reservation,Two Medicine,0.0,0.0,0.0,0.0
+cot_few_shot,5ac03c24554299294b218f5c,bridge,"When was the magazine which has Lisa Pin-Up ranked number 54, launched as a mass-market print publication?",1994,1994,1.0,1.0,1.0,1.0
+cot_few_shot,5abbe3d255429931dba145cb,comparison,Both The Wachowskis and Frank McDonald work in which industry?,film,film,1.0,1.0,1.0,1.0
+cot_few_shot,5adf3a195542995534e8c76e,comparison,Are Lucia di Lammermoor and The Bartered Bride both comic operas?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5ab8308a5542992aa3b8c8ad,bridge,"Which song writer do Taylor Swift songs ""State of Grace"" and ""I Knew You Were Trouble"" have in common?",Taylor Swift,None,0.0,0.0,0.0,0.0
+cot_few_shot,5a85f2125542991dd0999ed0,bridge,"The ""thingstead"" for Hautgating was located in what city and country?","Vestfold, Norway","Tønsberg, Norway",0.0,0.5,0.5,0.5
+cot_few_shot,5ae7295b5542995703ce8bdc,bridge,The MG EX-E was inspired by a car sold mostly in what country?,Italy,Italy,1.0,1.0,1.0,1.0
+cot_few_shot,5ab3e737554299753aec59e1,comparison,Were Fred Schneider and Thomas Anders bassists?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5a7c27175542990527d55464,comparison,Richard Gasquet and Andrea Hlaváčková were both born in the summer of 1986. Which tennis player is older?,Richard Gasquet,Richard Gasquet,1.0,1.0,1.0,1.0
+cot_few_shot,5ae750df5542997b22f6a6bf,bridge,"Which state was the composer, who wrote the music and lyrics to ""Around the World,"" born?",Indiana,Indiana,1.0,1.0,1.0,1.0
+cot_few_shot,5adc43cf55429944faac24a4,bridge,What teams merged to form the team that loaned Mikael Anderson to Vendsyssel FF ?,"""Ikast FS"" (which also includes tennis, badminton and handball clubs) and ""Herning Fremad""",Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5a812fce55429926c1cdad02,bridge,The first person to interpret Relational quantum mechanics has worked in what countries? ,"Italy, the United States and since 2000, in France","Italy, France",0.0,0.4,1.0,0.25
+cot_few_shot,5a7412775542993a88ae2efa,bridge,"Who did Father Con Scollen evangelized that had traces of their descent to Indigenous peoples of the Americas and French, English, and Scottish?",Métis,Métis,1.0,1.0,1.0,1.0
+cot_few_shot,5a83736a554299123d8c2130,bridge,"This character appeared in comics published by Marvel, one of his adversaries were Flag-Smasher and was created by Rob Liefeld. Who was the other creatore of this character?",Fabian Nicieza,Fabian Nicieza,1.0,1.0,1.0,1.0
+cot_few_shot,5a7f55d05542992097ad2f21,bridge,"In addition to the 1988 American comedy-fantasy film directed by Tim Burton, what other film is Glenn Shadix known for?",The Nightmare Before Christmas,The Nightmare Before Christmas,1.0,1.0,1.0,1.0
+cot_few_shot,5a87a4045542994846c1cdbc,bridge,"In which 2013 American heist thriller film directed by Louis Leterrier did this two-time Academy Award nominee of the television sitcom ""Cheers"" appear?",Now You See Me,Now You See Me,1.0,1.0,1.0,1.0
+cot_few_shot,5ae07f6155429906c02daad6,bridge,What is the nationality of the person who Space Art opened for in 1981?,French,French,1.0,1.0,1.0,1.0
+cot_few_shot,5ae129e1554299422ee99616,comparison,Which has more acts: Die Walküre or Cendrillon?,Cendrillon,Neither (they have the same number of acts),0.0,0.0,0.0,0.0
+cot_few_shot,5ae225aa554299234fd043f4,bridge,Lee Min-ho stared in his first leading film role in 2015 in a film which was set in which part of Seoul? ,Gangnam district,Gangnam,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5abf66265542997ec76fd3f1,bridge,The timeline of the Casey Anthony case chronicles the events surrounding the death of a baby born in which year ?,2005,2005,1.0,1.0,1.0,1.0
+cot_few_shot,5ae792f15542997b22f6a7b0,bridge,Top 5 Restaurants is a television series presented in part by which Food Network personality?,Sunny Anderson,Sunny Anderson and Geoffrey Zakarian,0.0,0.5714285714285715,0.4,1.0
+cot_few_shot,5ab8f15f5542991b5579f070,comparison,"Which singer is from the US, Paul Meany or Floor Jansen?",Paul Meany,Paul Meany,1.0,1.0,1.0,1.0
+cot_few_shot,5a8b0eb555429949d91db490,comparison,Do Il mondo della luna and Dalibor both have connections to German opera?,yes,No,0.0,0.0,0.0,0.0
+cot_few_shot,5ab83ec055429919ba4e2283,comparison,Do Allagoptera and Agathis both produce conifers?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5ae0c77f55429906c02dab45,bridge,Which Becca album features a guest appearance by a Ghanaian traditional musician known for his unique style of music alongside the kologo?,"""Time 4 Me""",No,0.0,0.0,0.0,0.0
+cot_few_shot,5ac513d05542994611c8b36d,bridge,What sport does Phil Mahre and Mikaela Shiffrin participate in?,alpine ski racer,alpine skiing,0.0,0.4,0.5,0.3333333333333333
+cot_few_shot,5adc50cd5542996e685252ff,comparison,In which country are Veliefendi Race Course and Çırağan Palace?,Turkey,Turkey,1.0,1.0,1.0,1.0
+cot_few_shot,5abdb21255429965af743dd5,bridge,Frank Monte was a member of what criminal organization?,Philadelphia Mafia,Philadelphia crime family,0.0,0.4,0.3333333333333333,0.5
+cot_few_shot,5ab506b655429942dd415fd3,bridge,Singwango Secondary School had a sister school in a census-designated place in the town of North Hempstead in what county of New York?,Nassau County,Nassau,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5a7bc4f855429927d897c03c,bridge,What was the original purpose of the Naval air station where the VMA-322 was based?,Navy blimp base,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5ade0f7f5542997545bbbe38,bridge,Out of which gym did Angela Rivera-Parr's husband fight?,"Boonchu Gym in Gold Coast, Queensland",Boonchu Gym,0.0,0.5,1.0,0.3333333333333333
+cot_few_shot,5ae601075542992663a4f239,bridge,Who was the previous king to the king that married Boedil Thurgotsdatter?,Olaf I Hunger,Olaf I Hunger,1.0,1.0,1.0,1.0
+cot_few_shot,5adf8aea5542993344016ce9,bridge,In what year was the woman whose former chief of staff was Rachel Noerdlinger born?,1954,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5a8f6cc25542997ba9cb3254,bridge,What Israeli football forward participated in the ninth FIFA World Cup?,Rachamim Talbi,No information available,0.0,0.0,0.0,0.0
+cot_few_shot,5ae33d765542992e3233c32c,bridge,What kind of instrument was played by the artist who's music was finally released by Rendezvous music post 2008?,bass guitar,saxophone,0.0,0.0,0.0,0.0
+cot_few_shot,5a805306554299485f5985c2,bridge,"Ora Blanchard House, is located in what village that is part of Eustis, Maine?",Stratton,Stratton,1.0,1.0,1.0,1.0
+cot_few_shot,5a721f3d55429971e9dc929a,comparison,Was the film Zokkomon or the novel The Wind in the Willows published or produced earliest?,The Wind in the Willows,The Wind in the Willows,1.0,1.0,1.0,1.0
+cot_few_shot,5ac266d555429963665199a4,comparison,"What game can have more players, Ouija or Onyx?",Ouija,Ouija,1.0,1.0,1.0,1.0
+cot_few_shot,5ab76c145542993667793fdb,bridge,What program was Wernher von Braun credited with inventing and did Helmut Gröttrup help in managing? ,V-2 rocket program,"V-2 rocket, V-2 rocket program",0.0,0.7499999999999999,0.6,1.0
+cot_few_shot,5ae393385542994393b9e70d,bridge,What is the main opposition party to the President of Nigeria?,All Progressive Congress (APC),People's Democratic Party,0.0,0.0,0.0,0.0
+cot_few_shot,5ab74945554299110f219af7,comparison,Are both Jerome Robbins and K-Michel Parandi an American filmmaker?,yes,No,0.0,0.0,0.0,0.0
+cot_few_shot,5adcc8ca5542990d50227d1a,bridge,"The author of the 2009 novel ""Fame"" is noted for his best work titled what?","""Die Vermessung der Welt"" (translated into English by Carol Brown Janeway as ""Measuring the World"", 2006)",No definitive answer (not enough information in the passages),0.0,0.0,0.0,0.0
+cot_few_shot,5ab41c945542996a3a969f46,comparison,"Which movie, The Super Snail Adventure and Cloudy with a Chance of Meatballs, was based on a children's book?",Cloudy with a Chance of Meatballs,Cloudy with a Chance of Meatballs,1.0,1.0,1.0,1.0
+cot_few_shot,5ab60f9c554299637185c65b,bridge,What is the area of the shipyard in which Last Gaga's ArtRave was held ?,over 200 acre .,Brooklyn Navy Yard,0.0,0.0,0.0,0.0
+cot_few_shot,5a84a3935542997175ce1f03,bridge,What is the population of the largest town on Kaua' i?,"10,699","6,455",0.0,0.0,0.0,0.0
+cot_few_shot,5ae1554855429901ffe4ae68,bridge,Kevin Smith was a member of a team that defeated what American Football Conference champions?,New England Patriots,New England Patriots,1.0,1.0,1.0,1.0
+cot_few_shot,5a8727985542991e771816f6,bridge,Which English actor known for typecast roles in horror films stars in Flaming Fury?,Boris Karloff,No,0.0,0.0,0.0,0.0
+cot_few_shot,5a85ffdf5542994775f606ec,bridge,What political affiliation of the president whose favorite painter was Porfirio Salinas?,Democrat,Democratic,0.0,0.0,0.0,0.0
+cot_few_shot,5a8a433d55429930ff3c0d36,comparison,"Which drink was introduced first, Mist Twst or Monster Energy?",Monster Energy,Monster Energy,1.0,1.0,1.0,1.0
+cot_few_shot,5a72b82c5542994cef4bc3de,comparison,A Death in the Afternoon and an Agua de Valencia both share what ingredient?,Champagne,champagne,1.0,1.0,1.0,1.0
+cot_few_shot,5ab94e91554299743d22eaf0,bridge,How old is the currently active shield volcano located in the Kaʻ ū Desert?,"between 300,000 and 600,000 years","300,000–600,000 years old",0.0,0.25,0.3333333333333333,0.2
+cot_few_shot,5a7e134c5542995ed0d16683,bridge,When was the football player that beat John Alder in the 2010 congressional election born?,"November 27, 1973",Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5ae6658a5542992ae0d16324,bridge,Who directed the 1988 film in which the exterior of the abandoned W.S. Kelly gas station and general store in Cogar can be seen?,Barry Levinson,Cannot determine,0.0,0.0,0.0,0.0
+cot_few_shot,5a71838f5542994082a3e860,comparison,Does Sal's Pizza or Pie Five have location in the southern United States? ,Pie Five,Pie Five,1.0,1.0,1.0,1.0
+cot_few_shot,5ab2f4905542991669774153,bridge,Who wrote Doomquest which establishes Doctor Doom as a member of his rogues gallery?,David Michelinie and Bob Layton,David Michelinie and Bob Layton,1.0,1.0,1.0,1.0
+cot_few_shot,5ae77e2a5542997b22f6a79a,bridge,The cheap gold jewelry in which a Cockney Wanker wears is manufactured by a catalog retailer that is a subsidiary of which company?,Sainsbury's,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5ae1f14f554299492dc91bb4,bridge,Bob Acres is a character from a play by a satirist who passed away in which year ?,1816,"1816 *(based on external knowledge, not Wikipedia passages)*",0.0,0.2222222222222222,0.125,1.0
+cot_few_shot,5a8329995542990548d0b1b2,bridge,What posthumous collection of essays by William Gaddis was published at the same time as Gaddis's last novel ublished posthumously in 2002 by Viking?,The Rush for Second Place,*The Rush for Second Place*,1.0,1.0,1.0,1.0
+cot_few_shot,5ab3d9ec55429969a97a81d4,bridge,"No team has won a championship since the Redskins at a Superbowl, at this superbowl what was the final score?",score of 37–24,27–17,0.0,0.0,0.0,0.0
+cot_few_shot,5a89e8ae5542992e4fca8471,bridge,Melatonin MAgik is an album by an artist born in what year?,1974,Cannot be determined,0.0,0.0,0.0,0.0
+cot_few_shot,5a803bc55542996402f6a48f,bridge,What was the original French title of the book by philosopher Henry Bergson which is based on a hypothetical explanation for evolution and development of organisms?,L'Évolution créatrice,L'Évolution créatrice,1.0,1.0,1.0,1.0
+cot_few_shot,5a8c5d2f5542995e66a475d3,bridge,What is the average weekly attendance at the church founded by the author of The Purpose Driven Life ?,"over 20,000","20,000+",0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5ac28ed25542992f1f2b3902,comparison,"Which media and animation company do ""Cars"" and ""The Little Mermaid"" have in common?",Disney,Disney/Pixar,0.0,0.0,0.0,0.0
+cot_few_shot,5a8b437555429949d91db51a,bridge,"The 14th Golden Melody Awards was pushed back to August 2, 2003 from the original May date due to what viral respiratory disease of zoonotic origin caused by coronavirus?",SARS,Severe acute respiratory syndrome (SARS),0.0,0.33333333333333337,0.2,1.0
+cot_few_shot,5a7c666f554299683c1c62f8,bridge,"The song ""Living Better Now"" is by Eric Marlon Bishop also know as who?",Jamie Foxx,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5a7cfcd455429907fabef08f,comparison,"Who is more popular in mainland Europe, LaFee or The Smiths?",LaFee,LaFee,1.0,1.0,1.0,1.0
+cot_few_shot,5a74848855429974ef308c17,bridge,Which cartridge did John Browning design that has a rim that is the same in diameter as the .50 GI?,.45 ACP,.45 ACP,1.0,1.0,1.0,1.0
+cot_few_shot,5a8b1bdc5542997f31a41c6f,comparison,Was Candlebox formed before Chris Cornell founded Temple of the Dog?,yes,No,0.0,0.0,0.0,0.0
+cot_few_shot,5ae645d25542992663a4f280,bridge,"What two stars shared the screen with Andrew Keegan in the 2001 adaptation of William Shakespeare's ""Othello""?",Mekhi Phifer and Josh Hartnett,"Mekhi Phifer, Josh Hartnett",0.0,0.888888888888889,1.0,0.8
+cot_few_shot,5a7a42d65542994f819ef19c,comparison,"Who is older, Tanya Seghatchian or Alexis Ohanian?",Seghatchian,Tanya Seghatchian,0.0,0.6666666666666666,0.5,1.0
+cot_few_shot,5ac028855542997d642959d3,bridge,What was the founding member of The Football League that Willie Almond played for?,Accrington,Accrington,1.0,1.0,1.0,1.0
+cot_few_shot,5a8b846c55429971feec472f,comparison,Is Jean Cocteau's full name longer than Tim Robbins' full name?,yes,Yes,1.0,1.0,1.0,1.0
+cot_few_shot,5ab433dc554299753aec5a68,comparison,Ultra Vivid Scene and Warpaint are bands in what genre?,rock,"Alternative rock (Ultra Vivid Scene), Indie rock (Warpaint)",0.0,0.2222222222222222,0.125,1.0
+cot_few_shot,5ae269eb5542992decbdccf4,comparison,Are both Brassocattleya and Buckinghamia orchids?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5a7db9b95542990b8f503a45,bridge,Who starred in Rough Magic that wasborn 7 April 1964?,Russell Crowe,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5a82b0bc55429966c78a6a7d,bridge,Which American singer stars in the 2008 sports comedy Semi-Pro,André Lauren Benjamin,André 3000,0.0,0.4,0.5,0.3333333333333333
+cot_few_shot,5a74f6355542993748c89757,comparison,"Who is older, Phil Collins or Brett Scallions?",Philip David Charles Collins,Phil Collins,0.0,0.3333333333333333,0.5,0.25
+cot_few_shot,5add98735542990dbb2f7e81,comparison,Do Robert Plant and Brandon Flowers have the same nationality ?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5ae477165542995ad6573d47,bridge,What is the accreditation body for the university where Ellis Cashmore taught before 1993?,Southern Association of Colleges and Schools,Hong Kong Council for Accreditation of Academic and Vocational Qualifications (HKCAAVQ),0.0,0.23529411764705885,0.18181818181818182,0.3333333333333333
+cot_few_shot,5a713c3c5542994082a3e6c2,bridge,Greek philosopher Aspasius would later be joined by medieval Christian scholars contributing to what massof literature?,Commentaries on Aristotle,Commentaries on Aristotle,1.0,1.0,1.0,1.0
+cot_few_shot,5ade0b785542990dbb2f7f34,bridge,What is the currency code for the prize for the Gwen Harwood Poetry Prize?,AUD,AUD,1.0,1.0,1.0,1.0
+cot_few_shot,5ab4839b5542990594ba9c43,bridge,"During the 2017-18 season, the Denver Nuggets appointed which former player to general manager?",Artūras Karnišovas,Artūras Karnišovas,1.0,1.0,1.0,1.0
+cot_few_shot,5a8f5258554299458435d5b0,bridge,With which western series is the star of The Last of the Vikings associated ? ,The High Chaparral,Not mentioned in provided passages,0.0,0.0,0.0,0.0
+cot_few_shot,5ae0706b55429945ae959353,bridge,What do both The Man and Raymond Briggs have in comman?,graphic novel,creator,0.0,0.0,0.0,0.0
+cot_few_shot,5ae1de865542997283cd22b2,bridge,"What American football coach once took over for Mike Cavan, and now coaches the Panthers?",Phil Bennett,Ron Rivera,0.0,0.0,0.0,0.0
+cot_few_shot,5ab3b38e554299753aec59b6,bridge,Hayuya was a chief from a group that was found in what general location on Earth?,Western Hemisphere,Caribbean,0.0,0.0,0.0,0.0
+cot_few_shot,5ab97efe55429970cfb8eb26,bridge,Who was the Pakistani People's Party founder died at the age of 87 via execution?,Zulfikar Ali Bhutto,No,0.0,0.0,0.0,0.0
+cot_few_shot,5abdbdaa5542993f32c2a03f,comparison,Are Aiphanes and Cymbalaria both spiny plants?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5a71224d5542994082a3e5c0,comparison,"Which university is located in San Antonio, Texas- Carnegie Mellon University or Trinity University?",Trinity University,Trinity University,1.0,1.0,1.0,1.0
+cot_few_shot,5ab414035542996a3a969f1c,comparison,Are both Skye Sweetnam and Spin Doctors considered American musicians?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5a898b1455429946c8d6e944,comparison,What field of work do both Gerhard Thiele and Léopold Eyharts have in common?,ESA astronaut,Astronauts/space exploration,0.0,0.0,0.0,0.0
+cot_few_shot,5abbd9d15542993f40c73bea,bridge, Adrienne Maloof is an American businesswoman whose family name is of what descent?,Lebanese,Lebanese,1.0,1.0,1.0,1.0
+cot_few_shot,5a8a37ea55429930ff3c0d0e,bridge,What rapper from Harlem appears on 12?,ASAP Ferg,ASAP Rocky,0.0,0.5,0.5,0.5
+cot_few_shot,5abfa73c5542990832d3a185,bridge,where is the  public university that funds Florida Digital Newspaper Library located  ,"Jacksonville, Florida","University of Florida, Gainesville",0.0,0.3333333333333333,0.25,0.5
+cot_few_shot,5ac138aa5542994ab5c67cc3,bridge,Where in Iowa's second largest city was an Ultimate Fighting Championship held?,Five Seasons Events Center,Five Seasons Events Center,1.0,1.0,1.0,1.0
+cot_few_shot,5a7af4565542992d025e6729,bridge,What Indian actress starred in a six part British drama miniseries called Guerrilla?,Freida Pinto,No Indian actress,0.0,0.0,0.0,0.0
+cot_few_shot,5a7f3d0b55429934daa2fd36,bridge,Life Under Water starred which Canadian actress and singer?,Joanna Gleason,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5add29a65542994ed6169ca3,bridge,Ricky Lyon worked with who on the fictional character of a popsicle stick with googly eyes?,Nickelodeon,Paul Christie,0.0,0.0,0.0,0.0
+cot_few_shot,5a8f630d5542992414482aa3,bridge,What Manhattan college was Theodore Shapiro a professor emeritus at?,Weill Cornell Medicine,Weill Cornell Medical College,0.0,0.5714285714285715,0.5,0.6666666666666666
+cot_few_shot,5a8f16a9554299458435d55a,bridge,Wyndham Lake Buena Vista is located across from a shopping complex opened in what year?,1975,1975,1.0,1.0,1.0,1.0
+cot_few_shot,5ade68aa55429939a52fe8ac,bridge,Ishmael Muhammad is the assistant minister to which leader formerly known as Louis X?,Louis Farrakhan,Louis Farrakhan,1.0,1.0,1.0,1.0
+cot_few_shot,5ae7e9f65542994a481bbe11,bridge,"What is the birthdate of this American retired professional basketball player, who played point guard, and who had 13.1 assists per game with the Los Angeles Lakers?","August 14, 1959","August 14, 1959",1.0,1.0,1.0,1.0
+cot_few_shot,5a8c4bd3554299585d9e364f,bridge,What is the seating capacity of the stadium that hosed the 12th edition of the UEFA Women's Championship?,"30,205",Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5a8f88465542997ba9cb32a3,bridge,"The actor that won the BAFTA for Best Actor in a Leading Role for his performance in ""Billy Elliot"" also starred with Devon Alan and Dermot Mulroney in what 2004 film? ",Undertow,"11. Re-examining the question, it is likely a misinterpretation. The only 2004",0.0,0.0,0.0,0.0
+cot_few_shot,5ab90ec555429934fafe6e52,bridge,Battle of the Buffet contained a studs-up challenge by which retired Dutch footballer?,"Rutgerus Johannes Martinus ""Ruud"" van Nistelrooy",Ruud van Nistelrooy,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5ae1d6b6554299234fd04325,bridge,"Which rap duo includes a performer who starred in ""Sol Goode""?",The Wow,No,0.0,0.0,0.0,0.0
+cot_few_shot,5a88dfad5542997e5c09a6c0,bridge,"Including this First Nations tribe located in Maine, how many are linked in a confederation?",five principal nations,5,0.0,0.0,0.0,0.0
+cot_few_shot,5ac28b455542996773102577,bridge,"Corbin Bleu starred in the Disney Channel Original Movie ""Jump In"" in what year?",2007,2007,1.0,1.0,1.0,1.0
+cot_few_shot,5a7518db55429916b016425a,bridge,What North Dakota politician went to the college who's current president is Sabah Randhawa?,Patrick Hatlestad,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5ab879675542992aa3b8c8e7,bridge,"The Pineapple Bowl was replaced by which National Collegiate Athletic Association Football Bowl Subdivision (then known as Division I-A) college football bowl game played in Honolulu, Hawaii at Aloha Stadium?",Aloha Bowl,Aloha Bowl,1.0,1.0,1.0,1.0
+cot_few_shot,5a8f078f5542995b44241f30,bridge,"The 37th Air Army was equipped with what bomber whose NATO reporting name is ""Bear""?",The Tupolev Tu-95,Tupolev Tu-95,1.0,1.0,1.0,1.0
+cot_few_shot,5ac31c4f554299741d48a200,comparison,"Which is a type of succulent, Hoya or Beschorneria?",Beschorneria,Beschorneria,1.0,1.0,1.0,1.0
+cot_few_shot,5ac2a439554299657fa28ffd,bridge,"Which county in England did the new, in 2016, assistant coach of  Kolkata Knight Riders play ? ",Lancashire,Not enough information,0.0,0.0,0.0,0.0
+cot_few_shot,5ab3b362554299233954ff8c,bridge,Kenwood is the home to what American politician who served as the 44th President of the United States?,Barack Hussein Obama II,Barack Obama,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5a8c4a3e554299585d9e3648,bridge,"What English rock band, formed in 1995 by Dominic Scott, performs the song ""Try Again""?",Keane,Keane,1.0,1.0,1.0,1.0
+cot_few_shot,5adece9e55429975fa854fa3,bridge,Who owns the country format radio station based in Nelson County's Bardstown in Kentucky?,"Central Kentucky Broadcasting, Inc","Central Kentucky Broadcasting, Inc.",1.0,1.0,1.0,1.0
+cot_few_shot,5ae553cc55429960a22e02b4,comparison,Were Pier Paolo Pasolini and Franco Rossi of the same nationality?,yes,yes,1.0,1.0,1.0,1.0
+cot_few_shot,5a7c1d645542990527d55458,bridge,"The Beatles' 1964 US album ""Something New"" contains ""When I Get Home"", ""Slow Down"", and which classic song sung in German?",I Want to Hold Your Hand,"German-language version of ""I Want to Hold Your Hand""",0.0,0.8,0.6666666666666666,1.0
+cot_few_shot,5abfd00f5542994516f454fe,bridge,The politician who is the U.S. Representative for Virginia's 9th congressional district and is a member of what is also known as the House Freedom Caucas is a member of which political party?,Republican Party,Republican Party,1.0,1.0,1.0,1.0
+cot_few_shot,5aded747554299728e26c7d6,comparison,FPT University and Cavite State University Rosario Campus are both what types of facilities?,university,university and campus,0.0,0.5,0.3333333333333333,1.0
+cot_few_shot,5ab9c8c155429970cfb8eba1,bridge,"A Monster Folk member and guitarist teamed up with what American singer songwriter to record the album ""The Coincidentalist""?",Howe Gelb,Howe Gelb,1.0,1.0,1.0,1.0
+cot_few_shot,5ae01d70554299603e4183ea,bridge,Martin Beck grew up 20 blocks from a neighborhood within what city of New York?,Niagara Falls,Niagara Falls,1.0,1.0,1.0,1.0
+cot_few_shot,5a90602a55429933b8a20502,bridge,Lindsay Parker played the role of Carrie in a 1987 film based on a book by what author?,V. C. Andrews,V.C. Andrews,0.0,0.4,0.5,0.3333333333333333
+cot_few_shot,5add89fa5542995b365fab43,bridge,Where was Royal Military Academy and Royal Air Force College based?,southwest of London,"Royal Military Academy Sandhurst (Camberley), Royal Air Force College Cranwell",0.0,0.0,0.0,0.0
+cot_few_shot,5ab6669555429954757d3286,comparison,"Which beverage is sold in more countries, Schweppes or Lilt?",Schweppes,Schweppes,1.0,1.0,1.0,1.0
+cot_few_shot,5a8700245542994775f6079c,bridge,Cameron Leslie operates the nightclub Fabric and then opened a 2nd nightclub under what name?,Matter,Matter,1.0,1.0,1.0,1.0
+cot_few_shot,5ab6c144554299710c8d1f4a,comparison,"In between Knut Hamsun and Marguerite Duras, who's film is ""Hiroshima mon amour""?",Marguerite Donnadieu,Marguerite Duras,0.0,0.5,0.5,0.5
+cot_few_shot,5adf362c5542992d7e9f92d1,bridge,Megan Amram was a staff writer for which Disney Channel show between 1997-2002?,A.N.T. Farm,Not mentioned,0.0,0.0,0.0,0.0
+cot_few_shot,5a87f17b5542994846c1ce01,bridge,What Australian actress played the lead role in the 2013 American film based on Isaac Marion's novel of the same name?,Teresa Mary Palmer,no,0.0,0.0,0.0,0.0
+cot_few_shot,5a90c9375542995651fb51f1,comparison,Did George Lucas and Lewis Allen work in the same country?,yes,yes,1.0,1.0,1.0,1.0
+cot_few_shot,5a9042285542990a984935d4,comparison,"Which was fought in Europe, the Battle of the Wilderness or the Meuse-Argonne Offensive?",Meuse-Argonne Offensive,Meuse-Argonne Offensive,1.0,1.0,1.0,1.0
+cot_few_shot,5a7729a055429937353601fd,bridge,"Which woman was executed first, Karla Faye Tucker or Margie Velma Barfield?",Margie Velma Barfield,Margie Velma Barfield,1.0,1.0,1.0,1.0
+cot_few_shot,5a8469de5542996488c2e53d,bridge,Which NFL team did Doug Kingsriter and Fran Tarkenton spend the majority of their NFL careers with?,Minnesota Vikings,Minnesota Vikings,1.0,1.0,1.0,1.0
+cot_few_shot,5ac3c373554299204fd21e3e,bridge,"What was the 1975 debut album of the author that wrote ""The Coral Sea""?","""Horses""",Horses,1.0,1.0,1.0,1.0
+cot_few_shot,5ac1161f554299012d1db693,bridge,"After winning the Miss Montana pageant, Brittany Wiser represented Montana in which subsequent contest?",Miss America pageant,Miss USA,0.0,0.4,0.5,0.3333333333333333
+cot_few_shot,5a850f635542992a431d1ac6,comparison,Sara Teasdale Filsinger and Priscilla Denise Levertov poets are from which country?,American poet,United States,0.0,0.0,0.0,0.0
+cot_few_shot,5ab55c0a5542992aa134a2c5,bridge,Henk Dijkhuize currently plays for the team whose stadium is what?,Eredivisie,Parkstad Limburg Stadion,0.0,0.0,0.0,0.0
+cot_few_shot,5a85ee2d5542996432c5713a,comparison,Were Zora Neale Hurston and James Schuyler both known for their literary contributions to society?,yes,Yes,1.0,1.0,1.0,1.0
+cot_few_shot,5ac45c83554299076e296db2,bridge,Who is the director of the 2003 American action slasher film written by Damian Shannon and Mark Swift in which the fictional character Alice Johnson appears?,Ronny Yu,Ronny Yu,1.0,1.0,1.0,1.0
+cot_few_shot,5ae0bbd455429906c02dab0f,bridge,The Imperial Arcade opened in 1891 on the site now occupied by a shopping centre operated by what company?,Scentre Group,Westfield Sydney,0.0,0.0,0.0,0.0
+cot_few_shot,5abab2e255429939ce03dd42,comparison,"Which plant can be found on more continents, Tillandsia or Lamarckia?",Tillandsia,"- However, the question is about which plant can be found on more continents. Since both are found on two continents, neither",0.0,0.0,0.0,0.0
+cot_few_shot,5a8a3d185542992d82986f07,bridge,"Getting Away with It was the first single by the English band Electronic, which included an English singer who was a founding member of both Joy Division and what other band? ",New Order,New Order,1.0,1.0,1.0,1.0
+cot_few_shot,5ac35525554299741d48a250,bridge,where was the English rock band who made the album Rank formed ,Manchester,"Manchester, England",0.0,0.6666666666666666,0.5,1.0
+cot_few_shot,5ab56fe4554299637185c59d,comparison,Are Hoonah Airport and Lubbock Preston Smith International Airport both located in the US?,yes,yes,1.0,1.0,1.0,1.0
+cot_few_shot,5a72c0e75542994cef4bc3f8,bridge,"What footballer, born March 16 1989, scored a goal in the 2015 FA Cup Final?",Theo Walcott,"No player born March 16, 1989 scored in the 2015 FA Cup Final.",0.0,0.0,0.0,0.0
+cot_few_shot,5a9042d95542995651fb50fe,comparison,What role with their bands do both Brandon Flowers and Petri Lindroos hold ?,lead singer,Lead vocalist,0.0,0.5,0.5,0.5
+cot_few_shot,5ae4cabe55429960a22e01e6,bridge,Which one of Canada's three Maritime provinces is The Back Bay Formation  a geologic formation in,New Brunswick,New Brunswick,1.0,1.0,1.0,1.0
+cot_few_shot,5ae01fe4554299025d62a413,comparison,Are Stanka Gjurić and Stanley Kwan of the same nationality?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5a74faf45542993748c89774,comparison,Did Ivan Lendl or Lisa Raymond reach a high rank in singles tennis?,Ivan Lendl,Yes,0.0,0.0,0.0,0.0
+cot_few_shot,5ab95b4c55429970cfb8ea87,bridge,How many branches does the bank of which the New York Commercial Bank is a subsidiary have ?,225 branches,225,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5ae4c1cd5542995dadf243e4,bridge,A Tale of 2 Citiez was a song from the album released on what date?,"December 9, 2014",(No sufficient information),0.0,0.0,0.0,0.0
+cot_few_shot,5ab976325542996be2020508,comparison,Do J. K. Rowling and Henri Bergson have the same nationality?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5adfe37255429942ec259b6b,bridge,"What Soviet-born Dutch-British physicist wrote a paper that described devices that contained just one, two, or three atomic layers?",Andre Konstantin Geim,Andre Geim,0.0,0.8,1.0,0.6666666666666666
+cot_few_shot,5adcfdbe5542992c1e3a24e9,comparison,Are Patty Fendick and Eugenia Maniokova both tennis coaches?,no,No,1.0,1.0,1.0,1.0
+cot_few_shot,5ae6439a55429929b0807b15,bridge,"When was the American stand-up comedian who was a supporting cast in ""Who's the Caboose?"" born? ","April 4, 1964",No definitive answer,0.0,0.0,0.0,0.0
+cot_few_shot,5ab6972c55429953192ad30d,bridge,When was the buiding built that housed the first pay-per-view promoted by Ring of Honor?,1906,(No information available),0.0,0.0,0.0,0.0
+cot_few_shot,5a8fcaba55429933b8a20461,bridge,William Moxon Cook wrote for the first South Australian newspaper which was first published in what year?,1836,1836,1.0,1.0,1.0,1.0
+cot_few_shot,5a8670165542994775f6075c,bridge,Chris Lilley was known for the mockmentary series about a 14-year-old Tongan boy produced by which company?,Princess Pictures,Princess Pictures,1.0,1.0,1.0,1.0
+cot_few_shot,5adbf5ae55429947ff173869,comparison,"Which of these bands is American, Siouxsie and the Banshees or The Connells?",The Connells,Cannot be determined,0.0,0.0,0.0,0.0
+cot_few_shot,5a7fa4405542994857a76799,bridge,"Colleen Barrett joined Southwest Airlines in 1978, after working as executive assistant to a man with what title at Southwest Airlines?","co-founder, Chairman Emeritus and former CEO",Not specified (no title at Southwest Airlines),0.0,0.0,0.0,0.0
+cot_few_shot,5a90c9d45542995651fb51f6,bridge,"When was the party Bernard Rudolf ""Ben"" Bot  is in formed?",1977,1948,0.0,0.0,0.0,0.0
+cot_few_shot,5a90675955429916514e74ae,bridge,The Volkswagen New Compact Coupé uses how many distinct types of power to run?,uses two or more,2,0.0,0.0,0.0,0.0
+cot_few_shot,5a72f6015542992359bc31eb,bridge,Who built the first Garden City Hotel that is situated across the street from Garden City Railroad?,A.T. Stewart,A.T. Stewart,1.0,1.0,1.0,1.0
+cot_few_shot,5ade174b55429975fa854e32,comparison,Are Esquire and Penthouse magazines primarily touted as a men's magazine or a women's magazine?,men's magazine,Men's magazine,1.0,1.0,1.0,1.0
+cot_few_shot,5a82670d5542995ce29dccf8,bridge,What was the politician's position that was in the biography Percy Jackson wrote?,Prime Minister,Not mentioned,0.0,0.0,0.0,0.0
+cot_few_shot,5add24d45542994734353877,bridge,Who was the first love interest for J. K. Rowling's orphan character who attends Hogwarts School of Witchcraft and Wizardry?,Cho Chang,Not mentioned in provided passages,0.0,0.0,0.0,0.0
+cot_few_shot,5a90c0a055429916514e7556,bridge,Where is the place Norman Allen Adie moved to the United States to work at located in?,Rockefeller Center,New York City,0.0,0.0,0.0,0.0
+cot_few_shot,5ade469c5542992fa25da722,comparison,What genre of film does Burden of Dreams and The Judge and the General fall under?,documentary film,documentary,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5ac4c1415542997ea680cab3,bridge,"TLC: Tables, Ladders & Chairs was an event that was held at the arena in what part of Dallas?",Victory Park,American Airlines Center,0.0,0.0,0.0,0.0
+cot_few_shot,5abbdb785542993f40c73bf4,comparison,Are Anaïs Lameche and Alex Turner both in the same line of work?,yes,Yes,1.0,1.0,1.0,1.0
+cot_few_shot,5abefe945542993fe9a41dba,bridge,What organization does 1989 Western Michigan Broncos football team and Mid-American Conference have in common?,NCAA,Mid-American Conference (MAC),0.0,0.0,0.0,0.0
+cot_few_shot,5ae805695542994a481bbe88,bridge,"What album features the song ""Somebody's Me"", by the singer known as the King of Latin Pop?",Insomniac,Insomniac,1.0,1.0,1.0,1.0
+cot_few_shot,5ae2fb5f5542991a06ce9917,bridge,How many cultural/linguistic divisions are there in the tribe of which Sacajawea was a member?,four,4,0.0,0.0,0.0,0.0
+cot_few_shot,5ab302e4554299166977417a,bridge,"Which Russian physician originally proposed the death drive in her paper ""Destruction as the Cause of Coming into Being""?",Sabina Nikolayevna Spielrein,No Russian physician mentioned,0.0,0.0,0.0,0.0
+cot_few_shot,5abbddbb554299642a094b78,bridge,ARA Sarandí is the fourth and last ship of what class of warships built in Germany,MEKO 360H2 type,MEKO 360H2,0.0,0.8,1.0,0.6666666666666666
+cot_few_shot,5a7528fa55429916b016427b,comparison,"Who is older, John Fitzgerald or Andy Murray?",John Basil Fitzgerald,John Fitzgerald,0.0,0.8,1.0,0.6666666666666666
+cot_few_shot,5abd431955429924427fcf55,bridge,"Frank Schaeffer, son of the late Edith Schaeffer, wrote which acclaimed novels? ","""Portofino"", ""Zermatt"", and ""Saving Grandma"".","Portofino, Zermatt, Saving Grandma",0.0,0.888888888888889,1.0,0.8
+cot_few_shot,5ab23a7c55429970612095c8,bridge,What city in Pinellas County contains at least 145 historic buildings?,"Tarpon Springs, Florida",Tarpon Springs,0.0,0.8,1.0,0.6666666666666666
+cot_few_shot,5ab9c795554299753720f867,comparison,Which group was formed first Hurricane No. 1 or DC Talk?,DC Talk,DC Talk,1.0,1.0,1.0,1.0
+cot_few_shot,5abfa1dc5542993fe9a41e16,bridge,The 2010 Russian Super Cup was held at which 81000-seat Russian stadium?,Luzhniki Stadium,Luzhniki Stadium,1.0,1.0,1.0,1.0
+cot_few_shot,5ae78f1a554299540e5a5607,bridge,Konnichiwa was launched in a broadcast that was streamed by the platform that was founded in what city in 2010?,London,London,1.0,1.0,1.0,1.0
+cot_few_shot,5a735afd55429901807dafe8,bridge,"The actor that played Louis Stevens in the Disney Channel series ""Even Stevens"" stars in what European two-part film?",Shia LaBeouf,"The Artist (not a two-part film, but closest known European film) — *No definitive answer in provided passages*",0.0,0.0,0.0,0.0
+cot_few_shot,5ac4fdb955429924173fb540,comparison,Did Stevie Ray Vaughan or Hugh Cornwell have a longer mainstream career span?,Hugh Alan Cornwell,Hugh Cornwell,0.0,0.8,1.0,0.6666666666666666
+cot_few_shot,5a847c91554299123d8c2268,bridge,What generation of a hybrid cat which is a cross between a serval and domestic cat is the first to be considered a domestic cat legally?,F5,F5,1.0,1.0,1.0,1.0
+cot_few_shot,5ab834755542990e739ec872,bridge,Bob Scucci formerly worked at a casino located where?,"Las Vegas Strip in Winchester, Nevada",Stardust Resort and Casino,0.0,0.0,0.0,0.0
+cot_few_shot,5ae82b5a5542997ec272773e,bridge,"Which winner of America's Best Dance Crew was formed in 2007 by Matthew ""Dumbo"" Nguyen?",Poreotics,Poreotics,1.0,1.0,1.0,1.0
+cot_few_shot,5a76a59a5542993569682c72,bridge,"Who was the original executive producer of the children's television series, produced by Sesame Workshop and created by Joan Ganz Cooney and Lloyd Morrisett?",David Connell,David Connell,1.0,1.0,1.0,1.0
+cot_few_shot,5adf388b5542993344016c41,bridge,"The Commonwealth of Australia and China are currently large trading partners as well as active members of the international forum for the governments and central bank governors from 20 major economies, known as what?",G20,G20,1.0,1.0,1.0,1.0
+cot_few_shot,5a8abe845542996c9b8d5f6d,bridge,"Mike Dee is a former President of Fenway Sports Group, owner of which Premier League football team?",Liverpool,Liverpool FC,0.0,0.6666666666666666,0.5,1.0
+cot_few_shot,5ae401545542996836b02c11,bridge,What was the record label on which Taylor Swift recorded her debut studio album with the producer who graduated from Lee University?,Big Machine Records,Big Machine Records,1.0,1.0,1.0,1.0
+cot_few_shot,5abaaa1555429939ce03dd40,bridge,Who played three seasons of college basketball for Georgetown and was later given the Dave Gavitt Trophy?,Jeff Green,Jeff Green,1.0,1.0,1.0,1.0
+cot_few_shot,5add4b575542997545bbbd1f,bridge,We Need a Little Christmas was first performed by what British-American-Irish actress whose career has spanned seven decades?,Dame Angela Brigid Lansbury,Angela Lansbury,0.0,0.6666666666666666,1.0,0.5
+cot_few_shot,5ab7e5f65542995dae37e9e5,bridge,Jonas Černius was appointed to be Prime Minister of Lithuania by an official in which government office?,the President of Lithuania,President of Lithuania,1.0,1.0,1.0,1.0
+cot_few_shot,5a884a955542996e4f308936,bridge,"Where is the singer and songwriter who recorded a demo of ""Love the Way You Lie"" alongside Alex da Kid from?","Mazomanie, Wisconsin",Not enough information,0.0,0.0,0.0,0.0

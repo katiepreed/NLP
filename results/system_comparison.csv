@@ -1,0 +1,6 @@
+,EM,EM,EM,F1,F1,F1
+Question type,bridge,comparison,Overall,bridge,comparison,Overall
+Closed-book,17.1,63.3,24.0,24.9,67.2,31.2
+RAG (single step),35.3,73.3,41.0,49.9,79.4,54.4
+Proposed System,47.1,76.7,51.5,63.4,82.8,66.3
+Oracle context,57.1,80.0,60.5,76.5,86.1,77.9
